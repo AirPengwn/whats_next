@@ -129579,44 +129579,6 @@
     ]
   },
   {
-    "type": "Career Position",
-    "cat": "Career Positions",
-    "src": "erin_jobs.html",
-    "src_label": "Career Positions",
-    "status": {
-      "kind": "s-new",
-      "label": "✨ New — December 1, 2026"
-    },
-    "cycle": "current",
-    "deadline_kind": "fixed",
-    "region": "Mountain West",
-    "id": "item-3108",
-    "title": "Biologist - Bureau of Reclamation Technical Service Center - Denver, CO — Bureau of Reclamation, Lakewood, CO",
-    "org": "Bureau of Reclamation · Lakewood, CO",
-    "location": "Lakewood, CO",
-    "deadline": "December 17, 2026",
-    "deadline_date": "2026-12-17",
-    "badge": "Reach",
-    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120410",
-    "metaLine": "Lakewood, CO · career · $73,142 to $108,251 per year · by Dec 17",
-    "body": "The Fisheries and Wildlife Resources Group within the Bureau of Reclamation's Technical Service Center in Denver, Colorado is looking to hire up to three GS-07/09/11 Biologists to work on studies within Reclamation project sites throughout the western United States. Published pay: $73,142 to $108,251 per year. Start: after 1/18/2027. Apply by December 17, 2026.",
-    "desc": "Federal biologist role at Reclamation's technical center — a reach on grade, but squarely her ecology/water background.",
-    "pills": [
-      "CO",
-      "career"
-    ],
-    "employer_type": "government",
-    "pay": "$73,142 to $108,251 per year",
-    "start": "after 1/18/2027",
-    "url_label": "Biologist - Bureau of Reclamation Technical Service Center - Denver, CO — Bureau of Reclamation, Lakewood, CO",
-    "links": [
-      {
-        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120410",
-        "label": "🔗 Biologist - Bureau of Reclamation Technical Service Center - Denver, CO — Bureau of Reclamation, Lakewood, CO"
-      }
-    ]
-  },
-  {
     "type": "Service / Corps",
     "cat": "Service & Fellowships",
     "src": "erin_service.html",
@@ -129858,7 +129820,7 @@
     "id": "item-3115",
     "title": "USDA-FS Fire and Weather Analysis Hub Research Fellowship — Oak Ridge Associated Universities (ORAU), remote work allowed",
     "org": "Oak Ridge Associated Universities (ORAU) · remote work allowed",
-    "location": "remote work allowed",
+    "location": "Remote (USDA Forest Service)",
     "deadline": "January 1, 2027",
     "deadline_date": "2027-01-01",
     "badge": "Good fit",
@@ -129877,7 +129839,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120415",
         "label": "🔗 USDA-FS Fire and Weather Analysis Hub Research Fellowship — Oak Ridge Associated Universities (ORAU), remote work allowed"
       }
-    ]
+    ],
+    "stipend": "ORISE stipend $5,500–$50,000/yr (set by appointment length and degree)"
   },
   {
     "type": "Service / Corps",
@@ -131408,44 +131371,6 @@
     "cycle": "current",
     "deadline_kind": "fixed",
     "region": "Midwest & Great Plains",
-    "id": "item-3156",
-    "title": "Coordinating Wildlife Biologist — Pheasants Forever & Quail Forever, Clinton OK",
-    "org": "Pheasants Forever and Quail Forever · Clinton, OK",
-    "location": "Clinton, OK",
-    "deadline": "December 4, 2026",
-    "deadline_date": "2026-12-04",
-    "badge": "Strong fit",
-    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120424",
-    "metaLine": "Clinton, OK · career · $50,000 to $56,000 per year · by Dec 4",
-    "body": "Application Deadline: December 4, 2026 Anticipated Start Date: January/February 2027 Overview: In partnership with the Oklahoma USDA Natural Resources Conservation Service (NRCS); coordinate and implement wildlife-related conservation programs and provide technical assistance. Published pay: $50,000 to $56,000 per year. Start: after 1/1/2027. Apply by December 4, 2026.",
-    "desc": "Coordinating wildlife biologist with PF/QF — private-lands habitat work tied to NRCS programs.",
-    "pills": [
-      "OK",
-      "career"
-    ],
-    "employer_type": "non-profit",
-    "pay": "$50,000 to $56,000 per year",
-    "start": "after 1/1/2027",
-    "url_label": "Coordinating Wildlife Biologist — Pheasants Forever & Quail Forever, Clinton OK",
-    "links": [
-      {
-        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120424",
-        "label": "🔗 Coordinating Wildlife Biologist — Pheasants Forever & Quail Forever, Clinton OK"
-      }
-    ]
-  },
-  {
-    "type": "Career Position",
-    "cat": "Career Positions",
-    "src": "erin_jobs.html",
-    "src_label": "Career Positions",
-    "status": {
-      "kind": "s-new",
-      "label": "✨ New — December 1, 2026"
-    },
-    "cycle": "current",
-    "deadline_kind": "fixed",
-    "region": "Midwest & Great Plains",
     "id": "item-3157",
     "title": "Biological Science Technician (GS-7-9) — USDA ARS, Mandan ND",
     "org": "Agricultural Research Service · Mandan, ND",
@@ -132148,43 +132073,6 @@
     },
     "cycle": "current",
     "deadline_kind": "fixed",
-    "region": "Southeast & Appalachia",
-    "id": "item-3176",
-    "title": "Wildlife Technician l Crew Leader - Marsh Birds — NC Wildlife Resources Commission, Swan Quarter, NC",
-    "org": "NC Wildlife Resources Commission · Swan Quarter, NC",
-    "location": "Swan Quarter, NC",
-    "deadline": "December 9, 2026",
-    "deadline_date": "2026-12-09",
-    "badge": "Strong fit",
-    "url": "https://www.conservationjobboard.com/job-listing-wildlife-technician-l-crew-leader---marsh-birds-swan-quarter-north-carolina/2538340311",
-    "metaLine": "Swan Quarter, NC · career · $18–$19/hr · by Dec 9",
-    "body": "Job description: This position REQUIRES extensive motorized boat-driving experience. Please do not apply unless you have driven a motorized boat MORE than once per week for several months. This position will drive a boat at night in remote coastal in-shore waters with another technician that may… (Listing via Conservation Job Board, listed through 2026-12-09.). Published pay: $18–$19/hr. Apply by December 9, 2026.",
-    "desc": "Marsh-bird crew leader in coastal NC wetlands — wetland field work at a state agency.",
-    "pills": [
-      "NC",
-      "career"
-    ],
-    "employer_type": "government",
-    "pay": "$18–$19/hr",
-    "url_label": "Wildlife Technician l Crew Leader - Marsh Birds — NC Wildlife Resources Commission, Swan Quarter, NC",
-    "links": [
-      {
-        "href": "https://www.conservationjobboard.com/job-listing-wildlife-technician-l-crew-leader---marsh-birds-swan-quarter-north-carolina/2538340311",
-        "label": "🔗 Wildlife Technician l Crew Leader - Marsh Birds — NC Wildlife Resources Commission, Swan Quarter, NC"
-      }
-    ]
-  },
-  {
-    "type": "Career Position",
-    "cat": "Career Positions",
-    "src": "erin_jobs.html",
-    "src_label": "Career Positions",
-    "status": {
-      "kind": "s-new",
-      "label": "✨ New — December 1, 2026"
-    },
-    "cycle": "current",
-    "deadline_kind": "fixed",
     "region": "Northeast",
     "id": "item-3177",
     "title": "Conservation Project Manager — Upper Valley Land Trust, Hanover, NH",
@@ -132245,43 +132133,6 @@
       {
         "href": "https://www.conservationjobboard.com/job-listing-george-myers-naturalist-cape-may-point-new-jersey/9028981413",
         "label": "🔗 George Myers Naturalist — NJ Audubon/Cape May Bird Observatory, Cape May Point, NJ"
-      }
-    ]
-  },
-  {
-    "type": "Career Position",
-    "cat": "Career Positions",
-    "src": "erin_jobs.html",
-    "src_label": "Career Positions",
-    "status": {
-      "kind": "s-new",
-      "label": "✨ New — December 1, 2026"
-    },
-    "cycle": "current",
-    "deadline_kind": "fixed",
-    "region": "Southeast & Appalachia",
-    "id": "item-3179",
-    "title": "Botanist Contractor — Johnson Service Group, Inc. (for Tennessee Valley Authority), Knoxville, TN",
-    "org": "Johnson Service Group, Inc. (for Tennessee Valley Authority) · Knoxville, TN",
-    "location": "Knoxville, TN",
-    "deadline": "December 9, 2026",
-    "deadline_date": "2026-12-09",
-    "badge": "Good fit",
-    "url": "https://www.conservationjobboard.com/job-listing-botanist-contractor-knoxville-tennessee/4664781273",
-    "metaLine": "Knoxville, TN · career · Pay is dependent upon education  · by Dec 9",
-    "body": "Position: BOTANIST CONTRACTOREmployer: Johnson Service Group, Inc. (for Tennessee Valley Authority)Location: Currently a hybrid position, with residence in TVA Region Application Deadline: OPEN Position Description: TVA’s Biological Compliance group has an immediate opening for an in-house… (Listing via Conservation Job Board, listed through 2026-12-09.). Published pay: Pay is dependent upon education and experience. Apply by December 9, 2026.",
-    "desc": "Botanical survey contractor for TVA — field ID and environmental review.",
-    "pills": [
-      "TN",
-      "career"
-    ],
-    "employer_type": "private",
-    "pay": "Pay is dependent upon education and experience.",
-    "url_label": "Botanist Contractor — Johnson Service Group, Inc. (for Tennessee Valley Authority), Knoxville, TN",
-    "links": [
-      {
-        "href": "https://www.conservationjobboard.com/job-listing-botanist-contractor-knoxville-tennessee/4664781273",
-        "label": "🔗 Botanist Contractor — Johnson Service Group, Inc. (for Tennessee Valley Authority), Knoxville, TN"
       }
     ]
   },
@@ -133442,7 +133293,7 @@
     "id": "item-3211",
     "title": "Environmental Scientist Graduate (Emergency Response) — GHD, Waterloo ON",
     "org": "GHD · Waterloo, ON",
-    "location": "Waterloo, ON",
+    "location": "Waterloo, ON (≈80% field)",
     "deadline": "Rolling / open until filled",
     "badge": "Good fit",
     "url": "https://ecoworks.eco.ca/jobs/824127875-environmental-scientist-graduate-or-graduate-geologist",
@@ -133461,7 +133312,8 @@
         "href": "https://ecoworks.eco.ca/jobs/824127875-environmental-scientist-graduate-or-graduate-geologist",
         "label": "🔗 Environmental Scientist Graduate (Emergency Response) — GHD, Waterloo ON"
       }
-    ]
+    ],
+    "pay": "CAD 63,000/yr (range varies by work location)"
   },
   {
     "type": "Career Position",
@@ -133496,6 +133348,476 @@
       {
         "href": "https://ciaanet.org/employment/openings/",
         "label": "🔗 Fisheries Technician I - Hatchery, Tutka Bay Lagoon, Homer AK — Cook Inlet Aquaculture Association, Homer, AK"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Southeast & Appalachia",
+    "id": "item-3213",
+    "title": "Stewardship Forester — SC Forestry Commission, Florence County, SC",
+    "org": "South Carolina Forestry Commission · Florence County, SC",
+    "location": "Florence County, SC",
+    "deadline": "Rolling / open until filled",
+    "badge": "Reach",
+    "url": "https://www.governmentjobs.com/careers/sc/jobs/4838198/stewardship-forester",
+    "metaLine": "Florence County, SC · career · $65,041.00 - $75,398.00 Annually · rolling",
+    "body": "description of each work-related position and, if applicable, military service (indicate rank) and job-related volunteer work that you feel qualifies you for the position. Failure to provide detailed and complete work-related information may result in your application being rejected. A resume will not be accepted or reviewed to determine if an applicant has not met the qualifications for the position. Published pay: $65,041.00 - $75,398.00 Annually. Deadline: Rolling / open until filled.",
+    "desc": "State stewardship forester — landowner forest-management plans; a reach if a forestry degree is required.",
+    "pills": [
+      "SC",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$65,041.00 - $75,398.00 Annually",
+    "url_label": "Stewardship Forester — SC Forestry Commission, Florence County, SC",
+    "links": [
+      {
+        "href": "https://www.governmentjobs.com/careers/sc/jobs/4838198/stewardship-forester",
+        "label": "🔗 Stewardship Forester — SC Forestry Commission, Florence County, SC"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Southeast & Appalachia",
+    "id": "item-3214",
+    "title": "Environmental/Natural Resources Specialist III — Mississippi Dept. of Wildlife, Fisheries & Parks, Jackson MS",
+    "org": "Mississippi Dept. of Wildlife, Fisheries & Parks · Jackson, MS",
+    "location": "Jackson, MS",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://www.governmentjobs.com/careers/mississippi/jobs/5563866/environmental-natural-resources-specialist-iii",
+    "metaLine": "Jackson, MS · career · $56,491.79 Annually · rolling",
+    "body": "About the Agency The mission of the Mississippi Department of Wildlife, Fisheries, and Parks is to conserve and enhance Mississippi’s wildlife, fisheries, and parks, provide quality outdoor recreation, and engage the public in natural resource conservation. For more information about this position, please contact MDWFP HR at 601-432-2400. About the Position This is a time limited position. Published pay: $56,491.79 Annually. Deadline: Rolling / open until filled.",
+    "desc": "State environmental/natural resources specialist — environmental permitting and monitoring.",
+    "pills": [
+      "MS",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$56,491.79 Annually",
+    "url_label": "Environmental/Natural Resources Specialist III — Mississippi Dept. of Wildlife, Fisheries & Parks, Jackson MS",
+    "links": [
+      {
+        "href": "https://www.governmentjobs.com/careers/mississippi/jobs/5563866/environmental-natural-resources-specialist-iii",
+        "label": "🔗 Environmental/Natural Resources Specialist III — Mississippi Dept. of Wildlife, Fisheries & Parks, Jackson MS"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Southeast & Appalachia",
+    "id": "item-3215",
+    "title": "Fish Culturist 2 — West Virginia Division of Natural Resources, Spring Run State Fish Hatchery (Grant County WV)",
+    "org": "West Virginia Division of Natural Resources · Grant County, WV",
+    "location": "Grant County, WV",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://www.governmentjobs.com/careers/wv/jobs/5553760/fish-culturist-2-spring-run-state-fish-hatchery-grant-county",
+    "metaLine": "Grant County, WV · career · $41,194.00 - $71,789.00 Annually · rolling",
+    "body": "Description Benefits Questions Nature of Work Spring Run State Fish Hatchery/Grant County Under limited supervision of the Fish Culturist 3, employee will perform at the advanced performance level for technical and professional tasks at the Spring Run State Fish Hatchery. Published pay: $41,194.00 - $71,789.00 Annually. Deadline: Rolling / open until filled.",
+    "desc": "State fish hatchery culturist in West Virginia — aquatic field work within reach of Richmond.",
+    "pills": [
+      "WV",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$41,194.00 - $71,789.00 Annually",
+    "url_label": "Fish Culturist 2 — Spring Run State Fish Hatchery, Grant County — Commerce - Natural Resources, Grant County, WV",
+    "links": [
+      {
+        "href": "https://www.governmentjobs.com/careers/wv/jobs/5553760/fish-culturist-2-spring-run-state-fish-hatchery-grant-county",
+        "label": "🔗 Fish Culturist 2 — Spring Run State Fish Hatchery, Grant County — Commerce - Natural Resources, Grant County, WV"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southeast & Appalachia",
+    "id": "item-3216",
+    "title": "Environmental Resources Analyst — West Virginia Dept. of Environmental Protection, Barbour County WV",
+    "org": "West Virginia Dept. of Environmental Protection · Barbour County, WV",
+    "location": "Barbour County, WV",
+    "deadline": "December 15, 2026",
+    "deadline_date": "2026-12-15",
+    "badge": "Strong fit",
+    "url": "https://www.governmentjobs.com/careers/wv/jobs/5481687/environmental-resources-analyst",
+    "metaLine": "Barbour County, WV · career · $50,242.00 - $88,526.00 Annually · by Dec 15",
+    "body": "Description Benefits Questions Nature of Work We welcome you to join our team where we value work/life balance and diversity. We offer a great benefits package that includes 12 paid holidays, insurance and flexible benefits, ample annual and sick leave accrual, flexible work schedules, an Employee Assistance Program, Wellness Initiatives, an optional 457 defined contribution retirement savings plan and more. Published pay: $50,242.00 - $88,526.00 Annually. Apply by December 15, 2026.",
+    "desc": "WV environmental resources analyst — water and environmental program work at a permanent salary.",
+    "pills": [
+      "WV",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$50,242.00 - $88,526.00 Annually",
+    "url_label": "Environmental Resources Analyst — Environment - Environmental Protection, Barbour County, WV",
+    "links": [
+      {
+        "href": "https://www.governmentjobs.com/careers/wv/jobs/5481687/environmental-resources-analyst",
+        "label": "🔗 Environmental Resources Analyst — Environment - Environmental Protection, Barbour County, WV"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Southeast & Appalachia",
+    "id": "item-3217",
+    "title": "Environmental Inspector-In-Training — West Virginia Dept. of Environmental Protection, Hampshire County WV",
+    "org": "West Virginia Dept. of Environmental Protection · Hampshire County, WV",
+    "location": "Hampshire County, WV",
+    "deadline": "Rolling / open until filled",
+    "badge": "Strong fit",
+    "url": "https://www.governmentjobs.com/careers/wv/jobs/5551250/environmental-inspector-in-training",
+    "metaLine": "Hampshire County, WV · career · $39,461.00 - $68,582.00 Annually · rolling",
+    "body": ". Published pay: $39,461.00 - $68,582.00 Annually. Deadline: Rolling / open until filled.",
+    "desc": "WV DEP environmental inspector trainee — a trainee class built for new graduates, close to Richmond.",
+    "pills": [
+      "WV",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$39,461.00 - $68,582.00 Annually",
+    "url_label": "Environmental Inspector-In-Training — Environment - Environmental Protection, Hampshire County, WV",
+    "links": [
+      {
+        "href": "https://www.governmentjobs.com/careers/wv/jobs/5551250/environmental-inspector-in-training",
+        "label": "🔗 Environmental Inspector-In-Training — Environment - Environmental Protection, Hampshire County, WV"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Northeast",
+    "id": "item-3218",
+    "title": "Environmental Planner 1 — Pennsylvania Dept. of Transportation, Montgomery County PA",
+    "org": "Department of Transportation · Montgomery County, PA",
+    "location": "Montgomery County, PA",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://www.governmentjobs.com/careers/pabureau/jobs/5554037/environmental-planner-1",
+    "metaLine": "Montgomery County, PA · career · $53,008.00 - $80,646.00 Annually · rolling",
+    "body": "Description Benefits Questions THE POSITION Are you interested in helping transportation projects move forward while protecting Pennsylvania's natural and community resources? Join the Pennsylvania Department of Transportation (PennDOT) as an Environmental Planner 1 and play an important role in supporting transportation projects across the Commonwealth. Published pay: $53,008.00 - $80,646.00 Annually. Deadline: Rolling / open until filled.",
+    "desc": "PA environmental planner trainee level — environmental review and planning at a permanent salary.",
+    "pills": [
+      "PA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$53,008.00 - $80,646.00 Annually",
+    "url_label": "Environmental Planner 1 — Department of Transportation, Montgomery County, PA",
+    "links": [
+      {
+        "href": "https://www.governmentjobs.com/careers/pabureau/jobs/5554037/environmental-planner-1",
+        "label": "🔗 Environmental Planner 1 — Department of Transportation, Montgomery County, PA"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Northeast",
+    "id": "item-3219",
+    "title": "Forester - Loyalsock Forest District — Pennsylvania DCNR (Bureau of Forestry), Sullivan County PA",
+    "org": "Department of Conservation & Natural Resources · Sullivan County, PA",
+    "location": "Sullivan County, PA",
+    "deadline": "December 13, 2026",
+    "deadline_date": "2026-12-13",
+    "badge": "Reach",
+    "url": "https://www.governmentjobs.com/careers/pabureau/jobs/5553775/forester-loyalsock-forest-district",
+    "metaLine": "Sullivan County, PA · career · $53,008.00 - $80,646.00 Annually · by Dec 13",
+    "body": "Description Benefits Questions THE POSITION Turn your passion for the outdoors into a rewarding career as a Forester with the Department of Conservation and Natural Resources (DCNR). In the Loyalsock Forest District, you will help manage forest lands, support wildlife habitat, and guide important conservation efforts. Every day brings new opportunities to work in the field and contribute to meaningful projects. Published pay: $53,008.00 - $80,646.00 Annually. Apply by December 13, 2026.",
+    "desc": "PA DCNR district forester — permanent forestry post; check the forestry-degree requirement.",
+    "pills": [
+      "PA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$53,008.00 - $80,646.00 Annually",
+    "url_label": "Forester - Loyalsock Forest District — Department of Conservation & Natural Resources, Sullivan County, PA",
+    "links": [
+      {
+        "href": "https://www.governmentjobs.com/careers/pabureau/jobs/5553775/forester-loyalsock-forest-district",
+        "label": "🔗 Forester - Loyalsock Forest District — Department of Conservation & Natural Resources, Sullivan County, PA"
+      }
+    ]
+  },
+  {
+    "type": "Internship",
+    "cat": "Internships",
+    "src": "erin_internships.html",
+    "src_label": "Internships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Southeast & Appalachia",
+    "id": "item-3220",
+    "title": "Forestry Technician I (State Forest Internship) — South Carolina Forestry Commission, Richland County, SC",
+    "org": "South Carolina Forestry Commission · Richland County, SC",
+    "location": "Richland County, SC",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://www.governmentjobs.com/careers/sc/jobs/5481137/forestry-technician-i-state-forest-internship",
+    "metaLine": "Richland County, SC · internship · $18.72 Hourly · rolling",
+    "body": "Description Benefits Questions Job Responsibilities About the State Forest Internship: The SC Forestry Commission is seeking eight qualified forestry students for its State Forest Internship Program. Assists with forest management activities including but not limited to timber cruising, timber marking, and inventory cruising. Published pay: $18.72 Hourly. Deadline: Rolling / open until filled.",
+    "desc": "Paid state-forest internship — forest management field work at a state agency.",
+    "pills": [
+      "SC",
+      "internship"
+    ],
+    "employer_type": "government",
+    "pay": "$18.72 Hourly",
+    "url_label": "Forestry Technician I (State Forest Internship) — South Carolina Forestry Commission, Richland County, SC",
+    "links": [
+      {
+        "href": "https://www.governmentjobs.com/careers/sc/jobs/5481137/forestry-technician-i-state-forest-internship",
+        "label": "🔗 Forestry Technician I (State Forest Internship) — South Carolina Forestry Commission, Richland County, SC"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Southeast & Appalachia",
+    "id": "item-3221",
+    "title": "Environmental Inspector-In-Training — West Virginia Dept. of Environmental Protection, Wood County, WV",
+    "org": "West Virginia Dept. of Environmental Protection · Wood County, WV",
+    "location": "Wood County, WV",
+    "deadline": "Rolling / open until filled",
+    "badge": "Strong fit",
+    "url": "https://www.governmentjobs.com/careers/wv/jobs/5551123/environmental-inspector-in-training",
+    "metaLine": "Wood County, WV · career · $39,461.00 - $68,582.00 Annually · rolling",
+    "body": ". Published pay: $39,461.00 - $68,582.00 Annually. Deadline: Rolling / open until filled.",
+    "desc": "WV DEP environmental inspector trainee (Wood County) — a trainee class built for new graduates.",
+    "pills": [
+      "WV",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$39,461.00 - $68,582.00 Annually",
+    "url_label": "Environmental Inspector-In-Training — West Virginia Dept. of Environmental Protection, Wood County, WV",
+    "links": [
+      {
+        "href": "https://www.governmentjobs.com/careers/wv/jobs/5551123/environmental-inspector-in-training",
+        "label": "🔗 Environmental Inspector-In-Training — West Virginia Dept. of Environmental Protection, Wood County, WV"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "West Coast / Pacific",
+    "id": "item-3222",
+    "title": "Steelhead Weir/Smolt Trap Technician (Scientific Technician 2, 2 openings) — Washington Department of Fish and Wildlife, Asotin County WA",
+    "org": "Washington Department of Fish and Wildlife · Asotin County – Clarkston, WA",
+    "location": "Asotin County – Clarkston, WA",
+    "deadline": "Rolling / open until filled",
+    "badge": "Strong fit",
+    "url": "https://www.governmentjobs.com/careers/washington/jobs/5562174/steelhead-weir-smolt-trap-technician-scientific-technician-2-non-perm-2-ope",
+    "metaLine": "Asotin County – Clarkston, WA · career · $3,653.00 - $4,866.00 Monthly · rolling",
+    "body": "Description Benefits Questions Description Title- Steelhead Weir/Smolt Trap Technician Classification- Scientific Technician 2 Job Status- Full-Time / Non-Permanent Number of Vacancies- Two (2) Appointment Lengths- Multiple Appointment Lengths – apply for one or both positions by submitting one application. 5.5 months – January 4, 2027 – June 15, 2027 4. Published pay: $3,653.00 - $4,866.00 Monthly. Deadline: Rolling / open until filled.",
+    "desc": "WDFW steelhead weir and smolt-trap technician — fish monitoring field work.",
+    "pills": [
+      "WA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$3,653.00 - $4,866.00 Monthly",
+    "url_label": "Steelhead Weir/Smolt Trap Technician (Scientific Technician 2, 2 openings) — Washington Department of Fish and Wildlife, Asotin County WA",
+    "links": [
+      {
+        "href": "https://www.governmentjobs.com/careers/washington/jobs/5562174/steelhead-weir-smolt-trap-technician-scientific-technician-2-non-perm-2-ope",
+        "label": "🔗 Steelhead Weir/Smolt Trap Technician (Scientific Technician 2, 2 openings) — Washington Department of Fish and Wildlife, Asotin County WA"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "West Coast / Pacific",
+    "id": "item-3223",
+    "title": "Wolf Biologist - Fish and Wildlife Biologist 2 (permanent) — Washington Department of Fish and Wildlife, Eastern Washington, WA",
+    "org": "Washington Department of Fish and Wildlife · Multiple Locations - Eastern Washington, WA",
+    "location": "Multiple Locations - Eastern Washington, WA",
+    "deadline": "Rolling / open until filled",
+    "badge": "Reach",
+    "url": "https://www.governmentjobs.com/careers/washington/jobs/5558175/wolf-biologist-fish-and-wildlife-biologist-2-permanent-2026-09786",
+    "metaLine": "Multiple Locations - Eastern Washington, WA · career · $4,746.00 - $6,384.00 Monthly · rolling",
+    "body": "Description Benefits Questions Description Title- Wolf Biologist Classification- Fish and Wildlife Biologist 2 Job Status- Full-Time - Permanent WDFW Program- Wildlife Program Duty Station- The duty station may be in one of the following Eastern Washington locations, depending on the successful candidate: Yakima, Ellensburg, Wenatchee, Omak, Colville, or Walla Walla. Published pay: $4,746.00 - $6,384.00 Monthly. Deadline: Rolling / open until filled.",
+    "desc": "WDFW wolf biologist — large-carnivore field biology; a reach on experience but WDFW counts coursework year-for-year.",
+    "pills": [
+      "WA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$4,746.00 - $6,384.00 Monthly",
+    "url_label": "Wolf Biologist - Fish and Wildlife Biologist 2 (permanent) — Washington Department of Fish and Wildlife, Eastern Washington, WA",
+    "links": [
+      {
+        "href": "https://www.governmentjobs.com/careers/washington/jobs/5558175/wolf-biologist-fish-and-wildlife-biologist-2-permanent-2026-09786",
+        "label": "🔗 Wolf Biologist - Fish and Wildlife Biologist 2 (permanent) — Washington Department of Fish and Wildlife, Eastern Washington, WA"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Mountain West",
+    "id": "item-3224",
+    "title": "Habitat and Access Specialist — Wyoming Game and Fish Department, Pinedale, WY",
+    "org": "Wyoming Game and Fish Department · Pinedale, WY",
+    "location": "Pinedale, WY",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://www.governmentjobs.com/careers/wyoming/jobs/5554149/habitat-and-access-specialist-2026-02783",
+    "metaLine": "Pinedale, WY · career · $23.21 Hourly · rolling",
+    "body": "Description Benefits Questions Description and Functions Open Until Filled GENERAL DESCRIPTION: The Habitat and Access Specialist will perform a variety of land management practices associated with the development and maintenance of Wildlife Habitat Management Areas (WHMAs), elk feedgrounds and Public Access Areas (PAAs). Published pay: $23.21 Hourly. Deadline: Rolling / open until filled.",
+    "desc": "Wyoming Game & Fish habitat and access specialist — habitat projects in the field.",
+    "pills": [
+      "WY",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$23.21 Hourly",
+    "url_label": "Habitat and Access Specialist — Wyoming Game and Fish Department, Pinedale, WY",
+    "links": [
+      {
+        "href": "https://www.governmentjobs.com/careers/wyoming/jobs/5554149/habitat-and-access-specialist-2026-02783",
+        "label": "🔗 Habitat and Access Specialist — Wyoming Game and Fish Department, Pinedale, WY"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Northeast",
+    "id": "item-3225",
+    "title": "Forester - Susquehannock Forest District — Pennsylvania DCNR (Bureau of Forestry), Potter County, PA",
+    "org": "Pennsylvania DCNR (Bureau of Forestry) · Potter County, PA",
+    "location": "Potter County, PA",
+    "deadline": "Rolling / open until filled",
+    "badge": "Reach",
+    "url": "https://www.governmentjobs.com/careers/pabureau/jobs/5547731/forester-susquehannock-forest-district",
+    "metaLine": "Potter County, PA · career · $53,008.00 - $80,646.00 Annually · rolling",
+    "body": "Description Benefits Questions THE POSITION Do you possess a desire to safeguard Pennsylvania's beautiful forests? Join our team as we work to ensure our forests continue to flourish! With the proper care and attention, Pennsylvania's forests will thrive for generation to come. Published pay: $53,008.00 - $80,646.00 Annually. Deadline: Rolling / open until filled.",
+    "desc": "PA DCNR district forester — permanent forestry post; check the forestry-degree requirement.",
+    "pills": [
+      "PA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$53,008.00 - $80,646.00 Annually",
+    "url_label": "Forester - Susquehannock Forest District — Pennsylvania DCNR (Bureau of Forestry), Potter County, PA",
+    "links": [
+      {
+        "href": "https://www.governmentjobs.com/careers/pabureau/jobs/5547731/forester-susquehannock-forest-district",
+        "label": "🔗 Forester - Susquehannock Forest District — Pennsylvania DCNR (Bureau of Forestry), Potter County, PA"
       }
     ]
   }
