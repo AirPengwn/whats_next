@@ -133506,13 +133506,13 @@
       "label": "✨ New — December 1, 2026"
     },
     "cycle": "current",
-    "deadline_kind": "rolling",
+    "deadline_kind": "fixed",
     "region": "Southeast & Appalachia",
     "id": "item-3217",
     "title": "Environmental Inspector-In-Training — West Virginia Dept. of Environmental Protection, Hampshire County WV",
     "org": "West Virginia Dept. of Environmental Protection · Hampshire County, WV",
     "location": "Hampshire County, WV",
-    "deadline": "Rolling / open until filled",
+    "deadline": "December 2, 2026",
     "badge": "Strong fit",
     "url": "https://www.governmentjobs.com/careers/wv/jobs/5551250/environmental-inspector-in-training",
     "metaLine": "Hampshire County, WV · career · $39,461.00 - $68,582.00 Annually · rolling",
@@ -133530,7 +133530,8 @@
         "href": "https://www.governmentjobs.com/careers/wv/jobs/5551250/environmental-inspector-in-training",
         "label": "🔗 Environmental Inspector-In-Training — Environment - Environmental Protection, Hampshire County, WV"
       }
-    ]
+    ],
+    "deadline_date": "2026-12-02"
   },
   {
     "type": "Career Position",
@@ -133651,13 +133652,13 @@
       "label": "✨ New — December 1, 2026"
     },
     "cycle": "current",
-    "deadline_kind": "rolling",
+    "deadline_kind": "fixed",
     "region": "Southeast & Appalachia",
     "id": "item-3221",
     "title": "Environmental Inspector-In-Training — West Virginia Dept. of Environmental Protection, Wood County, WV",
     "org": "West Virginia Dept. of Environmental Protection · Wood County, WV",
     "location": "Wood County, WV",
-    "deadline": "Rolling / open until filled",
+    "deadline": "December 2, 2026",
     "badge": "Strong fit",
     "url": "https://www.governmentjobs.com/careers/wv/jobs/5551123/environmental-inspector-in-training",
     "metaLine": "Wood County, WV · career · $39,461.00 - $68,582.00 Annually · rolling",
@@ -133675,7 +133676,8 @@
         "href": "https://www.governmentjobs.com/careers/wv/jobs/5551123/environmental-inspector-in-training",
         "label": "🔗 Environmental Inspector-In-Training — West Virginia Dept. of Environmental Protection, Wood County, WV"
       }
-    ]
+    ],
+    "deadline_date": "2026-12-02"
   },
   {
     "type": "Career Position",
@@ -135223,6 +135225,374 @@
       {
         "href": "https://ornithologyexchange.org/jobs/board/short-term-positions/seasonal-avian-field-biologists-bells-sparrow-r23078/",
         "label": "🔗 Seasonal Avian Field Biologists, San Clemente Bell's Sparrow (2 positions) — Institute for Wildlife Studies, San Clemente Island CA"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southeast & Appalachia",
+    "id": "item-3265",
+    "title": "Biologist I, Ecology - Tuscaloosa, AL — Geological Survey of Alabama, Tuscaloosa, AL",
+    "org": "Geological Survey of Alabama · Tuscaloosa, AL",
+    "location": "Tuscaloosa, AL",
+    "deadline": "December 9, 2026",
+    "deadline_date": "2026-12-09",
+    "badge": "Strong fit",
+    "url": "https://www.governmentjobs.com/careers/alabama/jobs/5549833",
+    "metaLine": "Tuscaloosa, AL · career · $38,188.80 - $73,953.60 per year · by Dec 9",
+    "body": "Entry-level biologist with the Geological Survey of Alabama, conducting field and laboratory ecological studies of the state's aquatic and natural resources. Requires a bachelor's degree in biology, environmental science or a related field. Published pay: $38,188.80 - $73,953.60 per year. Apply by December 9, 2026.",
+    "desc": "Environmental science BS qualifies directly, and the work suits her water-quality, wetlands and field-sampling background.",
+    "pills": [
+      "AL",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$38,188.80 - $73,953.60 per year",
+    "url_label": "Biologist I, Ecology - Tuscaloosa, AL — Geological Survey of Alabama, Tuscaloosa, AL",
+    "links": [
+      {
+        "href": "https://www.governmentjobs.com/careers/alabama/jobs/5549833",
+        "label": "🔗 Biologist I, Ecology - Tuscaloosa, AL — Geological Survey of Alabama, Tuscaloosa, AL"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southeast & Appalachia",
+    "id": "item-3266",
+    "title": "OPS Fish & Wildlife Technician - Apalachicola River WEA (Wewahitchka), FL — Florida Fish and Wildlife Conservation Commission, Wewahitchka, FL",
+    "org": "Florida Fish and Wildlife Conservation Commission · Wewahitchka, FL",
+    "location": "Wewahitchka, FL",
+    "deadline": "December 15, 2026",
+    "deadline_date": "2026-12-15",
+    "badge": "Strong fit",
+    "url": "https://jobs.myflorida.com/job/WEWAHITCHKA-OPS-Fish-&-Wildlife-Technician-77901821-FL-32465/1454345900/",
+    "metaLine": "Wewahitchka, FL · career · $18.23 per hour · by Dec 15",
+    "body": "Temporary (OPS, up to 1,920 hours a year) technician on the Apalachicola River Wildlife and Environmental Area doing habitat management, prescribed fire support and invasive plant control. Requires a high school diploma plus one year of experience, with relevant degrees substituting; must live within 25 miles of the area. Published pay: $18.23 per hour. Apply by December 15, 2026.",
+    "desc": "Hands-on wildlife and habitat management experience with a state agency in the Florida panhandle.",
+    "pills": [
+      "FL",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$18.23 per hour",
+    "url_label": "OPS Fish & Wildlife Technician - Apalachicola River WEA (Wewahitchka), FL — Florida Fish and Wildlife Conservation Commission, Wewahitchka, FL",
+    "links": [
+      {
+        "href": "https://jobs.myflorida.com/job/WEWAHITCHKA-OPS-Fish-&-Wildlife-Technician-77901821-FL-32465/1454345900/",
+        "label": "🔗 OPS Fish & Wildlife Technician - Apalachicola River WEA (Wewahitchka), FL — Florida Fish and Wildlife Conservation Commission, Wewahitchka, FL"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southeast & Appalachia",
+    "id": "item-3267",
+    "title": "Fisheries & Wildlife Biological Scientist II - Joe Budd Field Office, Quincy, FL — Florida Fish and Wildlife Conservation Commission, Quincy, FL",
+    "org": "Florida Fish and Wildlife Conservation Commission · Quincy, FL",
+    "location": "Quincy, FL",
+    "deadline": "December 5, 2026",
+    "deadline_date": "2026-12-05",
+    "badge": "Strong fit",
+    "url": "https://jobs.myflorida.com/job/QUINCY-FISHERIES-&-WILDLIFE-BIO-SCIENTIST-II-77000965-FL-32351/1452725700/",
+    "metaLine": "Quincy, FL · career · $41,000 per year plus benefits · by Dec 5",
+    "body": "Career-service biologist with the Division of Freshwater Fisheries Management, Northwest Region. Minimum is a biological sciences bachelor's degree plus one year of professional biological experience. Published pay: $41,000 per year plus benefits. Apply by December 5, 2026.",
+    "desc": "Permanent state biologist role at the edge of her experience range (about one year), good for building toward USFWS or USDA work.",
+    "pills": [
+      "FL",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$41,000 per year plus benefits",
+    "url_label": "Fisheries & Wildlife Biological Scientist II - Joe Budd Field Office, Quincy, FL — Florida Fish and Wildlife Conservation Commission, Quincy, FL",
+    "links": [
+      {
+        "href": "https://jobs.myflorida.com/job/QUINCY-FISHERIES-&-WILDLIFE-BIO-SCIENTIST-II-77000965-FL-32351/1452725700/",
+        "label": "🔗 Fisheries & Wildlife Biological Scientist II - Joe Budd Field Office, Quincy, FL — Florida Fish and Wildlife Conservation Commission, Quincy, FL"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southeast & Appalachia",
+    "id": "item-3268",
+    "title": "OPS Environmental Specialist I, Biology and Toxicology Laboratory - Tallahassee, FL — Florida Department of Environmental Protection, Tallahassee, FL",
+    "org": "Florida Department of Environmental Protection · Tallahassee, FL",
+    "location": "Tallahassee, FL",
+    "deadline": "December 2, 2026",
+    "deadline_date": "2026-12-02",
+    "badge": "Good fit",
+    "url": "https://jobs.myflorida.com/job/TALLAHASSEE-OPS-ENVIRONMENTAL-SPECIALIST-I-37940046-FL-32399/1451920200/",
+    "metaLine": "Tallahassee, FL · career · $23.75 per hour · by Dec 2",
+    "body": "Temporary lab position in Environmental Assessment and Restoration's Biology Program supporting bench biology and aquatic toxicity testing used to assess impacts on Florida waters. A relevant bachelor's degree substitutes for the four years of experience. Published pay: $23.75 per hour. Apply by December 2, 2026.",
+    "desc": "Aquatic toxicity and water-quality lab work fits her trace-metal sediment and water-quality interests.",
+    "pills": [
+      "FL",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$23.75 per hour",
+    "url_label": "OPS Environmental Specialist I, Biology and Toxicology Laboratory - Tallahassee, FL — Florida Department of Environmental Protection, Tallahassee, FL",
+    "links": [
+      {
+        "href": "https://jobs.myflorida.com/job/TALLAHASSEE-OPS-ENVIRONMENTAL-SPECIALIST-I-37940046-FL-32399/1451920200/",
+        "label": "🔗 OPS Environmental Specialist I, Biology and Toxicology Laboratory - Tallahassee, FL — Florida Department of Environmental Protection, Tallahassee, FL"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southeast & Appalachia",
+    "id": "item-3269",
+    "title": "GIS Mapping Analyst I - Tallahassee, FL — Florida Department of Transportation, Tallahassee, FL",
+    "org": "Florida Department of Transportation · Tallahassee, FL",
+    "location": "Tallahassee, FL",
+    "deadline": "December 9, 2026",
+    "deadline_date": "2026-12-09",
+    "badge": "Strong fit",
+    "url": "https://jobs.myflorida.com/job/TALLAHASSEE-GIS-MAPPING-ANALYST-I-55003655-FL-32399/1419331400/",
+    "metaLine": "Tallahassee, FL · career · $47,295.46 - $54,600.00 per year · by Dec 9",
+    "body": "Entry-level GIS analyst role producing and maintaining spatial data and maps for the state transportation agency. Minimum is one year of experience with GIS software. Published pay: $47,295.46 - $54,600.00 per year. Apply by December 9, 2026.",
+    "desc": "Uses her multi-criteria GIS suitability skills; the work also touches environmental permitting data.",
+    "pills": [
+      "FL",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$47,295.46 - $54,600.00 per year",
+    "url_label": "GIS Mapping Analyst I - Tallahassee, FL — Florida Department of Transportation, Tallahassee, FL",
+    "links": [
+      {
+        "href": "https://jobs.myflorida.com/job/TALLAHASSEE-GIS-MAPPING-ANALYST-I-55003655-FL-32399/1419331400/",
+        "label": "🔗 GIS Mapping Analyst I - Tallahassee, FL — Florida Department of Transportation, Tallahassee, FL"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southeast & Appalachia",
+    "id": "item-3270",
+    "title": "Forestry Technician I, Educational State Forest Ranger - Caldwell County, NC — North Carolina Forest Service (NC Department of Agriculture and Consumer Services), Lenoir, NC",
+    "org": "North Carolina Forest Service (NC Department of Agriculture and Consumer Services) · Lenoir, NC",
+    "location": "Lenoir, NC",
+    "deadline": "December 8, 2026",
+    "deadline_date": "2026-12-08",
+    "badge": "Good fit",
+    "url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Caldwell-County-NC/Forestry-Technician-I---Educational-State-Forest-Ranger_JR-128881",
+    "metaLine": "Lenoir, NC · career · Recruitment range $44,199 - $65, · by Dec 8",
+    "body": "Ranger at an Educational State Forest delivering environmental education programs, maintaining trails and facilities, and supporting forest resource management. An associate degree in an environmental or natural science curriculum qualifies. Published pay: Recruitment range $44,199 - $65,408 per year. Apply by December 8, 2026.",
+    "desc": "Environmental science degree qualifies and combines field work with outreach in the Blue Ridge foothills.",
+    "pills": [
+      "NC",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "Recruitment range $44,199 - $65,408 per year",
+    "url_label": "Forestry Technician I, Educational State Forest Ranger - Caldwell County, NC — North Carolina Forest Service (NC Department of Agriculture and Consumer Services), Lenoir, NC",
+    "links": [
+      {
+        "href": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Caldwell-County-NC/Forestry-Technician-I---Educational-State-Forest-Ranger_JR-128881",
+        "label": "🔗 Forestry Technician I, Educational State Forest Ranger - Caldwell County, NC — North Carolina Forest Service (NC Department of Agriculture and Consumer Services), Lenoir, NC"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southeast & Appalachia",
+    "id": "item-3271",
+    "title": "Biologist I, Wildlife - Barbour County (Wildlife Management District IV), AL — Alabama Department of Conservation & Natural Resources, Barbour County, AL",
+    "org": "Alabama Department of Conservation & Natural Resources · Barbour County, AL",
+    "location": "Barbour County, AL",
+    "deadline": "December 9, 2026",
+    "deadline_date": "2026-12-09",
+    "badge": "Strong fit",
+    "url": "https://www.governmentjobs.com/careers/alabama/jobs/5547881",
+    "metaLine": "Barbour County, AL · career · $38,188.80 - $73,953.60 per year · by Dec 9",
+    "body": "Entry-level professional biologist position in Wildlife Management District IV doing field and laboratory projects on state fish, wildlife and plant resources. Minimum requirement is a bachelor's degree in wildlife, biology, ecology or a related field; no experience listed. Published pay: $38,188.80 - $73,953.60 per year. Apply by December 9, 2026.",
+    "desc": "BS-only entry into a state wildlife-biologist track that matches her wildlife ecology, camera-trap and small-mammal skills.",
+    "pills": [
+      "AL",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$38,188.80 - $73,953.60 per year",
+    "url_label": "Biologist I, Wildlife - Barbour County (Wildlife Management District IV), AL — Alabama Department of Conservation & Natural Resources, Barbour County, AL",
+    "links": [
+      {
+        "href": "https://www.governmentjobs.com/careers/alabama/jobs/5547881",
+        "label": "🔗 Biologist I, Wildlife - Barbour County (Wildlife Management District IV), AL — Alabama Department of Conservation & Natural Resources, Barbour County, AL"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southeast & Appalachia",
+    "id": "item-3272",
+    "title": "OPS Biological Scientist II, Freshwater Fisheries - Eustis, FL — Florida Fish and Wildlife Conservation Commission (Fish & Wildlife Research Institute), Eustis, FL",
+    "org": "Florida Fish and Wildlife Conservation Commission (Fish & Wildlife Research Institute) · Eustis, FL",
+    "location": "Eustis, FL",
+    "deadline": "December 6, 2026",
+    "deadline_date": "2026-12-06",
+    "badge": "Strong fit",
+    "url": "https://jobs.myflorida.com/job/EUSTIS-OPS-BIOLOGICAL-SCIENTIST-II-77907459-FL-32726/1453337500/",
+    "metaLine": "Eustis, FL · career · $20 per hour · by Dec 6",
+    "body": "Temporary biological scientist position with the Freshwater Fisheries research group at the Fish & Wildlife Research Institute. Minimum is a biological sciences bachelor's degree plus one year of professional field or lab experience. Published pay: $20 per hour. Apply by December 6, 2026.",
+    "desc": "Research-institute field and lab experience in aquatic ecology, with her BS plus capstone sampling experience near the minimum.",
+    "pills": [
+      "FL",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$20 per hour",
+    "url_label": "OPS Biological Scientist II, Freshwater Fisheries - Eustis, FL — Florida Fish and Wildlife Conservation Commission (Fish & Wildlife Research Institute), Eustis, FL",
+    "links": [
+      {
+        "href": "https://jobs.myflorida.com/job/EUSTIS-OPS-BIOLOGICAL-SCIENTIST-II-77907459-FL-32726/1453337500/",
+        "label": "🔗 OPS Biological Scientist II, Freshwater Fisheries - Eustis, FL — Florida Fish and Wildlife Conservation Commission (Fish & Wildlife Research Institute), Eustis, FL"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southeast & Appalachia",
+    "id": "item-3273",
+    "title": "Wildlife Conservation Technician I - Mills River (Transylvania County), NC — North Carolina Wildlife Resources Commission, Mills River, NC",
+    "org": "North Carolina Wildlife Resources Commission · Mills River, NC",
+    "location": "Mills River, NC",
+    "deadline": "December 3, 2026",
+    "deadline_date": "2026-12-03",
+    "badge": "Top recommendation",
+    "url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Transylvania-County-NC/Mills-River-Conservation-Technician-I_JR-128761",
+    "metaLine": "Mills River, NC · career · by Dec 3",
+    "body": "Full-time technician on Land and Water Access game lands (Mills River area) doing habitat management, boundary marking, construction and maintenance, and data collection supporting wildlife programs. Requires an associate degree plus two years of experience, or an equivalent combination of education and experience. Pay/stipend not published on the posting. Apply by December 3, 2026.",
+    "desc": "NC Wildlife technician job in the mountains near WCU. That is her home ground, and it is a state-agency foot in the door.",
+    "pills": [
+      "NC",
+      "career"
+    ],
+    "employer_type": "government",
+    "url_label": "Wildlife Conservation Technician I - Mills River (Transylvania County), NC — North Carolina Wildlife Resources Commission, Mills River, NC",
+    "links": [
+      {
+        "href": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Transylvania-County-NC/Mills-River-Conservation-Technician-I_JR-128761",
+        "label": "🔗 Wildlife Conservation Technician I - Mills River (Transylvania County), NC — North Carolina Wildlife Resources Commission, Mills River, NC"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southeast & Appalachia",
+    "id": "item-3274",
+    "title": "Wildlife Conservation Technician I - Suggs Mill (Bladen County), NC — North Carolina Wildlife Resources Commission, Suggs Mill, NC",
+    "org": "North Carolina Wildlife Resources Commission · Suggs Mill, NC",
+    "location": "Suggs Mill, NC",
+    "deadline": "December 9, 2026",
+    "deadline_date": "2026-12-09",
+    "badge": "Strong fit",
+    "url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Bladen-County-NC/Suggs-Mill-Conservation-Technician-I--LAWA---60034124-_JR-129050-1",
+    "metaLine": "Suggs Mill, NC · career · by Dec 9",
+    "body": "Full-time technician on Suggs Mill Pond Game Land managing habitat, prescribed fire and public access, and collecting wildlife management data. Requires an associate degree plus two years of experience, or an equivalent combination of education and experience. Pay/stipend not published on the posting. Apply by December 9, 2026.",
+    "desc": "Coastal-plain game-land technician role that builds field management experience for a later biologist track.",
+    "pills": [
+      "NC",
+      "career"
+    ],
+    "employer_type": "government",
+    "url_label": "Wildlife Conservation Technician I - Suggs Mill (Bladen County), NC — North Carolina Wildlife Resources Commission, Suggs Mill, NC",
+    "links": [
+      {
+        "href": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Bladen-County-NC/Suggs-Mill-Conservation-Technician-I--LAWA---60034124-_JR-129050-1",
+        "label": "🔗 Wildlife Conservation Technician I - Suggs Mill (Bladen County), NC — North Carolina Wildlife Resources Commission, Suggs Mill, NC"
       }
     ]
   }
