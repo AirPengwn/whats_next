@@ -5421,7 +5421,7 @@
       "Mountain West"
     ],
     "metaLine": "AmeriCorps · ~$1,200/biwk + ed award · next cycle opens Aug 2026",
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "deadline_date": "2026-11-30",
     "region": "Mountain West",
@@ -14222,7 +14222,8 @@
     "id": "item-314",
     "start_date": "2026-07-31",
     "relocation": "tight",
-    "url2": "https://jobs.rwfm.tamu.edu/view-job/?id=117657"
+    "url2": "https://jobs.rwfm.tamu.edu/view-job/?id=117657",
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -32741,7 +32742,8 @@
       "Open to late November"
     ],
     "start_date": "2026-11-27",
-    "relocation": "lead"
+    "relocation": "lead",
+    "expired": true
   },
   {
     "type": "Internship",
@@ -39780,7 +39782,8 @@
       "Same employer as a role you saved"
     ],
     "start_date": "2026-11-30",
-    "relocation": "lead"
+    "relocation": "lead",
+    "expired": true
   },
   {
     "type": "Service / Corps",
@@ -39915,7 +39918,7 @@
       "kind": "s-new",
       "label": "✨ New — August 17, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "deadline_date": "2026-11-30",
     "region": "Southeast & Appalachia",
@@ -56510,7 +56513,7 @@
       "kind": "s-new",
       "label": "✨ New — September 7, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Midwest & Great Plains",
     "id": "item-1306",
@@ -60200,7 +60203,8 @@
     ],
     "start": "After September 1, 2026 (open now)",
     "relocation": "unknown",
-    "deadline_date": "2026-11-30"
+    "deadline_date": "2026-11-30",
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -76186,7 +76190,8 @@
     "deadline_date": "2026-11-27",
     "start_date": "2027-01-18",
     "housing_provided": false,
-    "relocation": "lead"
+    "relocation": "lead",
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -76428,7 +76433,7 @@
       "kind": "s-new",
       "label": "✨ New — September 29, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Southwest",
     "id": "item-1760",
@@ -77467,7 +77472,7 @@
       "kind": "s-new",
       "label": "✨ New — September 29, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Southeast & Appalachia",
     "id": "item-1782",
@@ -81787,7 +81792,7 @@
       "kind": "s-new",
       "label": "✨ New — September 29, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Northeast",
     "id": "item-1877",
@@ -82347,7 +82352,7 @@
       "kind": "s-new",
       "label": "✨ New — October 6, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Southwest",
     "id": "item-1890",
@@ -82994,7 +82999,7 @@
       "kind": "s-new",
       "label": "✨ New — October 6, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "West Coast / Pacific",
     "id": "item-1905",
@@ -83733,7 +83738,8 @@
     "start": "Early to mid-January 2027",
     "deadline_date": "2026-11-30",
     "start_date": "2027-01-04",
-    "housing_provided": true
+    "housing_provided": true,
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -83772,7 +83778,8 @@
       "$14/hr"
     ],
     "start": "Winter–spring 2027",
-    "deadline_date": "2026-11-30"
+    "deadline_date": "2026-11-30",
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -84437,7 +84444,8 @@
     "start": "January 4, 2027",
     "deadline_date": "2026-11-29",
     "start_date": "2027-01-04",
-    "housing_provided": true
+    "housing_provided": true,
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -87120,7 +87128,8 @@
       "Northern Canada",
       "CAD $40–46/hr"
     ],
-    "deadline_date": "2026-11-25"
+    "deadline_date": "2026-11-25",
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -88990,7 +88999,8 @@
         "href": "https://www.swca.com/careers/current-openings/assistant-project-biologist-wetlands-15722/",
         "label": "🔗 Assistant Project Biologist — Wetlands: delineations, functional assessments and Nationwide Permit PCNs (SWCA Environmental Consultants, Austin TX)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -90123,7 +90133,8 @@
         "href": "https://www.bfsengr.com/index.php/careers/",
         "label": "🔗 Stormwater Specialist — construction stormwater (CSGP) and MS4 compliance projects (Butler, Fairman & Seufert, Fort Wayne IN)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -91479,7 +91490,8 @@
         "href": "https://www.conservationjobboard.com/job-listing-farmland-protection-specialist-east-aurora-new-york/9330294883",
         "label": "🔗 Farmland Protection Specialist — farmland conservation easement projects (Western New York Land Conservancy, East Aurora NY)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -91523,7 +91535,8 @@
         "label": "🔗 Second posting"
       }
     ],
-    "url2": "https://www.kentcd.org/jobs/engineering-planning-surveying-technician-ii/"
+    "url2": "https://www.kentcd.org/jobs/engineering-planning-surveying-technician-ii/",
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -91764,7 +91777,8 @@
         "href": "https://www.huronpines.org/jobs",
         "label": "🔗 Restoration Field Specialist — invasive species, native plantings and seasonal crew supervision (Huron Pines, Alpena MI)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -93109,7 +93123,7 @@
       "kind": "s-new",
       "label": "✨ New — October 20, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Midwest & Great Plains",
     "id": "item-2155",
@@ -93272,7 +93286,7 @@
       "kind": "s-new",
       "label": "✨ New — October 20, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Midwest & Great Plains",
     "id": "item-2159",
@@ -96043,7 +96057,8 @@
         "href": "https://www.conservationjobboard.com/job-listing-trails-technician-laguna-beach-california/7577254832",
         "label": "🔗 Trails Technician (temporary) — trail work and conservation field crew support in Laguna Coast Wilderness Park (Laguna Canyon Foundation, Laguna Beach CA)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Service / Corps",
@@ -98654,7 +98669,7 @@
       "kind": "s-new",
       "label": "✨ New — October 20, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Southeast & Appalachia",
     "id": "item-2293",
@@ -99317,7 +99332,8 @@
         "href": "https://pheasantsforever.org/about-us/careers/",
         "label": "🔗 Employer careers page"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -99407,7 +99423,8 @@
         "href": "https://www.jonesctr.org/jobs/",
         "label": "🔗 Employer careers page"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -99498,7 +99515,7 @@
       "kind": "s-new",
       "label": "✨ New — October 27, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Northeast",
     "id": "item-2313",
@@ -100045,7 +100062,7 @@
       "kind": "s-new",
       "label": "✨ New — October 27, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Midwest & Great Plains",
     "id": "item-2327",
@@ -101454,7 +101471,8 @@
         "href": "https://www.conservationjobboard.com/job-listing-james-river-association---coastal-restoration-engagement-and-outreach-coordinator-williamsburg-virginia/9492168137",
         "label": "🔗 Coastal Restoration Engagement and Outreach Coordinator (2-year, entry level) — living shorelines and coastal restoration program (James River Association, Williamsburg VA)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Internship",
@@ -103290,7 +103308,7 @@
       "kind": "s-new",
       "label": "✨ New — October 27, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Southwest",
     "id": "item-2407",
@@ -103397,7 +103415,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=119648",
         "label": "🔗 Fire Adapted Communities Program Coordinator — FAC New Mexico learning network (Forest Stewards Guild, Santa Fe NM)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -103837,7 +103856,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=119696",
         "label": "🔗 Wildlife Biologist — intertribal wildlife management for the Jamestown and Port Gamble S'Klallam Tribes (Point No Point Treaty Council, Kingston WA)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -103877,7 +103897,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=119697",
         "label": "🔗 Wildlife Monitoring Technician (~20 generalists plus bird specialists, 2027 season) — statewide Iowa wildlife monitoring (Iowa State University)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Graduate Program",
@@ -104166,7 +104187,8 @@
         "href": "https://nokuse.org",
         "label": "🔗 Nokuse Land Conservancy"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Graduate Program",
@@ -105358,7 +105380,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=119859",
         "label": "🔗 Restoration Forester, Private Lands (Virginia) — American Forests, Marion VA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -105759,7 +105782,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=119903",
         "label": "🔗 Habitat Technician — habitat and land management crew (Cornerstone Habitat & Land Management, Jackson OH)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -105798,7 +105822,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=119904",
         "label": "🔗 Forest Wildlife Specialist — Hoosier National Forest (Ruffed Grouse Society & American Woodcock Society, Tell City IN)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -105837,7 +105862,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=119902",
         "label": "🔗 Short-term lab and field technician (2) — chorus frog behavior and acoustic signals (Lemmon Lab, Florida State University)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -105877,7 +105903,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=119895",
         "label": "🔗 Habitat GIS and Data Management Specialist 2 (PSMFC, Portland OR)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -106320,7 +106347,7 @@
       "kind": "s-new",
       "label": "✨ New — November 3, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Southwest",
     "id": "item-2487",
@@ -106909,7 +106936,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=119838",
         "label": "🔗 Biological Science Technician (Wildlife) — USDA APHIS Wildlife Services - Minnesota, Grand Rapids, MN"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -107184,7 +107212,7 @@
       "kind": "s-new",
       "label": "✨ New — November 3, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Midwest & Great Plains",
     "id": "item-2510",
@@ -107257,7 +107285,7 @@
       "kind": "s-new",
       "label": "✨ New — November 3, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Mountain West",
     "id": "item-2515",
@@ -107726,7 +107754,8 @@
         "href": "https://www.usajobs.gov/job/890545300",
         "label": "🔗 Rangeland Management Specialist (GS-7 to 11) — Bureau of Land Management, Alturas, Needles, Palm Springs, Ridgecrest, CA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -109826,7 +109855,8 @@
         "href": "https://www.conservationjobboard.com/job-listing-seasonal-tree-planters-fredericksburg-virginia/9266018377",
         "label": "🔗 Seasonal Tree Planter — fall 2026 reforestation crews across Virginia (Bending Branch Restoration, Fredericksburg VA)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -109865,7 +109895,8 @@
         "href": "https://www.conservationjobboard.com/job-listing-seasonal-crew-lead-fredericksburg-virginia/5879841549",
         "label": "🔗 Seasonal Crew Lead — fall 2026 reforestation projects across Virginia (Bending Branch Restoration, Fredericksburg VA)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -110022,7 +110053,8 @@
         "href": "https://www.conservationjobboard.com/job-listing-biologist-fergus-falls-minnesota/7069615239",
         "label": "🔗 Biologist — working lands, Living Lakes / Prairie Pothole Initiative with NRCS (Ducks Unlimited, Fergus Falls MN)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -110179,7 +110211,8 @@
         "href": "https://www.conservationjobboard.com/job-listing-seasonal-field-team---crewmember-nashville-tennessee/5540923863",
         "label": "🔗 Seasonal Field Team Crew Member — planting season tree care (Cumberland River Compact, Nashville TN)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -110218,7 +110251,8 @@
         "href": "https://www.conservationjobboard.com/job-listing-sandhills-prescribed-burn-association-coordinator-moore-county-preferred-north-carolina/4764879058",
         "label": "🔗 Sandhills Prescribed Burn Association Coordinator (Pheasants Forever & Quail Forever, Moore County NC / remote)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -111174,7 +111208,8 @@
         "href": "https://pheasantsforever.applytojob.com/apply/7vpTOjwuP4/Farm-Bill-Wildlife-Biologist-I-Or-II",
         "label": "🔗 Farm Bill Wildlife Biologist I or II — Pheasants Forever & Quail Forever, Ridgway, IL"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -111526,7 +111561,8 @@
         "href": "https://ruffedgrousesociety.org/wp-content/uploads/2026/11/Job-Posting-Forester-_-Huron-Manistee-National-Forest.pdf",
         "label": "🔗 Employer posting"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -111568,7 +111604,8 @@
         "href": "https://ruffedgrousesociety.org/wp-content/uploads/2026/11/Job-Posting-Forest-Wildlife-Specialist-_-Huron-Manistee-National-Forest.pdf",
         "label": "🔗 Employer posting"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -111642,7 +111679,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=119965",
         "label": "🔗 Temporary Conservation Technician (11-month) — NC Wildlife Resources Commission, Rhems, NC"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -111679,7 +111717,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=119939",
         "label": "🔗 Fish and Wildlife Technician I–III (Hatchery) — Texas Parks & Wildlife Department, Graford, TX"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -111716,7 +111755,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=119961",
         "label": "🔗 Natural Resources Specialist I–III (Wildlife District 1) — Texas Parks & Wildlife Department, Fort Davis, TX"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -111827,7 +111867,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=119993",
         "label": "🔗 Wildlife Field Technicians — Beach Mouse Response to Rocket Launches — University of Florida, Cape Canaveral / Titusville, FL"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -111869,7 +111910,8 @@
         "href": "https://www.azstatejobs.gov/jobs/fisheries-biologist-1-flagstaff-arizona-united-states-phoenix",
         "label": "🔗 Employer posting"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Service / Corps",
@@ -111953,7 +111995,8 @@
         "href": "https://pheasantsforever.org/about-us/careers/",
         "label": "🔗 Employer posting"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -112116,7 +112159,8 @@
         "href": "https://idfg.idaho.gov/job",
         "label": "🔗 Employer posting"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -112317,7 +112361,8 @@
         "href": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7deee1c0-b159-4fdc-8bdb-3f1d87c47510&ccId=19000101_000001&lang=en_US&selectedMenuKey=CurrentOpenings&jobId=598497",
         "label": "🔗 Employer posting"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -112359,7 +112404,8 @@
         "href": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7deee1c0-b159-4fdc-8bdb-3f1d87c47510&ccId=19000101_000001&lang=en_US&selectedMenuKey=CurrentOpenings&jobId=598498",
         "label": "🔗 Employer posting"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -112640,7 +112686,8 @@
         "href": "https://www.governmentjobs.com/careers/marinwater/jobs/5521877/watershed-aide-seasonal?pagetype=jobOpportunitiesJobs",
         "label": "🔗 Watershed Aide (Seasonal) — Marin Municipal Water District, Fairfax, CA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -112798,7 +112845,7 @@
       "kind": "s-new",
       "label": "✨ New — November 10, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Northeast",
     "id": "item-2659",
@@ -112835,7 +112882,7 @@
       "kind": "s-new",
       "label": "✨ New — November 10, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Northeast",
     "id": "item-2660",
@@ -112898,7 +112945,8 @@
         "href": "https://www.conservationjobboard.com/job-listing-environmental-scientist-jc-538016-rancho-cordova-california/5466964914",
         "label": "🔗 Environmental Scientist (Irrigated Lands Regulatory Program, JC-538016) — California State Water Resources Control Board, Rancho Cordova, CA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -112934,7 +112982,8 @@
         "href": "https://www.conservationjobboard.com/job-listing-resource-conservationist---urban-specialist-elk-grove-village-illinois/6025513599",
         "label": "🔗 Resource Conservationist – Urban Specialist — North Cook County Soil & Water Conservation District, Elk Grove Village, IL"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Internship",
@@ -113309,7 +113358,8 @@
         "href": "https://www.conservationjobboard.com/job-listing-trails-and-natural-lands-technician-charlottesville-virginia/5452421420",
         "label": "🔗 Trails and Natural Lands Technician — Thomas Jefferson Foundation (Monticello), Charlottesville, VA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -113384,7 +113434,8 @@
         "href": "https://www.conservationjobboard.com/job-listing-seasonal-project-prep-crew-fredericksburg-virginia/5072403647",
         "label": "🔗 Seasonal Project Prep Crew — Bending Branch Restoration, Fredericksburg, VA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -113658,7 +113709,7 @@
       "kind": "s-new",
       "label": "✨ New — November 10, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Midwest & Great Plains",
     "id": "item-2682",
@@ -113803,7 +113854,7 @@
       "kind": "s-new",
       "label": "✨ New — November 10, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Midwest & Great Plains",
     "id": "item-2686",
@@ -114727,7 +114778,8 @@
         "href": "https://www.usajobs.gov/job/890976400",
         "label": "🔗 Rangeland Management Specialist GS-5/7/9 — Bureau of Land Management, Battle Mountain, Elko or Winnemucca, NV"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -114802,7 +114854,8 @@
         "href": "https://www.usajobs.gov/job/891027100",
         "label": "🔗 Rangeland Management Specialist GS-5/7/9 — Bureau of Land Management, Havre, Lewistown or Miles City, MT"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -114839,7 +114892,8 @@
         "href": "https://www.usajobs.gov/job/891045600",
         "label": "🔗 Rangeland Management Specialist GS-7/9 — Bureau of Land Management, Alturas, Needles, Palm Springs or Ridgecrest, CA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -115111,7 +115165,7 @@
       "kind": "s-new",
       "label": "✨ New — November 10, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Mountain West",
     "id": "item-2721",
@@ -115356,7 +115410,8 @@
         "href": "https://landtrustalliance.org/job-board/land-conservation-specialist-1793721798235",
         "label": "🔗 Land Conservation Specialist — Finger Lakes Land Trust, Ithaca, NY"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -115393,7 +115448,8 @@
         "href": "https://www.governmentjobs.com/careers/wyoming/jobs/5537097-0/ais-lead-technician-2026-02659",
         "label": "🔗 AIS Lead Technician (Aquatic Invasive Species Crew Lead, 9-month contract) 2026-02659 — Wyoming Game and Fish Department, Cheyenne, Evanston, Casper, Glendo, Beulah, or Newcastle, WY"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -115727,7 +115783,8 @@
         "href": "https://ecoworks.eco.ca/jobs/795058582-environmental-field-technician",
         "label": "🔗 Environmental Field Technician — ParklandGEO, Red Deer, AB"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -115878,7 +115935,8 @@
         "href": "https://ecoworks.eco.ca/jobs/791297680-environmental-technician",
         "label": "🔗 Environmental Technician — Coeur Mining, British Columbia (mine site)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -115915,7 +115973,8 @@
         "href": "https://ecoworks.eco.ca/jobs/783673375-environmental-scientist-environmental-professional",
         "label": "🔗 Environmental Scientist / Environmental Professional (Northern BC) — McElhanney, Prince George, BC"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -116188,7 +116247,7 @@
       "kind": "s-new",
       "label": "✨ New — November 17, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Southeast & Appalachia",
     "id": "item-2750",
@@ -116475,7 +116534,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120159",
         "label": "🔗 Habitat Specialist I — Pheasants Forever & Quail Forever / Missouri DNR, Neosho MO"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -116512,7 +116572,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120160",
         "label": "🔗 Habitat Specialist I — Pheasants Forever & Quail Forever, Farmington MO"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -116659,7 +116720,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120069",
         "label": "🔗 Field Ecologist — Second Nature Ecology + Design, San Jose CA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -116697,7 +116759,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120197",
         "label": "🔗 Wildlife Acoustic Technician (4–6 positions) — Sierra Nevada Acoustic Monitoring Project, UW-Madison Peery Lab"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -117145,7 +117208,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120142",
         "label": "🔗 Wildlife Biologist 1/2 — Georgia DNR Wildlife Resources Division, Social Circle GA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -117419,7 +117483,7 @@
       "kind": "s-new",
       "label": "✨ New — November 17, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Prairies (AB/SK/MB)",
     "id": "item-2783",
@@ -117521,7 +117585,8 @@
         "href": "https://www.conservationjobboard.com/job-listing-land-steward-conway-new-hampshire/4981623932",
         "label": "🔗 Land Steward — Upper Saco Valley Land Trust, Conway NH"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -117558,7 +117623,8 @@
         "href": "https://www.conservationjobboard.com/job-listing-streamside-projects-coordinator-state-college-pa-pennsylvania/6757271407",
         "label": "🔗 Streamside Projects Coordinator — ClearWater Conservancy, State College PA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -117596,7 +117662,8 @@
         "href": "https://www.conservationjobboard.com/job-listing-lwcf-gis-and-compliance-assistant-littleton-colorado/6588128568",
         "label": "🔗 LWCF GIS and Compliance Assistant — Colorado Parks and Wildlife, Littleton CO"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -117682,7 +117749,7 @@
       "kind": "s-new",
       "label": "✨ New — November 17, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "West Coast / Pacific",
     "id": "item-2790",
@@ -117745,7 +117812,8 @@
         "href": "https://www.conservationjobboard.com/job-listing-physical-science-technician-mammoth-lakes-california/7746685298",
         "label": "🔗 Physical Science Technician — Devils Postpile National Monument, Mammoth Lakes CA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -117783,7 +117851,8 @@
         "href": "https://www.conservationjobboard.com/job-listing-forest-management-program-wildlife-biologist-missoula-montana/8767393716",
         "label": "🔗 Forest Management Program Wildlife Biologist — Montana DNRC, Missoula MT"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -117820,7 +117889,8 @@
         "href": "https://www.conservationjobboard.com/job-listing-herpetologist-san-diego-california/1213265637",
         "label": "🔗 Herpetologist — San Diego Natural History Museum"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -117857,7 +117927,8 @@
         "href": "https://www.conservationjobboard.com/job-listing-nature-based-climate-solutions-data-scientist-junior-specialist-santa-barbara-california/5895421557",
         "label": "🔗 Nature-based Climate Solutions Data Scientist (Junior Specialist) — Environmental Markets Lab, UC Santa Barbara"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -117931,7 +118002,8 @@
         "href": "https://www.conservationjobboard.com/job-listing-aquatic-invasive-species-coordinator-cortland-new-york/2693117392",
         "label": "🔗 Aquatic Invasive Species Coordinator — Cornell University, Cortland NY"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -117967,7 +118039,8 @@
         "href": "https://www.usajobs.gov/job/892909600",
         "label": "🔗 Biological Science Technician (Seasonal) - NPS Northeast parks — National Park Service (Northeast Region Seasonal Staffing), Multiple parks incl. Boston MA; Patten ME; Patchogue NY; Beach Lake PA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -118116,7 +118189,8 @@
         "href": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=228717",
         "label": "🔗 Forestry Technician 1 (temporary) - State Forests, St. Lawrence County — NYS Department of Environmental Conservation, Potsdam, NY"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -118153,7 +118227,8 @@
         "href": "https://www.governmentjobs.com/careers/pabureau/jobs/5545818",
         "label": "🔗 Surface Mine Conservation Inspector Trainee (Environmental Trainee) — Pennsylvania Department of Environmental Protection, New Stanton, PA (Westmoreland County)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Internship",
@@ -118227,7 +118302,8 @@
         "href": "https://www.conservationjobboard.com/job-listing-stream-restoration-project-manager-dover-foxcroft-maine/5690664204",
         "label": "🔗 Stream Restoration Project Manager — Piscataquis County Soil and Water Conservation District, Dover-Foxcroft, ME"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Internship",
@@ -118485,7 +118561,8 @@
         "href": "https://www.usajobs.gov:443/job/889473600",
         "label": "🔗 Rangeland Management Specialist — BLM, Multiple Locations (USAJOBS 889473600)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -118595,7 +118672,8 @@
         "href": "https://www.usajobs.gov:443/job/892818000",
         "label": "🔗 Forestry Technician (IPM) Seasonal — NPS, West Glacier, Montana (USAJOBS 892818000)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -118631,7 +118709,8 @@
         "href": "https://www.usajobs.gov:443/job/892821200",
         "label": "🔗 Forestry Technician (IPM) Seasonal — NPS, West Glacier, Montana (USAJOBS 892821200)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -118667,7 +118746,8 @@
         "href": "https://www.usajobs.gov:443/job/892827700",
         "label": "🔗 Forestry Technician (IPM) Seasonal — NPS, West Glacier, Montana (USAJOBS 892827700)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -118955,7 +119035,8 @@
         "href": "https://www.usajobs.gov:443/job/890545900",
         "label": "🔗 Rangeland Management Specialist — BLM, Multiple Locations (USAJOBS 890545900)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -119028,7 +119109,8 @@
         "href": "https://www.usajobs.gov:443/job/892515100",
         "label": "🔗 Biological Science Technician (Fisheries) — USACE, Pomeroy, Washington (USAJOBS 892515100)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -120173,7 +120255,8 @@
         "href": "https://jobs.myflorida.com/job/TALLAHASSEE-OPS-ENVIROMENTAL-SPECIALIST-II-37915044-FL-32399/1450306100/",
         "label": "🔗 OPS Environmental Specialist II - Florida Geological Survey field geophysics — Florida Department of Environmental Protection, Tallahassee, FL"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -120210,7 +120293,8 @@
         "href": "https://jobs.myflorida.com/job/GAINESVILLE-ENVIRONMENTAL-SPECIALIST-II-64053994-FL-32641/1419279800/",
         "label": "🔗 Environmental Specialist II - Onsite Sewage and Water Program (hydric soils, floodplains) — Florida Department of Health in Alachua County, Gainesville, FL"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -120247,7 +120331,8 @@
         "href": "https://www.governmentjobs.com/careers/sc/jobs/5547811",
         "label": "🔗 Natural Resource Technician II - WMA habitat development (Donnelley/Botany Bay/Edisto River) — South Carolina Department of Natural Resources, Colleton County, SC"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -120284,7 +120369,8 @@
         "href": "https://www.governmentjobs.com/careers/wv/jobs/5542922",
         "label": "🔗 Environmental Resources Specialist 2 - Land Restoration (Superfund/DoD) — West Virginia Department of Environmental Protection, Fairmont or Wheeling, WV (telework eligible)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -120321,7 +120407,8 @@
         "href": "https://www.usajobs.gov/job/892238100",
         "label": "🔗 Biological Science Laboratory Technician - Subtropical Horticulture Research Station, Miami — USDA Agricultural Research Service, Miami, FL"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -120358,7 +120445,8 @@
         "href": "https://www.usajobs.gov/job/892643300",
         "label": "🔗 Biological Science Technician - Fruit and Tree Nut Research, Byron, GA — USDA Agricultural Research Service, Byron, GA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -120395,7 +120483,8 @@
         "href": "https://www.usajobs.gov/job/892988700",
         "label": "🔗 Biological Science Technician - Sugarcane Production Research, Canal Point, FL — USDA Agricultural Research Service, Canal Point, FL"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Service / Corps",
@@ -120542,7 +120631,8 @@
         "href": "https://jobs.myflorida.com/job/ST-PETERSBURG-OPS-F&W-Biological-Scientist-II-77907404-FL-33701/1450545900/",
         "label": "🔗 OPS F&W Biological Scientist II - Fisheries-Independent Monitoring — Florida Fish and Wildlife Conservation Commission (FWRI), St. Petersburg, FL"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -120834,7 +120924,8 @@
         "href": "https://www.usajobs.gov/job/892629400",
         "label": "🔗 Biological Science Laboratory Technician — Potato, Pulse & Small Grains research (USDA-ARS)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -120871,7 +120962,8 @@
         "href": "https://www.governmentjobs.com/careers/iowa/jobs/5551557/environmental-specialist",
         "label": "🔗 Environmental Specialist — sovereign lands permits and spatial analysis (Iowa DNR)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -121020,7 +121112,8 @@
         "href": "https://www.usajobs.gov/job/893054500",
         "label": "🔗 Natural Resources Specialist (Direct Hire) — Omaha District, Army Corps of Engineers"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -121057,7 +121150,8 @@
         "href": "https://www.usajobs.gov:443/job/892338300",
         "label": "🔗 Biological Science Lab Technician GS-5/5 — USDA APHIS, Edinburg, TX (USAJOBS 892338300)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -121094,7 +121188,8 @@
         "href": "https://www.usajobs.gov:443/job/892338500",
         "label": "🔗 Biological Science Lab Technician GS-7/7 — USDA APHIS, Edinburg, TX (USAJOBS 892338500)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -121131,7 +121226,8 @@
         "href": "https://www.usajobs.gov:443/job/892592300",
         "label": "🔗 Agricultural Science Research Technician GS-5/9 — USDA ARS, College Station, TX (USAJOBS 892592300)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -121168,7 +121264,8 @@
         "href": "https://www.usajobs.gov:443/job/892759300",
         "label": "🔗 Agricultural Science Research Technician GS-7/9 — USDA ARS, Mississippi State, MS (USAJOBS 892759300)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -121280,7 +121377,8 @@
         "href": "https://www.usajobs.gov/job/893028500",
         "label": "🔗 Wildland Firefighter (Fire Effects and Fuels Monitoring) (Seasonal), GW-5/6 - Grand Canyon (Direct Hire) — U.S. Department of the Interior, Wildland Fire Service, Grand Canyon, AZ (also CA and other duty stations)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -121438,7 +121536,7 @@
       "kind": "s-new",
       "label": "✨ New — November 17, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Mountain West",
     "id": "item-2892",
@@ -121500,7 +121598,8 @@
         "href": "https://mtstatejobs.taleo.net/careersection/200/jobdetail.ftl?job=26142814",
         "label": "🔗 Wildlife Habitat Conservation Steward (Wildlife Stewardship Technician) — Montana Fish, Wildlife & Parks, Kalispell (Region 1), MT"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -122016,7 +122115,8 @@
         "href": "https://nature.wd108.myworkdayjobs.com/ExternalCareers/job/Remote---South-Carolina/Andrew-Pickens-Forest-Recovery-Lead-Technician_JR104301",
         "label": "🔗 Andrew Pickens Forest Recovery Lead Technician (Hurricane Helene recovery, 5-year term) — The Nature Conservancy (South Carolina), Upstate South Carolina (remote/field, Sumter National Forest)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -122052,7 +122152,8 @@
         "href": "https://nature.wd108.myworkdayjobs.com/ExternalCareers/job/GEO--Remote---South-Carolina/Long-Cane-Forest-Recovery-Lead-Technician_JR104302",
         "label": "🔗 Long Cane Forest Recovery Lead Technician (Hurricane Helene recovery, 5-year term) — The Nature Conservancy (South Carolina), Western Piedmont, South Carolina (remote/field, Sumter National Forest)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -122304,7 +122405,8 @@
         "href": "https://www.usajobs.gov/job/893028200",
         "label": "🔗 Physical Scientist (Seasonal) — National Park Service, Anchorage, King Salmon, Port Alsworth, Alaska"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -122378,7 +122480,8 @@
         "href": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=525875",
         "label": "🔗 Environmental Scientist — Delta Stewardship Council, Sacramento, CA (hybrid)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -122595,7 +122698,8 @@
         "href": "https://www.governmentjobs.com/careers/marinwater/jobs/5522416/aquatic-ecologist",
         "label": "🔗 Aquatic Ecologist — Marin Water, Fairfax, CA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -122705,7 +122809,8 @@
         "href": "https://ecoinst.org/get-involved/work-with-us/",
         "label": "🔗 Avian Monitoring Technician (Salish Sea Estuaries) — Ecostudies Institute, Mt. Vernon, WA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Internship",
@@ -122853,7 +122958,8 @@
         "href": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=538427",
         "label": "🔗 Environmental Scientist (Aquatic/Fisheries Scientist), Bay-Delta Section — California State Water Resources Control Board, Sacramento, CA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Graduate Program",
@@ -123309,7 +123415,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=119949",
         "label": "🔗 Coastal Conservation Coordinator — Birds Georgia, Brunswick, GA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Service / Corps",
@@ -123499,7 +123606,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120367",
         "label": "🔗 Fisheries Assistant (Biological Science Assistant) REQ-210096 — Oregon Department of Fish and Wildlife, Enterprise, OR"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -123651,7 +123759,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120207",
         "label": "🔗 Spotted Owl Radio Telemetry Technician — University of Wisconsin - Madison, Cal-Ida, CA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -123689,7 +123798,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120272",
         "label": "🔗 Wildlife Biologist I/II (KK-50050) — Colville Tribes, Inchelium, WA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -124781,7 +124891,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120282",
         "label": "🔗 Private Lands Biologist — Ducks Unlimited, Boone, IA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -125117,7 +125228,8 @@
         "href": "https://www.usajobs.gov/job/892931300",
         "label": "🔗 Cartographic Technician (Seasonal) — National Park Service - Minute Man NHP, Concord, MA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -125226,7 +125338,8 @@
         "href": "https://www.usajobs.gov/job/893550700",
         "label": "🔗 Range Technician (Seasonal) — National Park Service - Curecanti NRA, Gunnison, CO"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -125263,7 +125376,8 @@
         "href": "https://www.usajobs.gov/job/892824900",
         "label": "🔗 Range Technician (Livestock) (Seasonal) — National Park Service - LBJ NHP, Johnson City, TX"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -125300,7 +125414,8 @@
         "href": "https://www.usajobs.gov/job/893156100",
         "label": "🔗 Biological Science Technician (Fish) — US Fish and Wildlife Service - Pendills Creek NFH, Brimley, MI"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -125374,7 +125489,8 @@
         "href": "https://www.usajobs.gov/job/893328700",
         "label": "🔗 Biological Science Technician - Field Unity Local Authority (FUL) — National Park Service - Virgin Islands NP, St. John, US Virgin Islands"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -125699,7 +125815,8 @@
         "href": "https://www.usajobs.gov/job/893203600",
         "label": "🔗 Physical Science Technician (Seasonal) — National Park Service, Jemez Springs NM; Bryce Canyon and Moab UT; Kemmerer WY (6 locations)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -125773,7 +125890,8 @@
         "href": "https://www.usajobs.gov/job/893850200",
         "label": "🔗 Biological Science Technician — US Fish and Wildlife Service - Mora NFH, Mora, NM"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -127265,7 +127383,7 @@
       "kind": "s-new",
       "label": "✨ New — November 24, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Mountain West",
     "id": "item-3049",
@@ -127303,7 +127421,7 @@
       "kind": "s-new",
       "label": "✨ New — November 24, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Mountain West",
     "id": "item-3050",
@@ -127341,7 +127459,7 @@
       "kind": "s-new",
       "label": "✨ New — November 24, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Mountain West",
     "id": "item-3051",
@@ -127417,7 +127535,7 @@
       "kind": "s-new",
       "label": "✨ New — November 24, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Mountain West",
     "id": "item-3053",
@@ -127681,7 +127799,7 @@
       "kind": "s-new",
       "label": "✨ New — November 24, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Southeast & Appalachia",
     "id": "item-3060",
@@ -128345,7 +128463,7 @@
       "kind": "s-new",
       "label": "✨ New — November 24, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "West Coast / Pacific",
     "id": "item-3078",
@@ -128408,7 +128526,8 @@
         "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=538867",
         "label": "🔗 Environmental Scientist (PI) - Boating and Waterways, California State Parks — California State Parks (Division of Boating and Waterways), Sacramento, CA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Internship",
@@ -128480,7 +128599,8 @@
         "href": "https://sites.evergreen.edu/mesweekly/job-water-resources-technician-i-ii-department-of-natural-resources-confederated-tribes-of-the-umatilla-indian-reservation-nixyaawii-governance-center-mission-oregon-confederated-tribes-of-the/",
         "label": "🔗 Water Resources Technician I/II - CTUIR Department of Natural Resources — Confederated Tribes of the Umatilla Indian Reservation, Mission, OR"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -128968,7 +129088,8 @@
         "href": "https://ecoworks.eco.ca/jobs/788868936-program-assistant-environmental-economy-grant-projects",
         "label": "🔗 Program Assistant (Environmental Economy & Grant Projects) - agroforestry and woodlot extension — Agroforestry and Woodlot Extension Society (AWES), Edmonton, AB"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -129043,7 +129164,8 @@
         "href": "https://lowerthames-conservation.on.ca/about-us/get-involved/employment/",
         "label": "🔗 Water Resource Analyst (12-month contract) - Lower Thames Valley Conservation Authority — Lower Thames Valley Conservation Authority, Chatham, ON"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -129230,7 +129352,8 @@
         "href": "https://www.governmentjobs.com/careers/sc/jobs/5533014/biologist-ii",
         "label": "🔗 Biologist II (Population Genetics, Marine Resources Research Institute) — South Carolina Department of Natural Resources, Charleston, SC"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -129452,6 +129575,1862 @@
       {
         "href": "https://www.conservationjobboard.com/job-listing-habitat-specialist-i-crossville-tennessee/3355742821",
         "label": "🔗 Habitat Specialist I (Crossville) — Pheasants Forever and Quail Forever, Crossville, TN"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Mountain West",
+    "id": "item-3108",
+    "title": "Biologist - Bureau of Reclamation Technical Service Center - Denver, CO — Bureau of Reclamation, Lakewood, CO",
+    "org": "Bureau of Reclamation · Lakewood, CO",
+    "location": "Lakewood, CO",
+    "deadline": "December 17, 2026",
+    "deadline_date": "2026-12-17",
+    "badge": "Reach",
+    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120410",
+    "metaLine": "Lakewood, CO · career · $73,142 to $108,251 per year · by Dec 17",
+    "body": "The Fisheries and Wildlife Resources Group within the Bureau of Reclamation's Technical Service Center in Denver, Colorado is looking to hire up to three GS-07/09/11 Biologists to work on studies within Reclamation project sites throughout the western United States. Published pay: $73,142 to $108,251 per year. Start: after 1/18/2027. Apply by December 17, 2026.",
+    "desc": "Federal biologist role at Reclamation's technical center — a reach on grade, but squarely her ecology/water background.",
+    "pills": [
+      "CO",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$73,142 to $108,251 per year",
+    "start": "after 1/18/2027",
+    "url_label": "Biologist - Bureau of Reclamation Technical Service Center - Denver, CO — Bureau of Reclamation, Lakewood, CO",
+    "links": [
+      {
+        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120410",
+        "label": "🔗 Biologist - Bureau of Reclamation Technical Service Center - Denver, CO — Bureau of Reclamation, Lakewood, CO"
+      }
+    ]
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southwest",
+    "id": "item-3109",
+    "title": "GIS Support Technician – AmeriCorps — Stewards Individual Placements, Texas (statewide/multiple sites)",
+    "org": "Stewards Individual Placements · Texas (statewide/multiple sites)",
+    "location": "Texas (statewide/multiple sites)",
+    "deadline": "January 8, 2027",
+    "deadline_date": "2027-01-08",
+    "badge": "Strong fit",
+    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120407",
+    "metaLine": "Texas (statewide/multiple sites) · service · $600 per week · by Jan 8",
+    "body": "Position Title: GIS Support Technician – AmeriCorps Conservation Legacy Program: Stewards Individual Placements Site Location: In office at either 1100 Old Santa Fe Trail, Santa Fe, NM 87505 or 909 First Avenue, Fifth Floor, Seattle, WA 98104. Teleservice eligible within commuting distance to NPS Santa Fe or Seattle office. Published pay: $600 per week. Start: 3/1/2027. Apply by January 8, 2027.",
+    "desc": "An AmeriCorps GIS placement that builds directly on her multi-criteria suitability GIS work.",
+    "pills": [
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$600 per week",
+    "start": "3/1/2027",
+    "url_label": "GIS Support Technician – AmeriCorps — Stewards Individual Placements, Texas (statewide/multiple sites)",
+    "links": [
+      {
+        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120407",
+        "label": "🔗 GIS Support Technician – AmeriCorps — Stewards Individual Placements, Texas (statewide/multiple sites)"
+      }
+    ]
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Mountain West",
+    "id": "item-3110",
+    "title": "Youth and Young Adult Conservation Crew Leader in Development - SCC Four Corners (Durango) - AmeriCorps — Sol Bochner, Durango, CO",
+    "org": "Southwest Conservation Corps — Four Corners (Conservation Legacy)",
+    "location": "Durango, CO",
+    "deadline": "May 3, 2027",
+    "deadline_date": "2027-05-03",
+    "badge": "Good fit",
+    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120397",
+    "metaLine": "Durango, CO · service · starting at $685 per week · by May 3",
+    "body": "Position Title: Youth and Young Adult Conservation Crew Leader in Development - SCC Four Corners (Durango) - AmeriCorps Conservation Legacy Program: Southwest Conservation Corps Site Location: Durango, CO Terms of Service: Start Date: 05/03/27 End Date: 08/06/27 or 11/06/27 AmeriCorps Slot Classification: 450 or 900 Hours (depending on end date) Benefits: Segal AmeriCorps Education Award of $1,956.35 or $3,697. Published pay: starting at $685 per week. Start: after 5/3/2027. Apply by May 3, 2027.",
+    "desc": "Her NCCC crew experience maps straight onto a corps leadership track.",
+    "pills": [
+      "CO",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "starting at $685 per week",
+    "start": "after 5/3/2027",
+    "url_label": "Youth and Young Adult Conservation Crew Leader in Development - SCC Four Corners (Durango) - AmeriCorps — Sol Bochner, Durango, CO",
+    "links": [
+      {
+        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120397",
+        "label": "🔗 Youth and Young Adult Conservation Crew Leader in Development - SCC Four Corners (Durango) - AmeriCorps — Sol Bochner, Durango, CO"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Mountain West",
+    "id": "item-3111",
+    "title": "Field & Logistics Specialist — Sol Bochner, Durango, CO",
+    "org": "Southwest Conservation Corps — Four Corners (Conservation Legacy)",
+    "location": "Durango, CO",
+    "deadline": "January 1, 2027",
+    "deadline_date": "2027-01-01",
+    "badge": "Good fit",
+    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120395",
+    "metaLine": "Durango, CO · career · starting at $21.10 per hour · by Jan 1",
+    "body": "Title: Field & Logistics Specialist Reports to: Adult/Youth Program Manager Location: SCC Four Corners Durango, CO Office Status: Seasonal, Full-time, Camping Program Dates: April 5, 2027 – October 29, 2027 Wages: $21. Published pay: starting at $21.10 per hour. Start: after 4/5/2027. Apply by January 1, 2027.",
+    "desc": "Field logistics for a conservation corps — uses her NCCC field-crew background.",
+    "pills": [
+      "CO",
+      "career"
+    ],
+    "employer_type": "non-profit",
+    "pay": "starting at $21.10 per hour",
+    "start": "after 4/5/2027",
+    "url_label": "Field & Logistics Specialist — Sol Bochner, Durango, CO",
+    "links": [
+      {
+        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120395",
+        "label": "🔗 Field & Logistics Specialist — Sol Bochner, Durango, CO"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southwest",
+    "id": "item-3112",
+    "title": "Prairie Steward & Groundskeeper — The Gundog Club, Damon, TX",
+    "org": "The Gundog Club · Damon, TX",
+    "location": "Damon, TX",
+    "deadline": "December 25, 2026",
+    "deadline_date": "2026-12-25",
+    "badge": "Good fit",
+    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120506",
+    "metaLine": "Damon, TX · career · $40,000 to $46,000 per year · by Dec 25",
+    "body": "We are hiring a full-time groundskeeper for our private sporting dog estate in Brazoria County. We are not looking for someone who just knows how to sit on a mower. We are looking for someone who takes pride in building a native prairie while also performing normal landscaping activities. Published pay: $40,000 to $46,000 per year. Start: between 12/28/2026 and 1/11/2027. Apply by December 25, 2026.",
+    "desc": "Prairie stewardship role — restoration and habitat management at a paid salary.",
+    "pills": [
+      "TX",
+      "career"
+    ],
+    "employer_type": "private",
+    "pay": "$40,000 to $46,000 per year",
+    "start": "between 12/28/2026 and 1/11/2027",
+    "url_label": "Prairie Steward & Groundskeeper — The Gundog Club, Damon, TX",
+    "links": [
+      {
+        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120506",
+        "label": "🔗 Prairie Steward & Groundskeeper — The Gundog Club, Damon, TX"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southeast & Appalachia",
+    "id": "item-3113",
+    "title": "Seasonal Environmental Monitor – Sea Turtle Nesting Surveys 2027 Indian River, St. Lucie, and Martin Counties, Florida — Ecological Associates, Inc., Hutchinson Island / Jupiter Island, FL",
+    "org": "Ecological Associates, Inc. · Hutchinson Island / Jupiter Island, FL",
+    "location": "Hutchinson Island / Jupiter Island, FL",
+    "deadline": "January 15, 2027",
+    "deadline_date": "2027-01-15",
+    "badge": "Good fit",
+    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120436",
+    "metaLine": "Hutchinson Island / Jupiter Island, FL · career · starting at $19 per hour · by Jan 15",
+    "body": "Multiple Locations: North Hutchinson Island (Indian River County), South Hutchinson Island (St. Lucie and Martin Counties), and Jupiter Island (Martin County) Position Type: Seasonal Duration: March 2027 to November 2027, dates may vary depending on nesting season Pay Classification/Compensation: Starting at $19. Published pay: starting at $19 per hour. Start: between 2/15/2027 and 5/15/2027. Apply by January 15, 2027.",
+    "desc": "Seasonal sea-turtle nesting monitor — paid field monitoring at a consultancy.",
+    "pills": [
+      "FL",
+      "career"
+    ],
+    "employer_type": "private",
+    "pay": "starting at $19 per hour",
+    "start": "between 2/15/2027 and 5/15/2027",
+    "url_label": "Seasonal Environmental Monitor – Sea Turtle Nesting Surveys 2027 Indian River, St. Lucie, and Martin Counties, Florida — Ecological Associates, Inc., Hutchinson Island / Jupiter Island, FL",
+    "links": [
+      {
+        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120436",
+        "label": "🔗 Seasonal Environmental Monitor – Sea Turtle Nesting Surveys 2027 Indian River, St. Lucie, and Martin Counties, Florida — Ecological Associates, Inc., Hutchinson Island / Jupiter Island, FL"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southeast & Appalachia",
+    "id": "item-3114",
+    "title": "Terrestrial Project Coordinator — Clemson University, Clemson, SC",
+    "org": "Clemson University · Clemson, SC",
+    "location": "Clemson, SC",
+    "deadline": "December 15, 2026",
+    "deadline_date": "2026-12-15",
+    "badge": "Reach",
+    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120433",
+    "metaLine": "Clemson, SC · career · up to $75,000 per year · by Dec 15",
+    "body": "Terrestrial Project Coordinator Compensation : $75,000 per year for 4 years Full insurance and benefits Start date: January 1, 2027 or as soon as possible thereafter Application deadline : December 4 to guarantee review Overview: We are seeking an enthusiastic candidate to lead coordination of a large, collaborative effort aimed at assessing terrestrial ecosystem responses to the effects of Hurri. Published pay: up to $75,000 per year. Start: after 1/1/2027. Apply by December 15, 2026.",
+    "desc": "University terrestrial ecology project coordination — a stretch on seniority but on-topic.",
+    "pills": [
+      "SC",
+      "career"
+    ],
+    "employer_type": "university",
+    "pay": "up to $75,000 per year",
+    "start": "after 1/1/2027",
+    "url_label": "Terrestrial Project Coordinator — Clemson University, Clemson, SC",
+    "links": [
+      {
+        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120433",
+        "label": "🔗 Terrestrial Project Coordinator — Clemson University, Clemson, SC"
+      }
+    ]
+  },
+  {
+    "type": "Internship",
+    "cat": "Internships",
+    "src": "erin_internships.html",
+    "src_label": "Internships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "National / Remote / Multiple",
+    "id": "item-3115",
+    "title": "USDA-FS Fire and Weather Analysis Hub Research Fellowship — Oak Ridge Associated Universities (ORAU), remote work allowed",
+    "org": "Oak Ridge Associated Universities (ORAU) · remote work allowed",
+    "location": "remote work allowed",
+    "deadline": "January 1, 2027",
+    "deadline_date": "2027-01-01",
+    "badge": "Good fit",
+    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120415",
+    "metaLine": "remote work allowed · internship · by Jan 1",
+    "body": "*Applications are reviewed on a rolling-basis and applications may close before the deadline. USDA Forest Service Office/Lab and Location: A fellowship opportunity is available with the US Department of Agriculture (USDA) Forest Service (FS) within the Forest Service Northern Research Station (NRS). The USDA Northeast Climate Hub is a joint effort among USDA agencies. This opportunity is intended to be virtual. Pay/stipend not published on the posting. Start: after 1/1/2027. Apply by January 1, 2027.",
+    "desc": "Remote ORISE fellowship with the Forest Service — a recent-grad federal research pathway.",
+    "pills": [
+      "internship"
+    ],
+    "employer_type": "government",
+    "start": "after 1/1/2027",
+    "url_label": "USDA-FS Fire and Weather Analysis Hub Research Fellowship — Oak Ridge Associated Universities (ORAU), remote work allowed",
+    "links": [
+      {
+        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120415",
+        "label": "🔗 USDA-FS Fire and Weather Analysis Hub Research Fellowship — Oak Ridge Associated Universities (ORAU), remote work allowed"
+      }
+    ]
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Midwest & Great Plains",
+    "id": "item-3116",
+    "title": "Biology Support Member - Upper Mississippi River National Wildlife and Fish Refuge (McGregor District) — American Conservation Experience, Harpers Ferry, IA",
+    "org": "American Conservation Experience · Harpers Ferry, IA",
+    "location": "Harpers Ferry, IA",
+    "deadline": "December 5, 2026",
+    "deadline_date": "2026-12-05",
+    "badge": "Strong fit",
+    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120449",
+    "metaLine": "Harpers Ferry, IA · service · $800 per week · by Dec 5",
+    "body": "Summary American Conservation Experience, a nonprofit Conservation Corps, in partnership with the U.S. Fish and Wildlife Service (FWS), is seeking one member to contribute to the forestry program and other biological projects under the mentorship of FWS Staff at Upper Mississippi River NWFR. For more information about ACE, please visit our website. Published pay: $800 per week. Start: 3/1/2027. Apply by December 5, 2026.",
+    "desc": "Biology support on a national wildlife refuge — direct USFWS field exposure.",
+    "pills": [
+      "IA",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$800 per week",
+    "start": "3/1/2027",
+    "url_label": "Biology Support Member - Upper Mississippi River National Wildlife and Fish Refuge (McGregor District) — American Conservation Experience, Harpers Ferry, IA",
+    "links": [
+      {
+        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120449",
+        "label": "🔗 Biology Support Member - Upper Mississippi River National Wildlife and Fish Refuge (McGregor District) — American Conservation Experience, Harpers Ferry, IA"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "National / Remote / Multiple",
+    "id": "item-3117",
+    "title": "Wildlife Technician — The Watershed Research and Training Center",
+    "org": "The Watershed Research and Training Center · multiple",
+    "location": "multiple",
+    "deadline": "March 15, 2027",
+    "deadline_date": "2027-03-15",
+    "badge": "Strong fit",
+    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120454",
+    "metaLine": "multiple · career · $18.75 to $23.75 per hour · by Mar 15",
+    "body": "JOB TITLE: Wildlife Technician CLASSIFICATION: Crew Trainee or Crew Member (depending on experience) STARTING WAGE RANGE: $18.75 - $20.75/hour (crew trainee / no prior experience) or $21.75 - $23. Published pay: $18.75 to $23.75 per hour. Start: after 4/5/2027. Apply by March 15, 2027.",
+    "desc": "Wildlife technician at a community watershed non-profit — monitoring work matched to her skills.",
+    "pills": [
+      "career"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$18.75 to $23.75 per hour",
+    "start": "after 4/5/2027",
+    "url_label": "Wildlife Technician — The Watershed Research and Training Center",
+    "links": [
+      {
+        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120454",
+        "label": "🔗 Wildlife Technician — The Watershed Research and Training Center"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "West Coast / Pacific",
+    "id": "item-3118",
+    "title": "Seed Collection Crew Member (BLM, Lakeview Oregon) — Great Basin Institute, Lakeview, OR",
+    "org": "Great Basin Institute · Lakeview, OR",
+    "location": "Lakeview, OR",
+    "deadline": "December 9, 2026",
+    "deadline_date": "2026-12-09",
+    "badge": "Good fit",
+    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120457",
+    "metaLine": "Lakeview, OR · career · $21 per hour · by Dec 9",
+    "body": "The Research Associate Program at GBI, in cooperation with the Bureau of Land Management at the BLM Lakeview Field Office, is recruiting up to two (2) Seed Collection Crew Members that will work within Lake and Harney Counties of Oregon. Under the direction of the BLM Lakeview Field Office, selected candidates will implement the Seeds of Success (SOS) seed collection protocol on Bureau of Land Management lands. Published pay: $21 per hour. Start: after 5/3/2027. Apply by December 9, 2026.",
+    "desc": "BLM seed-collection crew — restoration field work on public lands.",
+    "pills": [
+      "OR",
+      "career"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$21 per hour",
+    "start": "after 5/3/2027",
+    "url_label": "Seed Collection Crew Member (BLM, Lakeview Oregon) — Great Basin Institute, Lakeview, OR",
+    "links": [
+      {
+        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120457",
+        "label": "🔗 Seed Collection Crew Member (BLM, Lakeview Oregon) — Great Basin Institute, Lakeview, OR"
+      }
+    ]
+  },
+  {
+    "type": "Internship",
+    "cat": "Internships",
+    "src": "erin_internships.html",
+    "src_label": "Internships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southeast & Appalachia",
+    "id": "item-3119",
+    "title": "Sea Turtle Conservation & Nighttime Tagging Internship — Bald Head Island Conservancy, Bald Head Island, NC",
+    "org": "Bald Head Island Conservancy · Bald Head Island, NC",
+    "location": "Bald Head Island, NC",
+    "deadline": "December 31, 2026",
+    "deadline_date": "2026-12-31",
+    "badge": "Good fit",
+    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120503",
+    "metaLine": "Bald Head Island, NC · internship · starting at $820 per month · by Dec 31",
+    "body": "The Bald Head Island Conservancy’s Sea Turtle Program Program invites passionate rising undergraduate juniors, seniors, or recent graduates with fieldwork experience to apply for our Sea Turtle Conservation & Nighttime Tagging Internship. This unique opportunity allows interns to make an impact on endangered species conservation & play a critical role in one of North Carolina’s only saturation tagging programs. Published pay: starting at $820 per month. Start: between 5/9/2027 and 5/11/2027. Apply by December 31, 2026.",
+    "desc": "Sea-turtle field internship at a coastal conservancy in North Carolina.",
+    "pills": [
+      "NC",
+      "internship"
+    ],
+    "employer_type": "non-profit",
+    "pay": "starting at $820 per month",
+    "start": "between 5/9/2027 and 5/11/2027",
+    "url_label": "Sea Turtle Conservation & Nighttime Tagging Internship — Bald Head Island Conservancy, Bald Head Island, NC",
+    "links": [
+      {
+        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120503",
+        "label": "🔗 Sea Turtle Conservation & Nighttime Tagging Internship — Bald Head Island Conservancy, Bald Head Island, NC"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Midwest & Great Plains",
+    "id": "item-3120",
+    "title": "Natural Resources Specialist — Mason-Lake Conservation District, MI",
+    "org": "Mason-Lake Conservation District · Scottville, MI",
+    "location": "Scottville, MI",
+    "deadline": "December 9, 2026",
+    "deadline_date": "2026-12-09",
+    "badge": "Strong fit",
+    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120459",
+    "metaLine": "Scottville, MI · career · $18 to $24 per hour · by Dec 9",
+    "body": "Position Description Natural Resources Specialist The Mason-Lake Conservation District is seeking a Natural Resources Specialist to carry out field survey and treatment work related to the invasive insect Hemlock Woolly Adelgid, invasive shrub treatments and native plant restoration projects. This is a fast-paced job as part of a welcoming team in a beautiful area. Published pay: $18 to $24 per hour. Start: between 1/1/2027 and 2/1/2027. Apply by December 9, 2026.",
+    "desc": "Conservation-district natural resources specialist — wetland/watershed field work and landowner programs.",
+    "pills": [
+      "MI",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$18 to $24 per hour",
+    "start": "between 1/1/2027 and 2/1/2027",
+    "url_label": "Natural Resources Specialist — Mason-Lake Conservation District, MI",
+    "links": [
+      {
+        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120459",
+        "label": "🔗 Natural Resources Specialist — Mason-Lake Conservation District, MI"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "West Coast / Pacific",
+    "id": "item-3121",
+    "title": "Vegetation Technician (NPS, Sausalito CA) — Great Basin Institute, Sausalito, CA",
+    "org": "Great Basin Institute · Sausalito, CA",
+    "location": "Sausalito, CA",
+    "deadline": "December 9, 2026",
+    "deadline_date": "2026-12-09",
+    "badge": "Strong fit",
+    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120464",
+    "metaLine": "Sausalito, CA · career · $26 per hour · by Dec 9",
+    "body": "The Great Basin Institute, in cooperation with The National Park Service, is recruiting one (1) Vegetation Technician for the San Francisco Bay Area Network Inventory & Monitoring Program (SFAN). Published pay: $26 per hour. Start: after 3/8/2027. Apply by December 9, 2026.",
+    "desc": "NPS vegetation technician — restoration monitoring at Golden Gate.",
+    "pills": [
+      "CA",
+      "career"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$26 per hour",
+    "start": "after 3/8/2027",
+    "url_label": "Vegetation Technician (NPS, Sausalito CA) — Great Basin Institute, Sausalito, CA",
+    "links": [
+      {
+        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120464",
+        "label": "🔗 Vegetation Technician (NPS, Sausalito CA) — Great Basin Institute, Sausalito, CA"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "West Coast / Pacific",
+    "id": "item-3122",
+    "title": "San Clemente Island Research Assistant I - Seasonal — San Diego Zoo Wildlife Alliance, San Clemente Island, CA",
+    "org": "San Diego Zoo Wildlife Alliance · San Clemente Island, CA",
+    "location": "San Clemente Island, CA",
+    "deadline": "December 8, 2026",
+    "deadline_date": "2026-12-08",
+    "badge": "Strong fit",
+    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120465",
+    "metaLine": "San Clemente Island, CA · career · $25.89 per hour · by Dec 8",
+    "body": "HOW YOU WILL IMPACT OUR MISSION The Research Assistant assists with some or all of the following tasks: the gathering and analysis of research data from the laboratory or the field; attending to the needs of animals in managed care, plants, biological samples, and/or community members. This position reports to a Supervisor level or higher in the Conservation Science & Wildlife Health department. Published pay: $25.89 per hour. Start: after 12/8/2026. Apply by December 8, 2026.",
+    "desc": "Island endangered-species field research — strong wildlife-monitoring fit.",
+    "pills": [
+      "CA",
+      "career"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$25.89 per hour",
+    "start": "after 12/8/2026",
+    "url_label": "San Clemente Island Research Assistant I - Seasonal — San Diego Zoo Wildlife Alliance, San Clemente Island, CA",
+    "links": [
+      {
+        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120465",
+        "label": "🔗 San Clemente Island Research Assistant I - Seasonal — San Diego Zoo Wildlife Alliance, San Clemente Island, CA"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southwest",
+    "id": "item-3123",
+    "title": "Texas Coastal Shorebird Field Technician — Coastal Bend Bays & Estuaries Program, Corpus Christi, TX",
+    "org": "Coastal Bend Bays & Estuaries Program · Corpus Christi, TX",
+    "location": "Corpus Christi, TX",
+    "deadline": "January 23, 2027",
+    "deadline_date": "2027-01-23",
+    "badge": "Strong fit",
+    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120468",
+    "metaLine": "Corpus Christi, TX · career · $4,333 to $5,166 per month · by Jan 23",
+    "body": "Job Description: We are seeking an enthusiastic, dedicated, and independently driven technician to protect, monitor, and conduct public outreach for beach-nesting bird species in the Corpus Christi-Port Aransas area of the Texas coast. Published pay: $4,333 to $5,166 per month. Start: between 2/28/2027 and 3/5/2027. Apply by January 23, 2027.",
+    "desc": "Coastal shorebird field technician at an estuary program — monitoring with good monthly pay.",
+    "pills": [
+      "TX",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$4,333 to $5,166 per month",
+    "start": "between 2/28/2027 and 3/5/2027",
+    "url_label": "Texas Coastal Shorebird Field Technician — Coastal Bend Bays & Estuaries Program, Corpus Christi, TX",
+    "links": [
+      {
+        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120468",
+        "label": "🔗 Texas Coastal Shorebird Field Technician — Coastal Bend Bays & Estuaries Program, Corpus Christi, TX"
+      }
+    ]
+  },
+  {
+    "type": "Graduate Program",
+    "cat": "Funded Graduate Programs",
+    "src": "erin_programs.html",
+    "src_label": "Funded Graduate Programs",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Mountain West",
+    "id": "item-3124",
+    "title": "Graduate Research Assistantship: Collaborative Natural Resource Management — Univ. of Wyoming (Ruckelshaus Institute)",
+    "org": "University of Wyoming · Laramie, WY",
+    "location": "Laramie, WY",
+    "deadline": "May 15, 2027",
+    "deadline_date": "2027-05-15",
+    "badge": "Good fit",
+    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120469",
+    "metaLine": "Laramie, WY · grad assistantship · $15,642 to $27,517 per year · by May 15",
+    "body": "Graduate Research Assistantship, Collaborative Natural Resource Management The Ruckelshaus Institute in the Haub School of Environment and Natural Resources at the University of Wyoming seeks a master's level graduate assistant to join the MS in Environment, Natural Resources, and Society (ENRS), beginning in January or August 2027. Published funding: $15,642 to $27,517 per year. Start: between 1/19/2027 and 8/30/2027. Apply by May 15, 2027.",
+    "desc": "Funded graduate research assistantship at Wyoming — confirm the project and advisor before applying.",
+    "pills": [
+      "WY",
+      "grad assistantship"
+    ],
+    "employer_type": "university",
+    "stipend": "$15,642 to $27,517 per year",
+    "start": "between 1/19/2027 and 8/30/2027",
+    "url_label": "Graduate Research Assistantship: Collaborative Natural Resource Management — Univ. of Wyoming (Ruckelshaus Institute)",
+    "links": [
+      {
+        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120469",
+        "label": "🔗 Graduate Research Assistantship: Collaborative Natural Resource Management — Univ. of Wyoming (Ruckelshaus Institute)"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Mountain West",
+    "id": "item-3125",
+    "title": "Rangeland Monitoring Technician — DJ&A, PC, Reno, NV",
+    "org": "DJ&A, PC · Reno, NV",
+    "location": "Reno, NV",
+    "deadline": "March 15, 2027",
+    "deadline_date": "2027-03-15",
+    "badge": "Strong fit",
+    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120472",
+    "metaLine": "Reno, NV · career · $24 to $26 per hour · by Mar 15",
+    "body": "About DJ&A Founded in 1973, DJ&A is a multidisciplinary professional services consulting firm with office locations in Montana, Colorado, Florida, Washington, New Mexico, and Nevada. Our team of professionals works across the country to deliver a diverse range of engineering, environmental survey, mapping, landscape architecture, and planning projects for federal, state, local, tribal, and private clientele. Published pay: $24 to $26 per hour. Start: between 4/26/2027 and 5/3/2027. Apply by March 15, 2027.",
+    "desc": "Rangeland monitoring technician — field vegetation monitoring at a consultancy.",
+    "pills": [
+      "NV",
+      "career"
+    ],
+    "employer_type": "private",
+    "pay": "$24 to $26 per hour",
+    "start": "between 4/26/2027 and 5/3/2027",
+    "url_label": "Rangeland Monitoring Technician — DJ&A, PC, Reno, NV",
+    "links": [
+      {
+        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120472",
+        "label": "🔗 Rangeland Monitoring Technician — DJ&A, PC, Reno, NV"
+      }
+    ]
+  },
+  {
+    "type": "Internship",
+    "cat": "Internships",
+    "src": "erin_internships.html",
+    "src_label": "Internships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southeast & Appalachia",
+    "id": "item-3126",
+    "title": "I.CARE Sponge Restoration Internship — I.CARE, Islamorada, FL",
+    "org": "I.CARE · Islamorada, FL",
+    "location": "Islamorada, FL",
+    "deadline": "December 11, 2026",
+    "deadline_date": "2026-12-11",
+    "badge": "Good fit",
+    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120476",
+    "metaLine": "Islamorada, FL · internship · starting at $300 per month · by Dec 11",
+    "body": "I.CARE is a community organization based in Islamorada, Florida dedicated to restoring local coral reefs through conservation, restoration, and education. Working locally in the Upper Keys area, we collaborate with local dive operations in teaching and outplanting corals and sponges with recreational divers, monitoring and caring for transplanted corals and sponges, and conducting broader reef ecosystem surveys. Published pay: starting at $300 per month. Start: after 1/31/2027. Apply by December 11, 2026.",
+    "desc": "Reef sponge restoration internship — hands-on restoration, low stipend.",
+    "pills": [
+      "FL",
+      "internship"
+    ],
+    "employer_type": "non-profit",
+    "pay": "starting at $300 per month",
+    "start": "after 1/31/2027",
+    "url_label": "I.CARE Sponge Restoration Internship — I.CARE, Islamorada, FL",
+    "links": [
+      {
+        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120476",
+        "label": "🔗 I.CARE Sponge Restoration Internship — I.CARE, Islamorada, FL"
+      }
+    ]
+  },
+  {
+    "type": "Graduate Program",
+    "cat": "Funded Graduate Programs",
+    "src": "erin_programs.html",
+    "src_label": "Funded Graduate Programs",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Northeast",
+    "id": "item-3127",
+    "title": "Funded Graduate Research Assistantships (M.S./Ph.D.) in Ocean & Atmospheric Physics – UMass Dartmouth — University of Massachusetts Dartmouth, School for Marine Science and Technology, New Bedford, MA",
+    "org": "University of Massachusetts Dartmouth, School for Marine Science and Technology · New Bedford, MA",
+    "location": "New Bedford, MA",
+    "deadline": "December 31, 2026",
+    "deadline_date": "2026-12-31",
+    "badge": "Good fit",
+    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120479",
+    "metaLine": "New Bedford, MA · grad assistantship · starting at $25,000 per year · by Dec 31",
+    "body": "Graduate Research Assistantships The School for Marine Science and Technology (SMAST), University of Massachusetts Dartmouth has multiple openings for graduate students in ocean and atmospheric physics. Published funding: starting at $25,000 per year. Start: between 1/1/2027 and 1/25/2027. Apply by December 31, 2026.",
+    "desc": "Funded MS/PhD assistantships in ocean and atmospheric science — funded route into graduate research.",
+    "pills": [
+      "MA",
+      "grad assistantship"
+    ],
+    "employer_type": "university",
+    "stipend": "starting at $25,000 per year",
+    "start": "between 1/1/2027 and 1/25/2027",
+    "url_label": "Funded Graduate Research Assistantships (M.S./Ph.D.) in Ocean & Atmospheric Physics – UMass Dartmouth — University of Massachusetts Dartmouth, School for Marine Science and Technology, New Bedford, MA",
+    "links": [
+      {
+        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120479",
+        "label": "🔗 Funded Graduate Research Assistantships (M.S./Ph.D.) in Ocean & Atmospheric Physics – UMass Dartmouth — University of Massachusetts Dartmouth, School for Marine Science and Technology, New Bedford, MA"
+      }
+    ]
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southwest",
+    "id": "item-3128",
+    "title": "AZCC 2027 Spring Tucson Roving Team Leader – AmeriCorps — Arizona Conservation Corps, Tucson, AZ",
+    "org": "Arizona Conservation Corps · Tucson, AZ",
+    "location": "Tucson, AZ",
+    "deadline": "December 13, 2026",
+    "deadline_date": "2026-12-13",
+    "badge": "Good fit",
+    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120481",
+    "metaLine": "Tucson, AZ · service · $900 per week · by Dec 13",
+    "body": "Position Title: AZCC 2027 Spring Tucson Roving Team Leader – AmeriCorps Conservation Legacy Program: Arizona Conservation Corps Site Location: AZCC Tucson Office 1443 W Prince Rd Tucson, AZ 8705 Terms of Service: Start Date: 02/15/2027 End Date: 06/04/2027 AmeriCorps Slot Classification: 450 Hours Purpose: Arizona Conservation Corps (AZCC) is an AmeriCorps program that engages motivated young adu. Published pay: $900 per week. Start: after 2/15/2027. Apply by December 13, 2026.",
+    "desc": "AmeriCorps roving team leader in Tucson — corps leadership track.",
+    "pills": [
+      "AZ",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$900 per week",
+    "start": "after 2/15/2027",
+    "url_label": "AZCC 2027 Spring Tucson Roving Team Leader – AmeriCorps — Arizona Conservation Corps, Tucson, AZ",
+    "links": [
+      {
+        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120481",
+        "label": "🔗 AZCC 2027 Spring Tucson Roving Team Leader – AmeriCorps — Arizona Conservation Corps, Tucson, AZ"
+      }
+    ]
+  },
+  {
+    "type": "Internship",
+    "cat": "Internships",
+    "src": "erin_internships.html",
+    "src_label": "Internships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southeast & Appalachia",
+    "id": "item-3129",
+    "title": "Spring 2027 Marine Mammal Stranding Internship — Dauphin Island Sea Lab, Dauphin Island, AL",
+    "org": "Dauphin Island Sea Lab · Dauphin Island, AL",
+    "location": "Dauphin Island, AL",
+    "deadline": "December 11, 2026",
+    "deadline_date": "2026-12-11",
+    "badge": "Good fit",
+    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120486",
+    "metaLine": "Dauphin Island, AL · internship · $13 to $15 per hour · by Dec 11",
+    "body": "The Alabama Marine Mammal Stranding Network (ALMMSN) located at the Dauphin Island Sea Lab (DISL) in Dauphin Island, AL, is recruiting a highly motivated intern to assist with marine mammal stranding response in coastal Alabama waters. Published pay: $13 to $15 per hour. Start: between 1/29/2027 and 2/10/2027. Apply by December 11, 2026.",
+    "desc": "Paid marine-mammal stranding internship — wildlife response field experience.",
+    "pills": [
+      "AL",
+      "internship"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$13 to $15 per hour",
+    "start": "between 1/29/2027 and 2/10/2027",
+    "url_label": "Spring 2027 Marine Mammal Stranding Internship — Dauphin Island Sea Lab, Dauphin Island, AL",
+    "links": [
+      {
+        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120486",
+        "label": "🔗 Spring 2027 Marine Mammal Stranding Internship — Dauphin Island Sea Lab, Dauphin Island, AL"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Alaska, Hawaii & Territories",
+    "id": "item-3130",
+    "title": "Mosquito Research & Control Field Associate — Kauai Forest Bird Recovery Project",
+    "org": "Kauai Forest Bird Recovery Project · Kaumakani, HI",
+    "location": "Kaumakani, HI",
+    "deadline": "December 18, 2026",
+    "deadline_date": "2026-12-18",
+    "badge": "Strong fit",
+    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120488",
+    "metaLine": "Kaumakani, HI · career · $3,645 to $4,071 per month · by Dec 18",
+    "body": "MOSQUITO RESEARCH & CONTROL FIELD ASSOCIATE INQUIRIES: puaiohijobs@gmail.com Temporary, Full-Time, RCUH Non-Civil Service position with the Pacific Cooperative Studies Unit (PCSU), Kauaʻi Forest Bird Recovery Project (KFBRP), located in Kauaʻi, Hawai‘i. Published pay: $3,645 to $4,071 per month. Start: after 12/4/2026. Apply by December 18, 2026.",
+    "desc": "Forest-bird conservation field associate in Hawaii — applied wildlife conservation.",
+    "pills": [
+      "HI",
+      "career"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$3,645 to $4,071 per month",
+    "start": "after 12/4/2026",
+    "url_label": "Mosquito Research & Control Field Associate — Kauai Forest Bird Recovery Project",
+    "links": [
+      {
+        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120488",
+        "label": "🔗 Mosquito Research & Control Field Associate — Kauai Forest Bird Recovery Project"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Midwest & Great Plains",
+    "id": "item-3131",
+    "title": "Rangeland Plant & Pollinator Research Technician — North Dakota State University, Streeter, ND",
+    "org": "North Dakota State University · Streeter, ND",
+    "location": "Streeter, ND",
+    "deadline": "February 28, 2027",
+    "deadline_date": "2027-02-28",
+    "badge": "Strong fit",
+    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120494",
+    "metaLine": "Streeter, ND · career · starting at $16 per hour · by Feb 28",
+    "body": "Title: Rangeland Plant & Pollinator Research Technician Agency: North Dakota State University Location: Central Grasslands Research Extension Center, Streeter, ND Job Category: Temporary/Seasonal Salary: $16/hour, plus housing Dates: 5/24/27 – 8/13/27 (flexible start and end dates) Last Date to Apply: 2/28/27 Job Description: We are seeking motivated technicians to assist with data collection on. Published pay: starting at $16 per hour. Start: after 5/24/2027. Apply by February 28, 2027.",
+    "desc": "Rangeland plant and pollinator research technician — field ecology data collection.",
+    "pills": [
+      "ND",
+      "career"
+    ],
+    "employer_type": "university",
+    "pay": "starting at $16 per hour",
+    "start": "after 5/24/2027",
+    "url_label": "Rangeland Plant & Pollinator Research Technician — North Dakota State University, Streeter, ND",
+    "links": [
+      {
+        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120494",
+        "label": "🔗 Rangeland Plant & Pollinator Research Technician — North Dakota State University, Streeter, ND"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southeast & Appalachia",
+    "id": "item-3132",
+    "title": "Wildlife Conservation Tech 1 — NC WRC, Troy Wildlife Depot (Mount Gilead NC)",
+    "org": "North Carolina Wildlife Resources Commission · Mount Gilead, NC",
+    "location": "Mount Gilead, NC",
+    "deadline": "December 18, 2026",
+    "deadline_date": "2026-12-18",
+    "badge": "Strong fit",
+    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120496",
+    "metaLine": "Mount Gilead, NC · career · $15 to $17 per hour · by Dec 18",
+    "body": "Position: Conservation Technician (11 month with possible option to renew) Location: Troy Wildlife Depot, Montgomery County, North Carolina Compensation: $16.00+/per hour/depending on experience Description Troy Conservation Technician- this position will be a member of a 4-person team responsible for the management and care of over 73,000 public acres within the Yadkin/Pee-Dee River watershed. Published pay: $15 to $17 per hour. Start: between 1/1/2027 and 1/29/2027. Apply by December 18, 2026.",
+    "desc": "NC Wildlife Resources Commission technician — state wildlife agency entry close to her NC roots.",
+    "pills": [
+      "NC",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$15 to $17 per hour",
+    "start": "between 1/1/2027 and 1/29/2027",
+    "url_label": "Wildlife Conservation Tech 1 — NC WRC, Troy Wildlife Depot (Mount Gilead NC)",
+    "links": [
+      {
+        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120496",
+        "label": "🔗 Wildlife Conservation Tech 1 — NC WRC, Troy Wildlife Depot (Mount Gilead NC)"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southeast & Appalachia",
+    "id": "item-3133",
+    "title": "GIS Specialist — Alabama Dept. of Conservation & Natural Resources",
+    "org": "Alabama Department of Conservation and Natural Resources · Montgomery, AL",
+    "location": "Montgomery, AL",
+    "deadline": "December 16, 2026",
+    "deadline_date": "2026-12-16",
+    "badge": "Strong fit",
+    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120500",
+    "metaLine": "Montgomery, AL · career · $51,259.20 to $90,295.20 per yea · by Dec 16",
+    "body": "This is responsible technical work in the capture, storage, manipulation, documentation, distribution, and display of geographically referenced information from a variety of sources. Employees in this class utilize geographic information systems (GIS) technologies to perform moderately complex geospatial data collection, processing, and analysis. Published pay: $51,259.20 to $90,295.20 per year. Start: after 12/16/2026. Apply by December 16, 2026.",
+    "desc": "State conservation-department GIS specialist — her GIS skills at a permanent salary.",
+    "pills": [
+      "AL",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$51,259.20 to $90,295.20 per year",
+    "start": "after 12/16/2026",
+    "url_label": "GIS Specialist — Alabama Dept. of Conservation & Natural Resources",
+    "links": [
+      {
+        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120500",
+        "label": "🔗 GIS Specialist — Alabama Dept. of Conservation & Natural Resources"
+      }
+    ]
+  },
+  {
+    "type": "Internship",
+    "cat": "Internships",
+    "src": "erin_internships.html",
+    "src_label": "Internships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southeast & Appalachia",
+    "id": "item-3134",
+    "title": "2027 Cavity-nesting Birds and Arthropods Internship — Virginia Working Landscapes | Smithsonian&#x27;s National Zoo & Conservation Biology Institute, Front Royal, VA",
+    "org": "Virginia Working Landscapes | Smithsonian&#x27;s National Zoo & Conservation Biology Institute · Front Royal, VA",
+    "location": "Front Royal, VA",
+    "deadline": "December 12, 2026",
+    "deadline_date": "2026-12-12",
+    "badge": "Strong fit",
+    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120425",
+    "metaLine": "Front Royal, VA · internship · starting at $1,600 per month · by Dec 12",
+    "body": "2027 Cavity-nesting Birds and Arthropods Internship Virginia Working Landscapes (VWL), Smithsonian's National Zoo and Conservation Biology Institute | www.vaworkinglandscapes. Published pay: starting at $1,600 per month. Start: 4/15/2027. Apply by December 12, 2026.",
+    "desc": "Smithsonian-affiliated bird and arthropod field internship in Virginia — close to Richmond.",
+    "pills": [
+      "VA",
+      "internship"
+    ],
+    "employer_type": "non-profit",
+    "pay": "starting at $1,600 per month",
+    "start": "4/15/2027",
+    "url_label": "2027 Cavity-nesting Birds and Arthropods Internship — Virginia Working Landscapes | Smithsonian&#x27;s National Zoo & Conservation Biology Institute, Front Royal, VA",
+    "links": [
+      {
+        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120425",
+        "label": "🔗 2027 Cavity-nesting Birds and Arthropods Internship — Virginia Working Landscapes | Smithsonian&#x27;s National Zoo & Conservation Biology Institute, Front Royal, VA"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southeast & Appalachia",
+    "id": "item-3135",
+    "title": "Private Lands Biologist - NRCS Affiliate - Buena Vista, Georgia — university of georgia, Buena Vista, GA",
+    "org": "university of georgia · Buena Vista, GA",
+    "location": "Buena Vista, GA",
+    "deadline": "January 31, 2027",
+    "deadline_date": "2027-01-31",
+    "badge": "Strong fit",
+    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120225",
+    "metaLine": "Buena Vista, GA · career · starting at $54,636 per year · by Jan 31",
+    "body": "NOTE: THIS JOB IS REMOTE AND NOT LOCATED ON THE UGA CAMPUS. PLEASE READ POSTING. The University of Georgia (UGA) is seeking applications for a Private Lands Biologist (PLB) to support implementation of the USDA Natural Resources Conservation Service (NRCS) Southern Waters Framework in the Flint River Watershed of Georgia. Published pay: starting at $54,636 per year. Start: after 11/30/2026. Apply by January 31, 2027.",
+    "desc": "NRCS-affiliated private lands biologist — the USDA conservation track she's building toward.",
+    "pills": [
+      "GA",
+      "career"
+    ],
+    "employer_type": "university",
+    "pay": "starting at $54,636 per year",
+    "start": "after 11/30/2026",
+    "url_label": "Private Lands Biologist - NRCS Affiliate - Buena Vista, Georgia — university of georgia, Buena Vista, GA",
+    "links": [
+      {
+        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120225",
+        "label": "🔗 Private Lands Biologist - NRCS Affiliate - Buena Vista, Georgia — university of georgia, Buena Vista, GA"
+      }
+    ]
+  },
+  {
+    "type": "Graduate Program",
+    "cat": "Funded Graduate Programs",
+    "src": "erin_programs.html",
+    "src_label": "Funded Graduate Programs",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Midwest & Great Plains",
+    "id": "item-3136",
+    "title": "MSc Assistantship: Black Bear Distribution & Demography, Sleeping Bear Dunes — UW-Madison (Pauli Lab)",
+    "org": "University of Wisconsin - Madison · Madison, WI",
+    "location": "Madison, WI",
+    "deadline": "March 31, 2027",
+    "deadline_date": "2027-03-31",
+    "badge": "Strong fit",
+    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120396",
+    "metaLine": "Madison, WI · grad assistantship · starting at $37,417 per year · by Mar 31",
+    "body": "MSc position: The distribution and demography of black bears in Sleeping Bear Dunes National Lakeshore (UW-Madison) Overview: The Pauli lab is seeking an MSc student to investigate the population ecology of black bears within Sleeping Bear Dunes National Lakeshore. Published funding: starting at $37,417 per year. Start: after 9/1/2027. Apply by March 31, 2027.",
+    "desc": "Funded MSc in an aquatic/ecology lab at UW-Madison with a published stipend.",
+    "pills": [
+      "WI",
+      "grad assistantship"
+    ],
+    "employer_type": "university",
+    "stipend": "starting at $37,417 per year",
+    "start": "after 9/1/2027",
+    "url_label": "MSc Assistantship: Black Bear Distribution & Demography, Sleeping Bear Dunes — UW-Madison (Pauli Lab)",
+    "links": [
+      {
+        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120396",
+        "label": "🔗 MSc Assistantship: Black Bear Distribution & Demography, Sleeping Bear Dunes — UW-Madison (Pauli Lab)"
+      }
+    ]
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "West Coast / Pacific",
+    "id": "item-3137",
+    "title": "Hydropower Assistance Program Fellow - AmeriCorps — Stewards Individual Placements, Seattle, WA",
+    "org": "Stewards Individual Placements · Seattle, WA",
+    "location": "Seattle, WA",
+    "deadline": "January 8, 2027",
+    "deadline_date": "2027-01-08",
+    "badge": "Good fit",
+    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120405",
+    "metaLine": "Seattle, WA · service · $600 per week · by Jan 8",
+    "body": "Position Title: Hydropower Assistance Program Fellow - AmeriCorps Conservation Legacy Program: Stewards Individual Placements Site Location: NPS Seattle Office, 909 First Avenue, Seattle, WA, 98104 Application Timeline: Preference given to applicants that submit application by Terms of Service: • Start Date: 3/1/2027 • End Date: 2/25/2028 • AmeriCorps Slot Classification: 1700 Hour Purpose: Stewa. Published pay: $600 per week. Start: 3/1/2027. Apply by January 8, 2027.",
+    "desc": "AmeriCorps fellowship on hydropower and river resources — a water-resources foot in the federal door.",
+    "pills": [
+      "WA",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$600 per week",
+    "start": "3/1/2027",
+    "url_label": "Hydropower Assistance Program Fellow - AmeriCorps — Stewards Individual Placements, Seattle, WA",
+    "links": [
+      {
+        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120405",
+        "label": "🔗 Hydropower Assistance Program Fellow - AmeriCorps — Stewards Individual Placements, Seattle, WA"
+      }
+    ]
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Mountain West",
+    "id": "item-3138",
+    "title": "Strike Team Crew Leader (leading adults 18-30)- SCC Four Corners (Durango) — Sol Bochner, Durango, CO",
+    "org": "Southwest Conservation Corps — Four Corners (Conservation Legacy)",
+    "location": "Durango, CO",
+    "deadline": "May 3, 2027",
+    "deadline_date": "2027-05-03",
+    "badge": "Good fit",
+    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120394",
+    "metaLine": "Durango, CO · service · $1,025 to $1,125 per week · by May 3",
+    "body": "Title: Strike Team Crew Leader (leading adults 18-30)- SCC Four Corners (Durango) Conservation Legacy Program: Southwest Conservation Corps, Four Corners Reports to: Watershed Programs Manager Location: Durango, CO Status: Seasonal, Full-time, Camping Program Dates: May 3, 2027 - November 5, 2027. End date may change due to weather conditions and project schedule. Published pay: $1,025 to $1,125 per week. Start: after 5/3/2027. Apply by May 3, 2027.",
+    "desc": "Strike-team crew leader for adults 18–30 — her NCCC service is the right qualification.",
+    "pills": [
+      "CO",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$1,025 to $1,125 per week",
+    "start": "after 5/3/2027",
+    "url_label": "Strike Team Crew Leader (leading adults 18-30)- SCC Four Corners (Durango) — Sol Bochner, Durango, CO",
+    "links": [
+      {
+        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120394",
+        "label": "🔗 Strike Team Crew Leader (leading adults 18-30)- SCC Four Corners (Durango) — Sol Bochner, Durango, CO"
+      }
+    ]
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Mountain West",
+    "id": "item-3139",
+    "title": "Youth & Young Adult Conservation Crew Leader - SCC Four Corners (Durango) — Sol Bochner, Durango, CO",
+    "org": "Southwest Conservation Corps — Four Corners (Conservation Legacy)",
+    "location": "Durango, CO",
+    "deadline": "May 3, 2027",
+    "deadline_date": "2027-05-03",
+    "badge": "Good fit",
+    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120392",
+    "metaLine": "Durango, CO · service · $925 to $1,125 per week · by May 3",
+    "body": "Title: Youth and Young Adult Conservation Crew Leader - SCC Four Corners (Durango) Conservation Legacy Program: Southwest Conservation Corps, Four Corners Reports to: Adult/Youth Program Manager Location: Durango, CO Status: Seasonal, Full-time, Camping Program Dates: Start Date: 05/03/27 End Date: 08/06/27 or 11/06/27 *SCC will hire 2 Senior Crew Leaders that will start the week of April 26th **. Published pay: $925 to $1,125 per week. Start: after 5/3/2027. Apply by May 3, 2027.",
+    "desc": "Conservation crew leader post where her AmeriCorps NCCC leadership counts directly.",
+    "pills": [
+      "CO",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$925 to $1,125 per week",
+    "start": "after 5/3/2027",
+    "url_label": "Youth & Young Adult Conservation Crew Leader - SCC Four Corners (Durango) — Sol Bochner, Durango, CO",
+    "links": [
+      {
+        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120392",
+        "label": "🔗 Youth & Young Adult Conservation Crew Leader - SCC Four Corners (Durango) — Sol Bochner, Durango, CO"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Mountain West",
+    "id": "item-3140",
+    "title": "Fisheries Technician 1- Chinook and Steelhead Monitoring — Pacific States Marine Fisheries Commission, Lewiston, ID",
+    "org": "Pacific States Marine Fisheries Commission · Lewiston, ID",
+    "location": "Lewiston, ID",
+    "deadline": "December 10, 2026",
+    "deadline_date": "2026-12-10",
+    "badge": "Strong fit",
+    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120391",
+    "metaLine": "Lewiston, ID · career · $15.59 to $25.46 per hour · by Dec 10",
+    "body": "Primary duties will include: working alongside NOAA fisheries and other state, federal, and private agencies to sample juvenile and adult salmonids. The technician is expected to PIT tag adult salmonids, collect biological data from juvenile and adult salmonids, maintain field equipment, and manage data. These are field positions based out of the Idaho Department of Fish and Game regional office in Lewiston, Idaho. Published pay: $15.59 to $25.46 per hour. Start: after 2/17/2027. Apply by December 10, 2026.",
+    "desc": "Entry-level fisheries field tech — water-quality and field-sampling skills transfer directly.",
+    "pills": [
+      "ID",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$15.59 to $25.46 per hour",
+    "start": "after 2/17/2027",
+    "url_label": "Fisheries Technician 1- Chinook and Steelhead Monitoring — Pacific States Marine Fisheries Commission, Lewiston, ID",
+    "links": [
+      {
+        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120391",
+        "label": "🔗 Fisheries Technician 1- Chinook and Steelhead Monitoring — Pacific States Marine Fisheries Commission, Lewiston, ID"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southwest",
+    "id": "item-3141",
+    "title": "Biological Field Technician - (2011) — Western EcoSystems Technology, Inc., Parmer And Castro Counties, TX",
+    "org": "Western EcoSystems Technology, Inc. · Parmer And Castro Counties, TX",
+    "location": "Parmer And Castro Counties, TX",
+    "deadline": "December 4, 2026",
+    "deadline_date": "2026-12-04",
+    "badge": "Strong fit",
+    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120390",
+    "metaLine": "Parmer And Castro Counties, TX · career · $19 to $22 per hour · by Dec 4",
+    "body": "Western EcoSystems Technology, Inc. (WEST), a dynamic environmental and statistical consulting firm with offices across the United States and Canada, is looking for a temporary, full-time Biological Field Technician . WEST has a permanent core of professionals with broad experience in basic and applied ecological studies and the sophisticated analysis of natural resource data. Published pay: $19 to $22 per hour. Start: after 1/15/2027. Apply by December 4, 2026.",
+    "desc": "Biological field technician at an ecological consultancy — survey work matched to her field skills.",
+    "pills": [
+      "TX",
+      "career"
+    ],
+    "employer_type": "private",
+    "pay": "$19 to $22 per hour",
+    "start": "after 1/15/2027",
+    "url_label": "Biological Field Technician - (2011) — Western EcoSystems Technology, Inc., Parmer And Castro Counties, TX",
+    "links": [
+      {
+        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120390",
+        "label": "🔗 Biological Field Technician - (2011) — Western EcoSystems Technology, Inc., Parmer And Castro Counties, TX"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Midwest & Great Plains",
+    "id": "item-3142",
+    "title": "Fire in the Forest Burn Crew Member — The Nature Conservancy, Cushing, MN",
+    "org": "The Nature Conservancy · Cushing, MN",
+    "location": "Cushing, MN",
+    "deadline": "January 23, 2027",
+    "deadline_date": "2027-01-23",
+    "badge": "Good fit",
+    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120388",
+    "metaLine": "Cushing, MN · career · $18.60 to $19.65 per hour · by Jan 23",
+    "body": "Applications will be reviewed as received and posting may close at anytime. We are hiring three (3) Burn Crew Members for our Fire in the Forest program based in Cushing MN on our Lake Alexander Preserve. These are full-time (40 hrs/week,) seasonal positions with an expected start date of March 22, 2027 and end date of May 28, 2027. Published pay: $18.60 to $19.65 per hour. Start: between 3/20/2027 and 3/22/2027. Apply by January 23, 2027.",
+    "desc": "Prescribed-fire crew with TNC — restoration field work and a TNC network entry.",
+    "pills": [
+      "MN",
+      "career"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$18.60 to $19.65 per hour",
+    "start": "between 3/20/2027 and 3/22/2027",
+    "url_label": "Fire in the Forest Burn Crew Member — The Nature Conservancy, Cushing, MN",
+    "links": [
+      {
+        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120388",
+        "label": "🔗 Fire in the Forest Burn Crew Member — The Nature Conservancy, Cushing, MN"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "West Coast / Pacific",
+    "id": "item-3143",
+    "title": "Seasonal Wildlife Biologist — Institute for Wildlife Studies, San Clemente Island CA",
+    "org": "Institute for Wildlife Studies · San Clemente Island, CA",
+    "location": "San Clemente Island, CA",
+    "deadline": "January 2, 2027",
+    "deadline_date": "2027-01-02",
+    "badge": "Top recommendation",
+    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120442",
+    "metaLine": "San Clemente Island, CA · career · up to $4,000 per month · by Jan 2",
+    "body": "Agency: Institute for Wildlife Studies Location: San Clemente Island, CA Job Category: Temporary/Seasonal Positions Salary: ~$4,000 per month Last Date to Apply: 1/02/2027 Description: The Institute for Wildlife Studies (IWS) is seeking highly motivated applicants for a Wildlife Biologist position on San Clemente Island, California. Published pay: up to $4,000 per month. Start: after 2/15/2027. Apply by January 2, 2027.",
+    "desc": "Island-fox trapping, small-mammal capture-recapture grids and trail-camera deployment — her exact field skill set.",
+    "pills": [
+      "CA",
+      "career"
+    ],
+    "employer_type": "non-profit",
+    "pay": "up to $4,000 per month",
+    "start": "after 2/15/2027",
+    "url_label": "Seasonal Wildlife Biologist — Institute for Wildlife Studies, San Clemente Island CA",
+    "links": [
+      {
+        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120442",
+        "label": "🔗 Seasonal Wildlife Biologist — Institute for Wildlife Studies, San Clemente Island CA"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Mountain West",
+    "id": "item-3144",
+    "title": "Wildlife Research Technician – Grassland Ecology — University of Wyoming, Bill, WY",
+    "org": "University of Wyoming · Bill, WY",
+    "location": "Bill, WY",
+    "deadline": "January 8, 2027",
+    "deadline_date": "2027-01-08",
+    "badge": "Strong fit",
+    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120440",
+    "metaLine": "Bill, WY · career · $16 to $17 per hour · by Jan 8",
+    "body": "Wildlife Research Technician – Grassland Ecology The Barrile Lab at the University of Wyoming, in collaboration with USDA Agricultural Research Service (ARS) and Thunder Basin Grasslands Prairie Ecosystem Association (TBGPEA), is recruiting a Wildlife Research Technician to work on Grassland Ecology projects during Summer 2027. Published pay: $16 to $17 per hour. Start: 5/17/2027. Apply by January 8, 2027.",
+    "desc": "Grassland wildlife research technician — fits her wildlife-ecology field skills.",
+    "pills": [
+      "WY",
+      "career"
+    ],
+    "employer_type": "university",
+    "pay": "$16 to $17 per hour",
+    "start": "5/17/2027",
+    "url_label": "Wildlife Research Technician – Grassland Ecology — University of Wyoming, Bill, WY",
+    "links": [
+      {
+        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120440",
+        "label": "🔗 Wildlife Research Technician – Grassland Ecology — University of Wyoming, Bill, WY"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Alaska, Hawaii & Territories",
+    "id": "item-3145",
+    "title": "Biological Science Technician GS-3/4/5 — USDA Wildlife Services, Guam (brown treesnake program)",
+    "org": "USDA Wildlife Services Guam · Guam",
+    "location": "Guam",
+    "deadline": "December 7, 2026",
+    "deadline_date": "2026-12-07",
+    "badge": "Strong fit",
+    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120421",
+    "metaLine": "Guam · career · $37,000 to $42,000 per year · by Dec 7",
+    "body": "USDA Wildlife Services Guam is currently hiring to fill vacant positions across the program. We are bringing on new people to fill gaps in our brown tree snake K9 programs, Tarague conservation program on Andersen AFB, the predator reduction program on Naval Base Guam, and the Barrigada brown tree snake trapping program. These are 4 year term positions with full federal employment benefits. Published pay: $37,000 to $42,000 per year. Start: after 1/1/2027. Apply by December 7, 2026.",
+    "desc": "GS-3/4/5 federal biological science technician — the entry rung of a USDA career she's targeting.",
+    "pills": [
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$37,000 to $42,000 per year",
+    "start": "after 1/1/2027",
+    "url_label": "Biological Science Technician GS-3/4/5 — USDA Wildlife Services, Guam (brown treesnake program)",
+    "links": [
+      {
+        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120421",
+        "label": "🔗 Biological Science Technician GS-3/4/5 — USDA Wildlife Services, Guam (brown treesnake program)"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "West Coast / Pacific",
+    "id": "item-3146",
+    "title": "2027 Seasonal Restoration Technician (Botany Emphasis) — Mid-Columbia Fisheries Enhancement Group, Ellensburg, WA",
+    "org": "Mid-Columbia Fisheries Enhancement Group · Ellensburg, WA",
+    "location": "Ellensburg, WA",
+    "deadline": "December 10, 2026",
+    "deadline_date": "2026-12-10",
+    "badge": "Strong fit",
+    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120474",
+    "metaLine": "Ellensburg, WA · career · $20.17 to $20.82 per hour · by Dec 10",
+    "body": "Position Description: Mid-Columbia Fisheries (MCF) is seeking adaptable, enthusiastic, and hard-working individuals, both new to the field or experienced, who are passionate about salmon recovery and habitat restoration. This is an exciting opportunity for individuals eager to develop and apply habitat restoration skills. Published pay: $20.17 to $20.82 per hour. Start: after 3/1/2027. Apply by December 10, 2026.",
+    "desc": "Restoration technician (botany emphasis) on salmon-habitat projects — restoration plus field ID.",
+    "pills": [
+      "WA",
+      "career"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$20.17 to $20.82 per hour",
+    "start": "after 3/1/2027",
+    "url_label": "2027 Seasonal Restoration Technician (Botany Emphasis) — Mid-Columbia Fisheries Enhancement Group, Ellensburg, WA",
+    "links": [
+      {
+        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120474",
+        "label": "🔗 2027 Seasonal Restoration Technician (Botany Emphasis) — Mid-Columbia Fisheries Enhancement Group, Ellensburg, WA"
+      }
+    ]
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southwest",
+    "id": "item-3147",
+    "title": "AZCC 2027 Spring Hazardous Fuels Reduction Crew Leader — Arizona Conservation Corps, Tucson, AZ",
+    "org": "Arizona Conservation Corps · Tucson, AZ",
+    "location": "Tucson, AZ",
+    "deadline": "December 9, 2026",
+    "deadline_date": "2026-12-09",
+    "badge": "Good fit",
+    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120480",
+    "metaLine": "Tucson, AZ · service · $925 to $1,125 per week · by Dec 9",
+    "body": "Title: AZCC 2027 Spring Hazardous Fuels Reduction Crew Leader Reports to: Dusty Miller, Program Director Location/s: AZCC Tucson Office 1443 W Prince Rd Tucson, AZ 85705 Status: Seasonal, Full-time, Camping Program Dates: 02/15/2027 to 7/16/2027 Wages: $925-1125/week, depending on prior experience and certifications. During the initial training weeks, the pay will be $750/week. Benefits: Health benefits eligible. Published pay: $925 to $1,125 per week. Start: between 2/15/2027 and 4/27/2027. Apply by December 9, 2026.",
+    "desc": "AmeriCorps hazardous-fuels crew leader — NCCC leadership experience applies.",
+    "pills": [
+      "AZ",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$925 to $1,125 per week",
+    "start": "between 2/15/2027 and 4/27/2027",
+    "url_label": "AZCC 2027 Spring Hazardous Fuels Reduction Crew Leader — Arizona Conservation Corps, Tucson, AZ",
+    "links": [
+      {
+        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120480",
+        "label": "🔗 AZCC 2027 Spring Hazardous Fuels Reduction Crew Leader — Arizona Conservation Corps, Tucson, AZ"
+      }
+    ]
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southwest",
+    "id": "item-3148",
+    "title": "AZCC 2027 Spring Tucson Crew Leader — Arizona Conservation Corps, Tucson, AZ",
+    "org": "Arizona Conservation Corps · Tucson, AZ",
+    "location": "Tucson, AZ",
+    "deadline": "December 13, 2026",
+    "deadline_date": "2026-12-13",
+    "badge": "Good fit",
+    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120482",
+    "metaLine": "Tucson, AZ · service · $925 to $1,125 per week · by Dec 13",
+    "body": "Title: AZCC 2027 Spring Tucson Crew Leader Reports to: Program Coordinators Location: Tucson, Arizona 1443 W Prince Rd Tucson, AZ 85705 Status: Seasonal, Full-time, Camping Program Dates: 02/15/2027 - 06/04/2027 Wages: $925-1125/week, depending on prior experience and certifications ($750/week during the initial training weeks) Arizona Conservation Corps (AZCC) engages motivated young adults, age. Published pay: $925 to $1,125 per week. Start: after 2/15/2027. Apply by December 13, 2026.",
+    "desc": "Corps crew leader in Tucson — her NCCC background is the core qualification.",
+    "pills": [
+      "AZ",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$925 to $1,125 per week",
+    "start": "after 2/15/2027",
+    "url_label": "AZCC 2027 Spring Tucson Crew Leader — Arizona Conservation Corps, Tucson, AZ",
+    "links": [
+      {
+        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120482",
+        "label": "🔗 AZCC 2027 Spring Tucson Crew Leader — Arizona Conservation Corps, Tucson, AZ"
+      }
+    ]
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southwest",
+    "id": "item-3149",
+    "title": "AZCC 2027 Spring Tucson Assistant Crew Leader – AmeriCorps — Arizona Conservation Corps, Tucson, AZ",
+    "org": "Arizona Conservation Corps · Tucson, AZ",
+    "location": "Tucson, AZ",
+    "deadline": "December 13, 2026",
+    "deadline_date": "2026-12-13",
+    "badge": "Good fit",
+    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120483",
+    "metaLine": "Tucson, AZ · service · $675 per week · by Dec 13",
+    "body": "Position Title: AZCC 2027 Spring Tucson Assistant Crew Leader – AmeriCorps Conservation Legacy Program: Arizona Conservation Corps Site Location: AZCC Tucson Office 1443 West Prince Road Tucson, AZ 85705 Terms of Service: Start Date: 02/15/2027 End Date: 06/04/2027 AmeriCorps Slot Classification: 450 hrs Purpose: Arizona Conservation Corps (AZCC) engages motivated young adults, ages 18 - 30, to c. Published pay: $675 per week. Start: after 2/15/2027. Apply by December 13, 2026.",
+    "desc": "Assistant crew leader with AmeriCorps — conservation field work plus education award.",
+    "pills": [
+      "AZ",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$675 per week",
+    "start": "after 2/15/2027",
+    "url_label": "AZCC 2027 Spring Tucson Assistant Crew Leader – AmeriCorps — Arizona Conservation Corps, Tucson, AZ",
+    "links": [
+      {
+        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120483",
+        "label": "🔗 AZCC 2027 Spring Tucson Assistant Crew Leader – AmeriCorps — Arizona Conservation Corps, Tucson, AZ"
+      }
+    ]
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southwest",
+    "id": "item-3150",
+    "title": "AZCC 2027 Spring Tucson Field Crew Member - AmeriCorps — Arizona Conservation Corps, Tucson, AZ",
+    "org": "Arizona Conservation Corps · Tucson, AZ",
+    "location": "Tucson, AZ",
+    "deadline": "January 3, 2027",
+    "deadline_date": "2027-01-03",
+    "badge": "Good fit",
+    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120484",
+    "metaLine": "Tucson, AZ · service · $600 per week · by Jan 3",
+    "body": "Position Title: AZCC 2027 Spring Tucson Field Crew Member - AmeriCorps Conservation Legacy Program: Arizona Conservation Corps Site Location: AZCC Tucson Office 1443 W Prince Rd. Published pay: $600 per week. Start: after 3/1/2027. Apply by January 3, 2027.",
+    "desc": "AmeriCorps field crew member — conservation work with an education award.",
+    "pills": [
+      "AZ",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$600 per week",
+    "start": "after 3/1/2027",
+    "url_label": "AZCC 2027 Spring Tucson Field Crew Member - AmeriCorps — Arizona Conservation Corps, Tucson, AZ",
+    "links": [
+      {
+        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120484",
+        "label": "🔗 AZCC 2027 Spring Tucson Field Crew Member - AmeriCorps — Arizona Conservation Corps, Tucson, AZ"
+      }
+    ]
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southwest",
+    "id": "item-3151",
+    "title": "AZCC 2027 Spring Hazardous Fuels Reduction Crew Member – AmeriCorps — Arizona Conservation Corps, Tucson, AZ",
+    "org": "Arizona Conservation Corps · Tucson, AZ",
+    "location": "Tucson, AZ",
+    "deadline": "December 16, 2026",
+    "deadline_date": "2026-12-16",
+    "badge": "Good fit",
+    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120485",
+    "metaLine": "Tucson, AZ · service · $600 per week · by Dec 16",
+    "body": "Position Title: AZCC 2027 Spring Hazardous Fuels Reduction Crew Member – AmeriCorps Conservation Legacy Program: Arizona Conservation Corps Site Location: AZCC Tucson Office 1443 W Prince Rd Tucson, AZ 85705 Terms of Service: Start Date: 03/01/2027 End Date: 07/16/2027 AmeriCorps Slot Classification: 675 Hours Purpose: Arizona Conservation Corps (AZCC) is an AmeriCorps program that engages motiva. Published pay: $600 per week. Start: after 3/1/2027. Apply by December 16, 2026.",
+    "desc": "AmeriCorps hazardous-fuels crew — restoration field work.",
+    "pills": [
+      "AZ",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$600 per week",
+    "start": "after 3/1/2027",
+    "url_label": "AZCC 2027 Spring Hazardous Fuels Reduction Crew Member – AmeriCorps — Arizona Conservation Corps, Tucson, AZ",
+    "links": [
+      {
+        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120485",
+        "label": "🔗 AZCC 2027 Spring Hazardous Fuels Reduction Crew Member – AmeriCorps — Arizona Conservation Corps, Tucson, AZ"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Midwest & Great Plains",
+    "id": "item-3152",
+    "title": "Northwood Module Burn Crew Member — The Nature Conservancy, Ely, MN",
+    "org": "The Nature Conservancy · Ely, MN",
+    "location": "Ely, MN",
+    "deadline": "January 8, 2027",
+    "deadline_date": "2027-01-08",
+    "badge": "Good fit",
+    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120313",
+    "metaLine": "Ely, MN · career · $20.60 to $21.85 per hour · by Jan 8",
+    "body": "Applications will be reviewed as received and posting may close at anytime. What We Can Achieve Together: We are hiring three (3,) seasonal Burn Crew Members for our Northwoods program . These are full-time (40 hrs/week) positions, expected to start March 22, 2027 and end June 30th, 2027. Published pay: $20.60 to $21.85 per hour. Start: between 3/20/2027 and 3/22/2027. Apply by January 8, 2027.",
+    "desc": "TNC burn crew in northern Minnesota — fire-based restoration field work.",
+    "pills": [
+      "MN",
+      "career"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$20.60 to $21.85 per hour",
+    "start": "between 3/20/2027 and 3/22/2027",
+    "url_label": "Northwood Module Burn Crew Member — The Nature Conservancy, Ely, MN",
+    "links": [
+      {
+        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120313",
+        "label": "🔗 Northwood Module Burn Crew Member — The Nature Conservancy, Ely, MN"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Midwest & Great Plains",
+    "id": "item-3153",
+    "title": "Cross Ranch Burn Crew Member — The Nature Conservancy, Center, ND",
+    "org": "The Nature Conservancy · Center, ND",
+    "location": "Center, ND",
+    "deadline": "January 8, 2027",
+    "deadline_date": "2027-01-08",
+    "badge": "Good fit",
+    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120312",
+    "metaLine": "Center, ND · career · $20.60 to $21.75 per hour · by Jan 8",
+    "body": "Applications will be reviewed as received and position may close at any time. What We Can Achieve Together: We are hiring four (4) full-time (40hrs/week) Burn Crew Members to be based out of Cross Ranch office in Center, ND. This is a seasonal position with an anticipated start date of April 12, 2027 and end date of May 21st, 2027. Published pay: $20.60 to $21.75 per hour. Start: between 4/9/2027 and 4/12/2027. Apply by January 8, 2027.",
+    "desc": "TNC burn crew at Cross Ranch — prairie restoration field work.",
+    "pills": [
+      "ND",
+      "career"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$20.60 to $21.75 per hour",
+    "start": "between 4/9/2027 and 4/12/2027",
+    "url_label": "Cross Ranch Burn Crew Member — The Nature Conservancy, Center, ND",
+    "links": [
+      {
+        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120312",
+        "label": "🔗 Cross Ranch Burn Crew Member — The Nature Conservancy, Center, ND"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Midwest & Great Plains",
+    "id": "item-3154",
+    "title": "Burn Crew / Stewardship Crew Member — The Nature Conservancy, Clear Lake, SD",
+    "org": "The Nature Conservancy · Clear Lake, SD",
+    "location": "Clear Lake, SD",
+    "deadline": "January 1, 2027",
+    "deadline_date": "2027-01-01",
+    "badge": "Strong fit",
+    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120306",
+    "metaLine": "Clear Lake, SD · career · $18.60 to $19.65 per hour · by Jan 1",
+    "body": "Applications will be reviewed as received and posting may close at any time. What We Can Achieve Together: We are hiring three (3), full-time (40 hrs/week)Burn Crew/Stewardship Crew Members to work out of our Prairie Coteau office in Clear Lake, South Dakota. These are seasonal positions with an expected start date of April 12th, 2027 and end date of June 11, 2027. Published pay: $18.60 to $19.65 per hour. Start: 4/12/2027. Apply by January 1, 2027.",
+    "desc": "TNC burn and stewardship crew — habitat restoration and preserve stewardship.",
+    "pills": [
+      "SD",
+      "career"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$18.60 to $19.65 per hour",
+    "start": "4/12/2027",
+    "url_label": "Burn Crew / Stewardship Crew Member — The Nature Conservancy, Clear Lake, SD",
+    "links": [
+      {
+        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120306",
+        "label": "🔗 Burn Crew / Stewardship Crew Member — The Nature Conservancy, Clear Lake, SD"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "National / Remote / Multiple",
+    "id": "item-3155",
+    "title": "Wildlife Management Specialist (2 positions, Dec 2026) — Pheasants Forever & Quail Forever",
+    "org": "Pheasants Forever and Quail Forever · multiple",
+    "location": "multiple",
+    "deadline": "December 8, 2026",
+    "deadline_date": "2026-12-08",
+    "badge": "Good fit",
+    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120429",
+    "metaLine": "multiple · career · up to $17 per hour · by Dec 8",
+    "body": "Two positions Application Deadline: December 8, 2026 Anticipated Start Date: 2-4 weeks post successful job offer End Date: On year from start date Salary: $17 per hour Typical Hours: 7:30 a.m.-4 p.m. Published pay: up to $17 per hour. Start: after 12/29/2026. Apply by December 8, 2026.",
+    "desc": "Wildlife management specialist with Pheasants/Quail Forever — habitat field work.",
+    "pills": [
+      "career"
+    ],
+    "employer_type": "non-profit",
+    "pay": "up to $17 per hour",
+    "start": "after 12/29/2026",
+    "url_label": "Wildlife Management Specialist (2 positions, Dec 2026) — Pheasants Forever & Quail Forever",
+    "links": [
+      {
+        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120429",
+        "label": "🔗 Wildlife Management Specialist (2 positions, Dec 2026) — Pheasants Forever & Quail Forever"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Midwest & Great Plains",
+    "id": "item-3156",
+    "title": "Coordinating Wildlife Biologist — Pheasants Forever & Quail Forever, Clinton OK",
+    "org": "Pheasants Forever and Quail Forever · Clinton, OK",
+    "location": "Clinton, OK",
+    "deadline": "December 4, 2026",
+    "deadline_date": "2026-12-04",
+    "badge": "Strong fit",
+    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120424",
+    "metaLine": "Clinton, OK · career · $50,000 to $56,000 per year · by Dec 4",
+    "body": "Application Deadline: December 4, 2026 Anticipated Start Date: January/February 2027 Overview: In partnership with the Oklahoma USDA Natural Resources Conservation Service (NRCS); coordinate and implement wildlife-related conservation programs and provide technical assistance. Published pay: $50,000 to $56,000 per year. Start: after 1/1/2027. Apply by December 4, 2026.",
+    "desc": "Coordinating wildlife biologist with PF/QF — private-lands habitat work tied to NRCS programs.",
+    "pills": [
+      "OK",
+      "career"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$50,000 to $56,000 per year",
+    "start": "after 1/1/2027",
+    "url_label": "Coordinating Wildlife Biologist — Pheasants Forever & Quail Forever, Clinton OK",
+    "links": [
+      {
+        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120424",
+        "label": "🔗 Coordinating Wildlife Biologist — Pheasants Forever & Quail Forever, Clinton OK"
       }
     ]
   }
