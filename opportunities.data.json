@@ -132802,5 +132802,701 @@
         "label": "🔗 Youth Crew Leader — Montana Conservation Corps, Bozeman or Kalispell MT"
       }
     ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Midwest & Great Plains",
+    "id": "item-3194",
+    "title": "Cervid Program Assistant (Hourly), Columbia, MO — Missouri Department of Conservation, Columbia, MO",
+    "org": "Missouri Department of Conservation · Columbia, MO",
+    "location": "Columbia, MO",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://jobs.mdc.mo.gov/job/Columbia-Cervid-Program-Assistant-%28Hourly%29-MO-65201/1453004200/",
+    "metaLine": "Columbia, MO · career · $20.56/hour · rolling",
+    "body": "Hourly position at the Central Regional Office and Research Center supporting the Deer Management Assistance Program. Work is about 80% data and mapping (ArcGIS Pro, trail camera data uploads) and 20% field work including deer and elk research and disease sampling. Requires a BS in wildlife or a related biological science. Posted Nov 23, 2026; no closing date shown. Published pay: $20.56/hour. Deadline: Rolling / open until filled.",
+    "desc": "Matches her BS, GIS skills and camera-trap experience in a state wildlife agency.",
+    "pills": [
+      "MO",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$20.56/hour",
+    "url_label": "Cervid Program Assistant (Hourly), Columbia, MO — Missouri Department of Conservation, Columbia, MO",
+    "links": [
+      {
+        "href": "https://jobs.mdc.mo.gov/job/Columbia-Cervid-Program-Assistant-%28Hourly%29-MO-65201/1453004200/",
+        "label": "🔗 Cervid Program Assistant (Hourly), Columbia, MO — Missouri Department of Conservation, Columbia, MO"
+      }
+    ]
+  },
+  {
+    "type": "Internship",
+    "cat": "Internships",
+    "src": "erin_internships.html",
+    "src_label": "Internships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Northeast",
+    "id": "item-3195",
+    "title": "2027 James W. Dow Summer Intern — Blue Hill Heritage Trust, Blue Hill ME",
+    "org": "Blue Hill Heritage Trust · Blue Hill, ME",
+    "location": "Blue Hill, ME",
+    "deadline": "February 7, 2027",
+    "deadline_date": "2027-02-07",
+    "badge": "Strong fit",
+    "url": "https://www.mltn.org/job/2027-james-w-dow-summer-intern/",
+    "metaLine": "Blue Hill, ME · internship · $18.00/hr; free housing availabl · by Feb 7",
+    "body": "12-week summer internship (May 24 - Aug 13, 2027) covering conservation easement monitoring, fee land inspection, trail work and forestry with the conservation forester. Also includes land transaction procedures, outreach programs and development support. Published pay: $18.00/hr; free housing available. Apply by February 7, 2027.",
+    "desc": "Entry-level land trust stewardship role building conservation field experience and nonprofit credentials toward grad school or federal work.",
+    "pills": [
+      "ME",
+      "internship"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$18.00/hr; free housing available",
+    "url_label": "2027 James W. Dow Summer Intern — Blue Hill Heritage Trust, Blue Hill ME",
+    "links": [
+      {
+        "href": "https://www.mltn.org/job/2027-james-w-dow-summer-intern/",
+        "label": "🔗 2027 James W. Dow Summer Intern — Blue Hill Heritage Trust, Blue Hill ME"
+      }
+    ]
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Northeast",
+    "id": "item-3196",
+    "title": "Watershed Engagement Coordinator (AmeriCorps) — Missisquoi River Basin Association, East Berkshire VT",
+    "org": "Missisquoi River Basin Association / VHCB AmeriCorps · East Berkshire, VT",
+    "location": "East Berkshire, VT",
+    "deadline": "December 11, 2026",
+    "deadline_date": "2026-12-11",
+    "badge": "Strong fit",
+    "url": "https://my.americorps.gov/mp/listing/viewListing.do?fromSearch=true&id=104827",
+    "metaLine": "East Berkshire, VT · service · $31,000 living allowance plus $7 · by Dec 11",
+    "body": "Full-time AmeriCorps term (Jan 12 - Dec 10, 2027) supporting river management in the Missisquoi basin: watershed science education, ArcGIS project tracking, native tree nursery, riparian planting, stream assessments and restoration monitoring. Minimum age 17. Published pay: $31,000 living allowance plus $7,395 education award. Apply by December 11, 2026.",
+    "desc": "Combines GIS, water quality and watershed restoration, matching her interests and AmeriCorps background.",
+    "pills": [
+      "VT",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$31,000 living allowance plus $7,395 education award",
+    "url_label": "Watershed Engagement Coordinator (AmeriCorps) — Missisquoi River Basin Association, East Berkshire VT",
+    "links": [
+      {
+        "href": "https://my.americorps.gov/mp/listing/viewListing.do?fromSearch=true&id=104827",
+        "label": "🔗 Watershed Engagement Coordinator (AmeriCorps) — Missisquoi River Basin Association, East Berkshire VT"
+      }
+    ]
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Northeast",
+    "id": "item-3197",
+    "title": "Land Management & Restoration Coordinator (AmeriCorps) — Vermont Land Trust, Richmond VT",
+    "org": "Vermont Land Trust / VHCB AmeriCorps · Richmond, VT",
+    "location": "Richmond, VT",
+    "deadline": "December 11, 2026",
+    "deadline_date": "2026-12-11",
+    "badge": "Strong fit",
+    "url": "https://my.americorps.gov/mp/listing/viewListing.do?fromSearch=true&id=89940",
+    "metaLine": "Richmond, VT · service · $31,000 living allowance plus $7 · by Dec 11",
+    "body": "Full-time AmeriCorps term (Jan 12 - Dec 10, 2027) building baseline property data, monitoring conserved lands, and running invasive species control and riparian restoration. Includes stream and wetland restoration assistance and volunteer coordination. Published pay: $31,000 living allowance plus $7,395 education award. Apply by December 11, 2026.",
+    "desc": "Directly hits ecological restoration, wetlands and conservation land monitoring with no experience requirement.",
+    "pills": [
+      "VT",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$31,000 living allowance plus $7,395 education award",
+    "url_label": "Land Management & Restoration Coordinator (AmeriCorps) — Vermont Land Trust, Richmond VT",
+    "links": [
+      {
+        "href": "https://my.americorps.gov/mp/listing/viewListing.do?fromSearch=true&id=89940",
+        "label": "🔗 Land Management & Restoration Coordinator (AmeriCorps) — Vermont Land Trust, Richmond VT"
+      }
+    ]
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Northeast",
+    "id": "item-3198",
+    "title": "Community Stewardship Coordinator (AmeriCorps, half-time) — Rock Point Commons / Burlington Wildways, Burlington VT",
+    "org": "Rock Point Commons / VHCB AmeriCorps · Burlington, VT",
+    "location": "Burlington, VT",
+    "deadline": "January 8, 2027",
+    "deadline_date": "2027-01-08",
+    "badge": "Good fit",
+    "url": "https://my.americorps.gov/mp/listing/viewListing.do?fromSearch=true&id=120565",
+    "metaLine": "Burlington, VT · service · $16,412 living allowance plus $3 · by Jan 8",
+    "body": "Six-month AmeriCorps term (Feb 22 - Aug 6, 2027, about 915 hours) at a 130-acre conservation area on Lake Champlain: environmental education, volunteer management, and care of natural areas and trails. Published pay: $16,412 living allowance plus $3,697.50 education award. Apply by January 8, 2027.",
+    "desc": "Entry-level conservation stewardship on a lakeshore natural area, and a short term that leaves room to pursue grad applications.",
+    "pills": [
+      "VT",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$16,412 living allowance plus $3,697.50 education award",
+    "url_label": "Community Stewardship Coordinator (AmeriCorps, half-time) — Rock Point Commons / Burlington Wildways, Burlington VT",
+    "links": [
+      {
+        "href": "https://my.americorps.gov/mp/listing/viewListing.do?fromSearch=true&id=120565",
+        "label": "🔗 Community Stewardship Coordinator (AmeriCorps, half-time) — Rock Point Commons / Burlington Wildways, Burlington VT"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Mountain West",
+    "id": "item-3199",
+    "title": "Biological Aide (hatchery, Jan-May 2027) — Idaho Fish and Game, American Falls Fish Hatchery, American Falls, ID",
+    "org": "Idaho Department of Fish and Game · American Falls, ID",
+    "location": "American Falls, ID",
+    "deadline": "December 11, 2026",
+    "deadline_date": "2026-12-11",
+    "badge": "Good fit",
+    "url": "https://idfg.idaho.gov/job/163354",
+    "metaLine": "American Falls, ID · career · $15.00/hour (temporary, non-bene · by Dec 11",
+    "body": "Temporary five-month hatchery aide (Jan 11 - May 14, 2027) supporting rainbow trout production, fish husbandry and grounds work. Requires only a high school diploma, driver's license and ability to follow procedures; closes early if filled. Published pay: $15.00/hour (temporary, non-benefited, up to 40 hrs/week); employee-only housing available. Apply by December 11, 2026.",
+    "desc": "Low-barrier state fisheries foot in the door with housing, useful for building a state-agency reference toward USFWS work.",
+    "pills": [
+      "ID",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$15.00/hour (temporary, non-benefited, up to 40 hrs/week); employee-only housing available",
+    "url_label": "Biological Aide (hatchery, Jan-May 2027) — Idaho Fish and Game, American Falls Fish Hatchery, American Falls, ID",
+    "links": [
+      {
+        "href": "https://idfg.idaho.gov/job/163354",
+        "label": "🔗 Biological Aide (hatchery, Jan-May 2027) — Idaho Fish and Game, American Falls Fish Hatchery, American Falls, ID"
+      }
+    ]
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Mountain West",
+    "id": "item-3200",
+    "title": "AmeriCorps Habitat Restoration Individual Placement (900 hrs, Mar-Oct 2027) — Ogden Nature Center via Utah Conservation Corps, Ogden, UT",
+    "org": "Utah Conservation Corps (Utah State University) / Ogden Nature Center · Ogden, UT",
+    "location": "Ogden, UT",
+    "deadline": "Rolling / open until filled",
+    "badge": "Strong fit",
+    "url": "https://www.usu.edu/ucc/files/position-descriptions/2027-pds/2027-ips/2027-onc-habitat-restoration-pd-ip.pdf",
+    "metaLine": "Ogden, UT · service · $10,800 living allowance; $3,697 · rolling",
+    "body": "About 30 hrs/week at a non-profit nature preserve doing invasive-species control, revegetation, biocontrol release, water quality monitoring, wildlife surveys and camera placement, plus ArcGIS/EddMapS mapping of native and invasive species. Applications run through a Qualtrics form (resume, cover letter, two references); UCC accepts applications on a rolling basis. Published pay: $10,800 living allowance; $3,697.50 AmeriCorps education award; possible subsidized shared housing. Deadline: Rolling / open until filled.",
+    "desc": "Covers her camera-trap, GIS, water-quality and restoration skills at a non-profit, with a college degree explicitly preferred; no age cap beyond 18+.",
+    "pills": [
+      "UT",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$10,800 living allowance; $3,697.50 AmeriCorps education award; possible subsidized shared housing",
+    "url_label": "AmeriCorps Habitat Restoration Individual Placement (900 hrs, Mar-Oct 2027) — Ogden Nature Center via Utah Conservation Corps, Ogden, UT",
+    "links": [
+      {
+        "href": "https://www.usu.edu/ucc/files/position-descriptions/2027-pds/2027-ips/2027-onc-habitat-restoration-pd-ip.pdf",
+        "label": "🔗 AmeriCorps Habitat Restoration Individual Placement (900 hrs, Mar-Oct 2027) — Ogden Nature Center via Utah Conservation Corps, Ogden, UT"
+      }
+    ]
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Mountain West",
+    "id": "item-3201",
+    "title": "AmeriCorps Natural Resource Management Individual Placement (900 or 450 hrs) — BLM St. George Field Office, UT (Mojave desert tortoise habitat)",
+    "org": "Utah Conservation Corps (Utah State University) / BLM St. George Field Office · St. George, UT",
+    "location": "St. George, UT",
+    "deadline": "Rolling / open until filled",
+    "badge": "Strong fit",
+    "url": "https://www.usu.edu/ucc/files/position-descriptions/2027-pds/2027-ips/2027-blm-sgfo-nrmip-ip-pd.pdf",
+    "metaLine": "St. George, UT · service · 900-hr term: $20,400 living allo · rolling",
+    "body": "Two AmeriCorps placements (one Dec-May/June, one April-June 2027) with the BLM NCA wildlife biologist: Mojave desert tortoise belt-transect surveys, raven and sensitive-species surveys, fire-damaged habitat replanting, weed mapping and tortoise-fence repair. Requires a degree in biology, wildlife, ecology or natural resources; the biologist helps tailor a federal-format resume. Published pay: 900-hr term: $20,400 living allowance; 450-hr term: $10,608; education award $3,697.50 or $1,956.35. Deadline: Rolling / open until filled.",
+    "desc": "BS-level field wildlife/habitat work inside BLM with GPS/GIS use and explicit mentoring toward federal careers.",
+    "pills": [
+      "UT",
+      "service"
+    ],
+    "employer_type": "government",
+    "pay": "900-hr term: $20,400 living allowance; 450-hr term: $10,608; education award $3,697.50 or $1,956.35",
+    "url_label": "AmeriCorps Natural Resource Management Individual Placement (900 or 450 hrs) — BLM St. George Field Office, UT (Mojave desert tortoise habitat)",
+    "links": [
+      {
+        "href": "https://www.usu.edu/ucc/files/position-descriptions/2027-pds/2027-ips/2027-blm-sgfo-nrmip-ip-pd.pdf",
+        "label": "🔗 AmeriCorps Natural Resource Management Individual Placement (900 or 450 hrs) — BLM St. George Field Office, UT (Mojave desert tortoise habitat)"
+      }
+    ]
+  },
+  {
+    "type": "Internship",
+    "cat": "Internships",
+    "src": "erin_internships.html",
+    "src_label": "Internships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Mountain West",
+    "id": "item-3202",
+    "title": "Summer 2027 Conservation Stewardship / GIS and Land Management Intern — Utah Open Lands (land trust), Salt Lake City area, UT",
+    "org": "Utah Open Lands · Salt Lake City, UT",
+    "location": "Salt Lake City, UT",
+    "deadline": "Rolling / open until filled",
+    "badge": "Strong fit",
+    "url": "https://www.utahopenlands.org/internships",
+    "metaLine": "Salt Lake City, UT · internship · rolling",
+    "body": "Non-profit land trust internship (up to 20 hrs/week; typically unpaid, academic credit possible) with Conservation Stewardship (field monitoring, mapping social trails, iNaturalist/ArcGIS data collection) and GIS/Land Management tracks (baseline assessments of new properties, photo-point mapping, story maps). Apply through the general interest form; the page says summer 2027 openings are available. Pay/stipend not published on the posting. Deadline: Rolling / open until filled.",
+    "desc": "Land-trust stewardship and GIS experience that matches her GIS suitability work, but it is unpaid so it suits only as a supplement.",
+    "pills": [
+      "UT",
+      "internship"
+    ],
+    "employer_type": "non-profit",
+    "url_label": "Summer 2027 Conservation Stewardship / GIS and Land Management Intern — Utah Open Lands (land trust), Salt Lake City area, UT",
+    "links": [
+      {
+        "href": "https://www.utahopenlands.org/internships",
+        "label": "🔗 Summer 2027 Conservation Stewardship / GIS and Land Management Intern — Utah Open Lands (land trust), Salt Lake City area, UT"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Ontario",
+    "id": "item-3203",
+    "title": "Land Stewardship Assistant (1-year contract) — Bruce Trail Conservancy, Dundas, ON",
+    "org": "Bruce Trail Conservancy · Dundas, ON",
+    "location": "Dundas, ON",
+    "deadline": "December 7, 2026",
+    "deadline_date": "2026-12-07",
+    "badge": "Strong fit",
+    "url": "https://goodwork.ca/jobs/ecology-field-work-ecological-restoration-and-habitat-environmental-science-conservation-biology-jobs-76988",
+    "metaLine": "🇨🇦 Dundas, ON · career · CAD 49,000-55,000/yr · by Dec 7",
+    "body": "Full-time 1-year contract starting Jan 4, 2027, hybrid (Dundas office plus field work along the southern Niagara Escarpment). Invasive species management, planting and restoration maintenance, vegetation and breeding bird surveys, monitoring data analysis, ArcGIS/Field Maps mapping, permits and grant reports. Asks 1-3 years of ecological field/restoration experience; apply by email to hr@brucetrail.org by 9am Dec 7. No citizenship/PR requirement stated; non-profit, so a CUSMA or IEC route is plausible. Published pay: CAD 49,000-55,000/yr. Apply by December 7, 2026.",
+    "desc": "Direct match for restoration, habitat monitoring and GIS skills at a land-conservation non-profit; GIS mapping and data work align with her capstone and coursework.",
+    "pills": [
+      "ON",
+      "career"
+    ],
+    "employer_type": "non-profit",
+    "pay": "CAD 49,000-55,000/yr",
+    "country": "CA",
+    "url_label": "Land Stewardship Assistant (1-year contract) — Bruce Trail Conservancy, Dundas, ON",
+    "links": [
+      {
+        "href": "https://goodwork.ca/jobs/ecology-field-work-ecological-restoration-and-habitat-environmental-science-conservation-biology-jobs-76988",
+        "label": "🔗 Land Stewardship Assistant (1-year contract) — Bruce Trail Conservancy, Dundas, ON"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "British Columbia",
+    "id": "item-3204",
+    "title": "Environmental Scientist / Environmental Professional (0-3 yrs) — McElhanney, Prince George, BC",
+    "org": "McElhanney · Prince George, BC",
+    "location": "Prince George, BC",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://ecoworks.eco.ca/jobs/840922134-environmental-scientist-environmental-professional",
+    "metaLine": "🇨🇦 Prince George, BC · career · CAD 60,000-90,000/yr · rolling",
+    "body": "Full-time environmental consulting role open to 0-3 years of consulting, field, industry or co-op/internship experience. Posted about Dec 1, 2026 on ECOWorks, no closing date shown (open until filled). No citizenship requirement stated; private consultancy that could support a CUSMA professional permit. Published pay: CAD 60,000-90,000/yr. Deadline: Rolling / open until filled.",
+    "desc": "Entry-level consulting role in BC with field work, environmental monitoring and permitting; builds the wetland/aquatic and GIS-adjacent experience she wants.",
+    "pills": [
+      "BC",
+      "career"
+    ],
+    "employer_type": "private",
+    "pay": "CAD 60,000-90,000/yr",
+    "country": "CA",
+    "url_label": "Environmental Scientist / Environmental Professional (0-3 yrs) — McElhanney, Prince George, BC",
+    "links": [
+      {
+        "href": "https://ecoworks.eco.ca/jobs/840922134-environmental-scientist-environmental-professional",
+        "label": "🔗 Environmental Scientist / Environmental Professional (0-3 yrs) — McElhanney, Prince George, BC"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "West Coast / Pacific",
+    "id": "item-3205",
+    "title": "Natural Resources Technician - OC Parks, Santa Ana CA — County of Orange (OC Parks / OC Community Resources), Santa Ana, CA",
+    "org": "County of Orange (OC Parks / OC Community Resources) · Santa Ana, CA",
+    "location": "Santa Ana, CA",
+    "deadline": "December 7, 2026",
+    "deadline_date": "2026-12-07",
+    "badge": "Strong fit",
+    "url": "https://www.governmentjobs.com/careers/oc/jobs/5540049-0/natural-resources-technician",
+    "metaLine": "Santa Ana, CA · career · $78,478.40-$105,809.60 per year · by Dec 7",
+    "body": "County park-system technician doing field inspections, habitat restoration, invasive species management and ecological monitoring, with GPS/GNSS data collection and GIS mapping. Requires a bachelor's in a natural science plus about one year of related field experience (internships and academic field research can count). Published pay: $78,478.40-$105,809.60 per year. Apply by December 7, 2026.",
+    "desc": "Matches her BS, GIS, restoration and monitoring skills at a one-year experience threshold.",
+    "pills": [
+      "CA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$78,478.40-$105,809.60 per year",
+    "url_label": "Natural Resources Technician - OC Parks, Santa Ana CA — County of Orange (OC Parks / OC Community Resources), Santa Ana, CA",
+    "links": [
+      {
+        "href": "https://www.governmentjobs.com/careers/oc/jobs/5540049-0/natural-resources-technician",
+        "label": "🔗 Natural Resources Technician - OC Parks, Santa Ana CA — County of Orange (OC Parks / OC Community Resources), Santa Ana, CA"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "West Coast / Pacific",
+    "id": "item-3206",
+    "title": "Environmental Scientist (Mercury and Metals TMDL Unit) - Central Valley Water Board, Rancho Cordova CA — California State Water Resources Control Board (Central Valley Region), Rancho Cordova, CA",
+    "org": "California State Water Resources Control Board (Central Valley Region) · Rancho Cordova, CA",
+    "location": "Rancho Cordova, CA",
+    "deadline": "December 4, 2026",
+    "deadline_date": "2026-12-04",
+    "badge": "Top recommendation",
+    "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=540626",
+    "metaLine": "Rancho Cordova, CA · career · $4,551-$9,787 per month · by Dec 4",
+    "body": "Entry-level state Environmental Scientist doing scientific analysis, investigations, report writing and regulatory documents in the Mercury and Metals TMDL Unit. Apply through CalCareers with job code 540626. Published pay: $4,551-$9,787 per month. Apply by December 4, 2026.",
+    "desc": "Mercury and trace-metals TMDL work is exactly her Pigeon River lead/trace-metal capstone, at a permanent state salary.",
+    "pills": [
+      "CA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$4,551-$9,787 per month",
+    "url_label": "Environmental Scientist (Mercury and Metals TMDL Unit) - Central Valley Water Board, Rancho Cordova CA — California State Water Resources Control Board (Central Valley Region), Rancho Cordova, CA",
+    "links": [
+      {
+        "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=540626",
+        "label": "🔗 Environmental Scientist (Mercury and Metals TMDL Unit) - Central Valley Water Board, Rancho Cordova CA — California State Water Resources Control Board (Central Valley Region), Rancho Cordova, CA"
+      }
+    ]
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Mountain West",
+    "id": "item-3207",
+    "title": "Forestry Crew Leader, Feb 22 - Oct 21, 2027 — Montana Conservation Corps, Kalispell, MT",
+    "org": "Montana Conservation Corps (AmeriCorps) · Kalispell, MT",
+    "location": "Kalispell, MT",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://www.mtcorps.org/joinmcc/adult-conservation-crews/field-program-leader-positions.html#forestry-crew-leader",
+    "metaLine": "Kalispell, MT · service · $1,360 biweekly living allowance · rolling",
+    "body": "Leads an adult AmeriCorps crew on forestry, fuels and habitat projects around northwest Montana, with overnight hitches. Ages 21-35; supervising 3-5 members and managing project work is the core of the job. Published pay: $1,360 biweekly living allowance (pre-tax); $5,176.50 AmeriCorps education award; free health insurance. Deadline: Rolling / open until filled.",
+    "desc": "Gets her field-leadership time on USFS/BLM lands, a common stepping stone to federal natural-resource hiring.",
+    "pills": [
+      "MT",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$1,360 biweekly living allowance (pre-tax); $5,176.50 AmeriCorps education award; free health insurance",
+    "url_label": "Forestry Crew Leader, Feb 22 - Oct 21, 2027 — Montana Conservation Corps, Kalispell, MT",
+    "links": [
+      {
+        "href": "https://www.mtcorps.org/joinmcc/adult-conservation-crews/field-program-leader-positions.html#forestry-crew-leader",
+        "label": "🔗 Forestry Crew Leader, Feb 22 - Oct 21, 2027 — Montana Conservation Corps, Kalispell, MT"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "British Columbia",
+    "id": "item-3208",
+    "title": "Junior Environmental Scientist — Stantec, Kelowna BC",
+    "org": "Stantec · Kelowna, BC",
+    "location": "Kelowna, BC",
+    "deadline": "Rolling / open until filled",
+    "badge": "Strong fit",
+    "url": "https://ecoworks.eco.ca/jobs/833581096-junior-environmental-scientist",
+    "metaLine": "🇨🇦 Kelowna, BC · career · CAD 56,600-79,200/yr (outside Lo · rolling",
+    "body": "Environmental assessment and permitting support for BC and Yukon projects (power, mining, ports, transportation). Open to a bachelor's degree and/or 0-3+ years; may be based in Burnaby, Kelowna, Victoria, Sidney, Prince George, Kamloops, Terrace or Whitehorse. Posted early Nov 2026, no closing date (open until filled). No citizenship requirement stated; large private consultancy. Published pay: CAD 56,600-79,200/yr (outside Lower Mainland). Deadline: Rolling / open until filled.",
+    "desc": "Entry-level consulting job with regulatory deliverables, data analysis and fieldwork for her environmental science degree, plus multiple BC/Yukon locations to relocate to.",
+    "pills": [
+      "BC",
+      "career"
+    ],
+    "employer_type": "private",
+    "pay": "CAD 56,600-79,200/yr (outside Lower Mainland)",
+    "country": "CA",
+    "url_label": "Junior Environmental Scientist — Stantec, Kelowna BC",
+    "links": [
+      {
+        "href": "https://ecoworks.eco.ca/jobs/833581096-junior-environmental-scientist",
+        "label": "🔗 Junior Environmental Scientist — Stantec, Kelowna BC"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Atlantic Canada",
+    "id": "item-3209",
+    "title": "Environmental Scientist (junior, site investigation) — Stantec, Moncton NB",
+    "org": "Stantec · Moncton, NB",
+    "location": "Moncton, NB",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://ecoworks.eco.ca/jobs/820603479-environmental-scientist",
+    "metaLine": "🇨🇦 Moncton, NB · career · CAD 59,100-85,800/yr · rolling",
+    "body": "Junior environmental scientist/engineer role in Atlantic Canada (Moncton or Fredericton): Phase I-III site assessments, soil/groundwater/surface water sampling, spill response, hydrogeology support and reports. Entry level, no years specified. Posted Nov 20, 2026, open until filled. No citizenship requirement stated. Published pay: CAD 59,100-85,800/yr. Deadline: Rolling / open until filled.",
+    "desc": "Sampling and contaminant work lines up with her trace-metal sediment capstone; entry level with Atlantic Canada relocation.",
+    "pills": [
+      "NB",
+      "career"
+    ],
+    "employer_type": "private",
+    "pay": "CAD 59,100-85,800/yr",
+    "country": "CA",
+    "url_label": "Environmental Scientist (junior, site investigation) — Stantec, Moncton NB",
+    "links": [
+      {
+        "href": "https://ecoworks.eco.ca/jobs/820603479-environmental-scientist",
+        "label": "🔗 Environmental Scientist (junior, site investigation) — Stantec, Moncton NB"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Prairies (AB/SK/MB)",
+    "id": "item-3210",
+    "title": "Junior/Intermediate Environmental Scientist or Technologist — Onterris, Swift Current SK",
+    "org": "Onterris · Swift Current, SK",
+    "location": "Swift Current, SK",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://ecoworks.eco.ca/jobs/817205441-junior-intermediate-environmental-scientist-or-technologist",
+    "metaLine": "🇨🇦 Swift Current, SK · career · CAD 26-37/hr · rolling",
+    "body": "Contaminated site investigation and reclamation work in southern Saskatchewan: field work, subcontractor oversight, data interpretation and technical reports. No minimum years stated. Posted about late Nov 2026, open until filled. No citizenship requirement stated; small private consultancy. Published pay: CAD 26-37/hr. Deadline: Rolling / open until filled.",
+    "desc": "Field sampling, data interpretation and reporting for an environmental science graduate; reclamation experience is relevant to restoration interests.",
+    "pills": [
+      "SK",
+      "career"
+    ],
+    "employer_type": "private",
+    "pay": "CAD 26-37/hr",
+    "country": "CA",
+    "url_label": "Junior/Intermediate Environmental Scientist or Technologist — Onterris, Swift Current SK",
+    "links": [
+      {
+        "href": "https://ecoworks.eco.ca/jobs/817205441-junior-intermediate-environmental-scientist-or-technologist",
+        "label": "🔗 Junior/Intermediate Environmental Scientist or Technologist — Onterris, Swift Current SK"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Ontario",
+    "id": "item-3211",
+    "title": "Environmental Scientist Graduate (Emergency Response) — GHD, Waterloo ON",
+    "org": "GHD · Waterloo, ON",
+    "location": "Waterloo, ON",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://ecoworks.eco.ca/jobs/824127875-environmental-scientist-graduate-or-graduate-geologist",
+    "metaLine": "🇨🇦 Waterloo, ON · career · rolling",
+    "body": "Entry-level (0-2 years) role on GHD's emergency preparedness and response team: about 80% field work (spill response, soil and groundwater sampling, UAV surveying) and 20% office reporting. Hybrid, three office days per week; 24/7 availability required. Posted about late Nov 2026, open until filled; salary listed as 63,000 with no currency stated. No citizenship requirement stated. Pay/stipend not published on the posting. Deadline: Rolling / open until filled.",
+    "desc": "Hands-on sampling and data work suits her trace-metal sediment experience, though it is more spill/remediation than conservation.",
+    "pills": [
+      "ON",
+      "career"
+    ],
+    "employer_type": "private",
+    "country": "CA",
+    "url_label": "Environmental Scientist Graduate (Emergency Response) — GHD, Waterloo ON",
+    "links": [
+      {
+        "href": "https://ecoworks.eco.ca/jobs/824127875-environmental-scientist-graduate-or-graduate-geologist",
+        "label": "🔗 Environmental Scientist Graduate (Emergency Response) — GHD, Waterloo ON"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 1, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Alaska, Hawaii & Territories",
+    "id": "item-3212",
+    "title": "Fisheries Technician I - Hatchery, Tutka Bay Lagoon, Homer AK — Cook Inlet Aquaculture Association, Homer, AK",
+    "org": "Cook Inlet Aquaculture Association · Homer, AK",
+    "location": "Homer, AK",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://ciaanet.org/employment/openings/",
+    "metaLine": "Homer, AK · career · $14.35-$16.55 per hour · rolling",
+    "body": "Five seasonal 2027 openings (April-November, June-November, or July-October starts) at a remote Alaska salmon hatchery with bunkhouse housing and groceries provided. Duties include fishery and water quality sampling, boat and skiff work; CPR/First Aid required. Open until filled. Published pay: $14.35-$16.55 per hour. Deadline: Rolling / open until filled.",
+    "desc": "Offers remote Alaska fisheries and water quality sampling experience with housing covered.",
+    "pills": [
+      "AK",
+      "career"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$14.35-$16.55 per hour",
+    "url_label": "Fisheries Technician I - Hatchery, Tutka Bay Lagoon, Homer AK — Cook Inlet Aquaculture Association, Homer, AK",
+    "links": [
+      {
+        "href": "https://ciaanet.org/employment/openings/",
+        "label": "🔗 Fisheries Technician I - Hatchery, Tutka Bay Lagoon, Homer AK — Cook Inlet Aquaculture Association, Homer, AK"
+      }
+    ]
   }
 ]
