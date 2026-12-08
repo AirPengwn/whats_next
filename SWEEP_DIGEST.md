@@ -1,28 +1,32 @@
 # Weekly opportunity sweep — 2026-12-08
 
-**Added 16 new** opportunities:
-- Biological Scientist, GS-9 — Forest Service forest biology & native plant propagation (Camino, CA) — _Reach / review_ · West Coast / Pacific · deadline: December 16, 2026
-- 2027 Summer Stream Survey Positions (crew leaders and members) — AREMP — _Strong_ · West Coast / Pacific · deadline: January 27, 2027
-- Conservation Camping Crew Leader — Spring Young Adult Crews — _Good_ · West Coast / Pacific · deadline: February 8, 2027
-- Senior Park Aide — Western Snowy Plover Monitor & Habitat Restoration Technician (CalCareers JC-541560) — _Strong_ · West Coast / Pacific · deadline: December 15, 2026
-- Fish Science Technician — Scientific Technician 2 (Career Seasonal 2026-10012) — _Strong_ · West Coast / Pacific · deadline: December 13, 2026
-- Salmonid Weir/Trap Technician — Scientific Technician 2 (Career Seasonal 2026-10099; Non-Permanent twin 2026-10100) — _Strong_ · West Coast / Pacific · deadline: December 17, 2026
-- Heritage and Wild Trout Scientific Aid (JC-541427, 2 positions) — California Department of Fish and Wildlife, Inyo County, CA — _Good_ · West Coast / Pacific · deadline: December 15, 2026
-- Fish and Wildlife Scientific Aid — Redding district fisheries (JC-541442, 2 positions) — _Good_ · West Coast / Pacific · deadline: December 16, 2026
-- Fish and Wildlife Scientific Aid — native and wild trout projects, Northern Region (JC-541447, 2 positions) — _Good_ · West Coast / Pacific · deadline: December 21, 2026
-- Fish and Wildlife Scientific Aid — Lassen/Modoc fisheries incl. Eagle Lake (JC-541451) — _Good_ · West Coast / Pacific · deadline: December 21, 2026
-- Fish and Wildlife Scientific Aid — high-elevation lake/stream surveys and amphibian restoration (JC-541452, 2 positions) — _Strong_ · West Coast / Pacific · deadline: December 21, 2026
-- Fish and Wildlife Scientific Aid — Klamath Mountains amphibian recovery (JC-541456, up to 5 positions) — _Strong_ · West Coast / Pacific · deadline: December 21, 2026
-- Fish and Wildlife Scientific Aid — invasive mussel strategy (JC-541553) — _Good_ · West Coast / Pacific · deadline: December 22, 2026
-- Scientific Aid — Environmental Chemistry Laboratory (JC-539068, 2 positions) — _Strong_ · West Coast / Pacific · deadline: December 14, 2026
-- Fish Biologist, GS-9 (term) — Columbia River Fish & Wildlife Conservation Office — _Reach / review_ · West Coast / Pacific · deadline: December 16, 2026
-- Juvenile Salmon Monitoring Technician — Scientific Technician 2 (Career Seasonal 2026-10086; Non-Permanent twin 2026-10085) — _Strong_ · West Coast / Pacific · deadline: December 14, 2026
-
-**⚠ Review these (reach / weak fit — your call whether to keep):**
-- Biological Scientist, GS-9 — Forest Service forest biology & native plant propagation (Camino, CA) — _Reach / review_ · West Coast / Pacific · deadline: December 16, 2026
-- Fish Biologist, GS-9 (term) — Columbia River Fish & Wildlife Conservation Office — _Reach / review_ · West Coast / Pacific · deadline: December 16, 2026
+**Added 24 new** opportunities:
+- Technical Assistant (Ecobiologist) - macroinvertebrate field surveys — Water Security Agency (Saskatchewan), Saskatoon, SK — _Strong_ · Prairies (AB/SK/MB) · deadline: December 10, 2026
+- Technical Assistant - Natural Resources Technician (Biology), surface water quality — Water Security Agency (Saskatchewan), Saskatoon, SK — _Strong_ · Prairies (AB/SK/MB) · deadline: December 10, 2026
+- Technical Assistant - Natural Resources Technician (Biology), surface water quality (Regina) — Water Security Agency (Saskatchewan), Regina, SK — _Strong_ · Prairies (AB/SK/MB) · deadline: December 10, 2026
+- Water Resources Technologist — Saskatchewan Association of Watersheds Inc., Moose Jaw, SK — _Strong_ · Prairies (AB/SK/MB) · deadline: December 25, 2026
+- GIS Mapping Technician — City of Revelstoke, Revelstoke, BC — _Good_ · British Columbia · deadline: Rolling / open until filled
+- Environmental Technician (Geoscience) (Sarnia, ON) — RWDI, Sarnia, ON — _Good_ · Ontario · deadline: December 11, 2026
+- Environmental Technician (Geoscience) (Windsor, ON) — RWDI, Windsor, ON — _Good_ · Ontario · deadline: December 11, 2026
+- New Graduate, Environment (Odyssey Program, expression of interest) — AtkinsRealis, Fort St. John, BC — _Good_ · British Columbia · deadline: Rolling / open until filled
+- Environmental Scientist (Phase I/II ESA and reclamation) — AtkinsRealis, Fort St. John, BC — _Good_ · British Columbia · deadline: Rolling / open until filled
+- Junior Environmental Consultant (Engineer, Scientist or Geologist) — Tetra Tech, Whitehorse, YT — _Good_ · Northern Canada · deadline: Rolling / open until filled
+- Environmental Technologist/Scientist — G2S Consulting, Burlington, ON — _Good_ · Ontario · deadline: Rolling / open until filled
+- Junior Environmental Scientist (1 Year Term) — Orano Canada, Saskatoon, SK — _Good_ · Prairies (AB/SK/MB) · deadline: Rolling / open until filled
+- Environmental Technician (Fixed Term) — Artemis Gold - Blackwater Project, Vanderhoof, BC — _Good_ · British Columbia · deadline: Rolling / open until filled
+- Environmental Inspector-in-Training (Fayette, Greenbrier and Nicholas Counties) — West Virginia Department of Environmental Protection, Division of Mining and Reclamation, Fayetteville, WV — _Strong_ · Southeast & Appalachia · deadline: December 21, 2026
+- Environmental Inspector-in-Training (Boone, Kanawha, Logan, Mason Counties) — West Virginia Department of Environmental Protection, Division of Mining and Reclamation, Logan, WV — _Strong_ · Southeast & Appalachia · deadline: December 17, 2026
+- Biologist 1-3, Lafayette Private Lands (Office of Wildlife) — Louisiana Department of Wildlife and Fisheries, Lafayette, LA — _Strong_ · Southeast & Appalachia · deadline: December 16, 2026
+- Forest Technician, Five Forks District (Greensville County) — Virginia Department of Forestry, Dinwiddie, VA — _Strong_ · Southeast & Appalachia · deadline: December 16, 2026
+- Forest Technician, Headwaters District (Scott and Wise Counties) — Virginia Department of Forestry, Abingdon, VA — _Good_ · Southeast & Appalachia · deadline: December 21, 2026
+- Water Inspector (P4170), Valley Regional Office — Virginia Department of Environmental Quality, Harrisonburg, VA — _Excellent_ · Southeast & Appalachia · deadline: December 17, 2026
+- Oyster Aquaculture Training Program Internship — Virginia Institute of Marine Science (William & Mary), Gloucester Point, VA — _Good_ · Southeast & Appalachia · deadline: January 4, 2027
+- Panhandle Seasonal Shorebird Biologist — Florida Fish and Wildlife Conservation Commission, Panama City, FL — _Strong_ · Southeast & Appalachia · deadline: January 31, 2027
+- Chelonian Husbandry Internship (Turtle Survival Center) — Turtle Survival Alliance, Cross, SC — _Good_ · Southeast & Appalachia · deadline: December 21, 2026
+- Crew Leader — Waterbird Conservation (marsh birds) — _Good_ · Southeast & Appalachia · deadline: December 16, 2026
+- Biological Science Laboratory Technician (Soil Dynamics Research Unit), GS-6/7/8/9 — USDA Agricultural Research Service, Auburn, AL — _Good_ · Southeast & Appalachia · deadline: December 21, 2026
 
 **Updated 0** (deadline / status / description changed).
 
-**Total opportunities:** 3429  ·  next-cycle: 783  ·  expired (one-time, no future cycle): 1440
+**Total opportunities:** 3453  ·  next-cycle: 783  ·  expired (one-time, no future cycle): 1440
 Triage: passed-but-recurring → `cycle:"next"`; one-time/discontinued → `expired:true`. Passed/expired are hidden on the site by default (toggle to show); never deleted, never moved to the personal Archive. Fit tiers: _Excellent_ / _Strong_ / _Good_ / _Reach / review_ (set via each entry's badge). The Browse pages render from this data automatically — no HTML edits. Nothing is live until this PR is merged.
