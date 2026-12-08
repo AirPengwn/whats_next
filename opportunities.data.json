@@ -12912,7 +12912,8 @@
     "benefits": "Seasonal state appointment — confirm benefit eligibility with CT DEEP",
     "id": "item-287",
     "start_date": "2026-12-04",
-    "relocation": "local"
+    "relocation": "local",
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -17647,7 +17648,8 @@
     "benefits": "Confirm benefits with the firm",
     "id": "item-393",
     "start_date": "2026-12-01",
-    "relocation": "local"
+    "relocation": "local",
+    "expired": true
   },
   {
     "type": "Graduate Program",
@@ -22543,7 +22545,7 @@
       "⚠️ Confirm tuition and health coverage"
     ],
     "metaLine": "Deadline Dec 7, 2026 · $21,000/yr · Huntington WV · BS accepted",
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "deadline_date": "2026-12-07",
     "region": "Northeast",
@@ -35705,7 +35707,7 @@
       "kind": "s-new",
       "label": "✨ New — August 10, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "deadline_date": "2026-12-01",
     "region": "Southwest",
@@ -51053,7 +51055,7 @@
       "kind": "s-new",
       "label": "✨ New — August 31, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Southeast & Appalachia",
     "id": "item-1177",
@@ -51469,7 +51471,8 @@
     ],
     "start": "after 12/7/2026",
     "relocation": "lead",
-    "deadline_date": "2026-12-07"
+    "deadline_date": "2026-12-07",
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -64229,7 +64232,8 @@
     ],
     "start": "See posting",
     "relocation": "local",
-    "deadline_date": "2026-12-01"
+    "deadline_date": "2026-12-01",
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -77326,7 +77330,8 @@
     "deadline_date": "2026-12-04",
     "start_date": "2026-10-05",
     "housing_provided": false,
-    "relocation": "tight"
+    "relocation": "tight",
+    "expired": true
   },
   {
     "type": "Graduate Program",
@@ -77695,7 +77700,8 @@
     "deadline_date": "2026-12-01",
     "start_date": "2026-11-01",
     "housing_provided": false,
-    "relocation": "tight"
+    "relocation": "tight",
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -83084,7 +83090,7 @@
       "kind": "s-new",
       "label": "✨ New — October 6, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Southeast & Appalachia",
     "id": "item-1907",
@@ -87169,7 +87175,8 @@
       "16-month contract",
       "CAD $53–66k"
     ],
-    "deadline_date": "2026-12-05"
+    "deadline_date": "2026-12-05",
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -89642,7 +89649,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=119414",
         "label": "🔗 Florida Grasshopper Sparrow Field Technician (3 positions) — demographic monitoring and nest protection of a critically endangered bird (Florida FWC, Kenansville)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -89929,7 +89937,8 @@
         "href": "https://ltbbodawa-nsn.gov/departments/human-resources-department/job-opportunities/",
         "label": "🔗 Research Technician (Fisheries), seasonal Nov 2026–Apr 2027 — fish care, water-quality monitoring and field sampling (Little Traverse Bay Bands of Odawa Indians, Levering MI)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -91900,7 +91909,8 @@
       }
     ],
     "stipend": "$50,460 per year (published on the Zintellect listing)",
-    "pay": "$50,460 per year stipend (published)"
+    "pay": "$50,460 per year stipend (published)",
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -92181,7 +92191,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=119462",
         "label": "🔗 Black Rail Habitat Technician — RTK GPS, water-inundation gauges and marsh soil sampling (Louisiana State University, Cameron LA)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Internship",
@@ -92313,7 +92324,7 @@
       "kind": "s-new",
       "label": "✨ New — October 20, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Southwest",
     "id": "item-2135",
@@ -100198,7 +100209,7 @@
       "kind": "s-new",
       "label": "✨ New — October 27, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "West Coast / Pacific",
     "id": "item-2330",
@@ -102718,7 +102729,7 @@
       "kind": "s-new",
       "label": "✨ New — October 27, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Southeast & Appalachia",
     "id": "item-2392",
@@ -103270,7 +103281,7 @@
       "kind": "s-new",
       "label": "✨ New — October 27, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Southwest",
     "id": "item-2406",
@@ -105151,7 +105162,7 @@
       "kind": "s-new",
       "label": "✨ New — November 3, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Southeast & Appalachia",
     "id": "item-2452",
@@ -105231,7 +105242,7 @@
       "kind": "s-new",
       "label": "✨ New — November 3, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Southwest",
     "id": "item-2454",
@@ -105271,7 +105282,7 @@
       "kind": "s-new",
       "label": "✨ New — November 3, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Southwest",
     "id": "item-2455",
@@ -106274,7 +106285,7 @@
       "kind": "s-new",
       "label": "✨ New — November 3, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Southwest",
     "id": "item-2480",
@@ -106410,7 +106421,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=119619",
         "label": "🔗 Field Biologist (Raptor Specialist) — Harris Environmental Group, Northern New Mexico"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -107176,7 +107188,7 @@
       "kind": "s-new",
       "label": "✨ New — November 3, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Midwest & Great Plains",
     "id": "item-2509",
@@ -108865,7 +108877,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=108819",
         "label": "🔗 Snail Kite Nest Monitoring Technician and Crew Lead (2) — endangered snail kite mark–recapture study, Lake Okeechobee (University of Florida)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -108942,7 +108955,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=119784",
         "label": "🔗 Conservation Technician I (Seasonal) — wildlife and land management (Jekyll Island State Park Authority, GA)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -109975,7 +109989,8 @@
         "href": "https://www.conservationjobboard.com/job-listing-ops-fish-and-wildlife-biological-scientist-iv-private-lands-biologist-marianna-florida/3115625935",
         "label": "🔗 OPS Fish and Wildlife Biological Scientist IV — Private Lands Biologist (Florida FWC, Marianna FL)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -111362,7 +111377,8 @@
         "href": "https://cliftoninstitute.org/",
         "label": "🔗 Employer posting"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Graduate Program",
@@ -111452,7 +111468,7 @@
       "kind": "s-new",
       "label": "✨ New — November 10, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Southeast & Appalachia",
     "id": "item-2624",
@@ -111489,7 +111505,7 @@
       "kind": "s-new",
       "label": "✨ New — November 10, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Midwest & Great Plains",
     "id": "item-2625",
@@ -111831,7 +111847,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=119951",
         "label": "🔗 Painted Bunting Field Technician — University of Georgia (Wormsloe), Savannah, GA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -112039,7 +112056,8 @@
         "href": "https://quailforever.org/about-us/careers/",
         "label": "🔗 Employer posting"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Service / Corps",
@@ -112503,7 +112521,7 @@
       "kind": "s-new",
       "label": "✨ New — November 10, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Southeast & Appalachia",
     "id": "item-2650",
@@ -113587,7 +113605,8 @@
         "href": "https://www.governmentjobs.com/careers/iowa/jobs/5539267/environmental-specialist-polk-co-temporary",
         "label": "🔗 Environmental Specialist - Abandoned Mine Land Reclamation (Temporary) — Iowa Department of Agriculture and Land Stewardship, Des Moines, IA (fieldwork in SE Iowa)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -113818,7 +113837,7 @@
       "kind": "s-new",
       "label": "✨ New — November 10, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Midwest & Great Plains",
     "id": "item-2685",
@@ -114931,7 +114950,8 @@
         "href": "https://www.usajobs.gov/job/891394800",
         "label": "🔗 Range Management Specialist GS-5/7/9 — Bureau of Land Management, Kingman, AZ"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -115597,7 +115617,8 @@
         "href": "https://ecoworks.eco.ca/jobs/488941008-junior-environmental-site-assessor",
         "label": "🔗 Junior Environmental Site Assessor — Stantec, Ottawa, ON"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -115635,7 +115656,8 @@
         "href": "https://ecoworks.eco.ca/jobs/798112932-junior-ecologist",
         "label": "🔗 Junior Ecologist — Onterris, Guelph, ON"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -115672,7 +115694,8 @@
         "href": "https://ecoworks.eco.ca/jobs/795442147-junior-ecologist",
         "label": "🔗 Junior/Intermediate Aquatic Biologist (Junior Ecologist) — GHD, Waterloo, ON (location flexible)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -115746,7 +115769,8 @@
         "href": "https://ecoworks.eco.ca/jobs/792770037-water-resources-graduate",
         "label": "🔗 Water Resources Graduate (stormwater / fluvial geomorphology) — Stantec, Markham, ON"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -115861,7 +115885,8 @@
         "href": "https://ecoworks.eco.ca/jobs/796279937-junior-environmental-risk-assessor-toxicologist",
         "label": "🔗 Junior Environmental Risk Assessor / Toxicologist — WSP, Vancouver, BC"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -116200,7 +116225,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120204",
         "label": "🔗 Conservation Biologist I (District Biologist, 2 vacancies) — NC State Parks, Central & Northeast Districts"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -116497,7 +116523,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120146",
         "label": "🔗 Habitat Technician — Mississippi Valley Conservancy (land trust), La Crosse WI"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -116611,7 +116638,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120161",
         "label": "🔗 Habitat Specialist I — Pheasants Forever & Quail Forever, Crossville TN"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -116684,7 +116712,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120163",
         "label": "🔗 Restoration Crew Lead — Grays Harbor Conservation District Watershed Restoration Program, Elma WA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -116948,7 +116977,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120172",
         "label": "🔗 Seasonal Technicians (2–3) — SCDNR Marsh and Wading Bird Projects, Coastal South Carolina"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -116986,7 +117016,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120015",
         "label": "🔗 Seasonal Shorebird Biologist — FWC Fish and Wildlife Research Institute, Florida Panhandle"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -117034,7 +117065,7 @@
       "kind": "s-new",
       "label": "✨ New — November 17, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Midwest & Great Plains",
     "id": "item-2771",
@@ -118240,7 +118271,7 @@
       "kind": "s-new",
       "label": "✨ New — November 17, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Northeast",
     "id": "item-2803",
@@ -118526,7 +118557,8 @@
         "href": "https://www.conservationjobboard.com/job-listing-wcc-americorps-field-crew-coordinator-laramie-wyoming/8234144853",
         "label": "🔗 AmeriCorps Field Crew Coordinator — Wyoming Conservation Corps, Laramie WY"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -120182,7 +120214,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=119958",
         "label": "🔗 Environmental Specialist - Camp Blanding Joint Training Center — KeyStaff (for Florida Department of Military Affairs), Starke, FL"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Graduate Program",
@@ -120669,7 +120702,8 @@
         "href": "https://jobs.myflorida.com/job/ST-PETERSBURG-OPS-Biological-Scientist-I-77907554-FL-33701/1451072400/",
         "label": "🔗 OPS Biological Scientist I - Fisheries Dependent Monitoring (multiple locations) — Florida Fish and Wildlife Conservation Commission (FWRI), Multiple Florida locations (St. Petersburg listing)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -121748,7 +121782,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120114",
         "label": "🔗 Aquatic Invasive Species Program Coordinator — Utah State University Uintah Basin, Dinosaur National Monument (Dinosaur, CO) and Canyonlands NP, UT"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -122227,7 +122262,8 @@
         "href": "https://www.conservationjobboard.com/job-listing-stewardship-coordinator-bend-oregon/9756200608",
         "label": "🔗 Stewardship Coordinator — Oregon Desert Land Trust, Burns, OR (or other Central/Southeast Oregon locations)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -122263,7 +122299,8 @@
         "href": "https://landtrustalliance.org/job-board/21st-century-conservation-fellowship-1794504821908",
         "label": "🔗 21st Century Conservation Fellowship (year-long, full-time) — Natural Lands, Media, PA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -122444,7 +122481,8 @@
         "href": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=536356",
         "label": "🔗 Environmental Scientist, Bathymetry Data Collection — California Department of Water Resources, Yolo County (West Sacramento), CA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -122971,7 +123009,7 @@
       "kind": "s-new",
       "label": "✨ New — November 24, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Midwest & Great Plains",
     "id": "item-2931",
@@ -123009,7 +123047,7 @@
       "kind": "s-new",
       "label": "✨ New — November 24, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Midwest & Great Plains",
     "id": "item-2932",
@@ -123074,7 +123112,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120337",
         "label": "🔗 Assistant Forester - Virginia Department of Wildlife Resources — Virginia Department of Wildlife Resources, Belle Haven, VA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -123112,7 +123151,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120217",
         "label": "🔗 Wildlife Biologist 2 — West Virginia Division of Natural Resources, Romney, WV"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -123226,7 +123266,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120409",
         "label": "🔗 Biological Technician I - Arkansas Game and Fish Commission — Arkansas Game and Fish Commission, Hope, AR"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -123302,7 +123343,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120335",
         "label": "🔗 Natural Resource Crew Member — NC State Parks, Lillington, NC"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -123340,7 +123382,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120334",
         "label": "🔗 Natural Resource Crew Leader — NC State Parks, Lillington, NC"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -123428,7 +123471,7 @@
       "kind": "s-new",
       "label": "✨ New — November 24, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Southeast & Appalachia",
     "id": "item-2943",
@@ -123684,7 +123727,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120322",
         "label": "🔗 2027 Restoration Crew Lead (Mid-Columbia Fisheries Enhancement Group) — Mid-Columbia Fisheries Enhancement Group, Ellensburg, WA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -123722,7 +123766,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120321",
         "label": "🔗 2027 Seasonal Restoration Technician — Mid-Columbia Fisheries Enhancement Group, Ellensburg, WA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -124251,7 +124296,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120307",
         "label": "🔗 Program Coordinator: Natural Resource Management — Mile High Youth Corps, Denver, CO"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -124289,7 +124335,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120296",
         "label": "🔗 Program Coordinator: Land Conservation — Mile High Youth Corps, Denver, CO"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Internship",
@@ -124440,7 +124487,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120385",
         "label": "🔗 DMAP Educator — Wisconsin Department of Natural Resources, Wisconsin (statewide/multiple sites)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -124478,7 +124526,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120231",
         "label": "🔗 Land And Water Conservationist — Conservation Districts of Iowa, Spirit Lake, IA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -124666,7 +124715,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120370",
         "label": "🔗 Head Field Technician (Kluane, Yukon, Canada) — University of Sherbrooke, Kloo Lake, YT"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Graduate Program",
@@ -124931,7 +124981,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120233",
         "label": "🔗 Wetland Engineering Technician — Conservation Districts of Iowa, Charles City, IA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -125081,7 +125132,8 @@
         "href": "https://www.governmentjobs.com/careers/iowa/jobs/5555372-0/aquatic-vegetation-specialist-analyst",
         "label": "🔗 Aquatic Vegetation Specialist & Analyst (Upper Mississippi LTRM, Pool 13) — Iowa Department of Natural Resources, Bellevue, IA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -125119,7 +125171,8 @@
         "href": "https://www.governmentjobs.com/careers/michigan/jobs/5555501-0/wildlife-technician-8-e10-2-vacancies",
         "label": "🔗 Wildlife Technician 8-E10 (2 limited-term vacancies, cormorant management) — Michigan Department of Natural Resources, Gaylord, MI"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -125266,7 +125319,8 @@
         "href": "https://www.usajobs.gov/job/893965200",
         "label": "🔗 Range Technician (Field Unit Hiring Authority) — Bureau of Land Management, Alturas, Susanville, Ukiah CA; Dolores CO and other BLM offices (7 locations)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -125302,7 +125356,8 @@
         "href": "https://www.usajobs.gov/job/893966200",
         "label": "🔗 Range Technician — Bureau of Land Management, Alturas, Susanville, Ukiah CA; Dolores CO and other BLM offices (7 locations)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -125453,7 +125508,8 @@
         "href": "https://www.usajobs.gov/job/894004500",
         "label": "🔗 Physical Science Technician — National Park Service - Glacier NP, West Glacier, MT"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -125528,7 +125584,8 @@
         "href": "https://www.usajobs.gov/job/893543500",
         "label": "🔗 Biological Science Technician (Wildlife) — US Army Corps of Engineers - Lower Granite Project, Clarkston, WA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -125672,7 +125729,8 @@
         "href": "https://pheasantsforever.applytojob.com/apply/Rcb813LuLo/Coordinating-Wildlife-Biologist",
         "label": "🔗 Coordinating Wildlife Biologist (Quail Forever / NRCS Oklahoma) — Pheasants Forever & Quail Forever, Clinton, OK"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -125708,7 +125766,8 @@
         "href": "https://www.usajobs.gov/job/893996400",
         "label": "🔗 Range Technician (Field Unit Hiring Authority) — Bureau of Land Management, Meeker CO / Idaho offices (8 locations)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -125744,7 +125803,8 @@
         "href": "https://www.usajobs.gov/job/893997700",
         "label": "🔗 Range Technician — Bureau of Land Management, Meeker CO / Idaho offices (8 locations)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -125854,7 +125914,8 @@
         "href": "https://www.usajobs.gov/job/893797100",
         "label": "🔗 FUL- Biological Science Technician (Plants) — National Park Service - Haleakala NP, Kula, HI"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -125929,7 +125990,8 @@
         "href": "https://www.conservationjobboard.com/job-listing-restoration-field-technician-kahului-hawaii/5039483662",
         "label": "🔗 Restoration Field Technician — Tipu Tipu Restoration and Sustainability, Kahului, HI"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Service / Corps",
@@ -125940,7 +126002,7 @@
       "kind": "s-new",
       "label": "✨ New — November 24, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Alaska, Hawaii & Territories",
     "id": "item-3010",
@@ -126225,7 +126287,8 @@
         "href": "https://www.conservationjobboard.com/job-listing-temporaryseasonal-restoration-technician-forest-lake-minnesota/7806545227",
         "label": "🔗 Temporary/Seasonal Restoration Technician — Comfort Lake-Forest Lake Watershed District, Forest Lake, MN"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -126262,7 +126325,8 @@
         "href": "https://www.conservationjobboard.com/job-listing-conservation-agent--open-space-planner-everett-massachusetts/6962711700",
         "label": "🔗 Conservation Agent & Open Space Planner — City of Everett, Everett, MA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -126558,7 +126622,8 @@
         "href": "https://www.conservationjobboard.com/job-listing-forest-conservation-manager-statewide-new-york/8765138528",
         "label": "🔗 Forest Conservation Manager — National Audubon Society, Statewide, NY"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -126817,7 +126882,8 @@
         "href": "https://www.conservationjobboard.com/job-listing-nongame-and-wetlands-habitat-biologist-helena-montana/5307471492",
         "label": "🔗 Nongame and Wetlands Habitat Biologist — Montana Fish, Wildlife & Parks, Helena, MT"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -126939,7 +127005,7 @@
       "kind": "s-new",
       "label": "✨ New — November 24, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Midwest & Great Plains",
     "id": "item-3037",
@@ -127002,7 +127068,8 @@
         "href": "https://www.conservationjobboard.com/job-listing-fisheries-biologist-1-minnesota-department-of-natural-resources-windom-mn-windom-minnesota-minnesota/7309720103",
         "label": "🔗 Fisheries Biologist 1, Minnesota Department of Natural Resources, Windom, MN — Minnesota Department of Natural Resources, Windom, MN"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -127076,7 +127143,8 @@
         "href": "https://www.conservationjobboard.com/job-listing-scientific-aid-jc-539246-sacramento-california/8464323926",
         "label": "🔗 Scientific Aid (JC-539246) — California State Water Resources Control Board, Sacramento, CA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Service / Corps",
@@ -127224,7 +127292,8 @@
         "href": "https://www.conservationjobboard.com/job-listing-natural-resources-technician-irvine-california/1425108267",
         "label": "🔗 Natural Resources Technician — OC Parks, Irvine, CA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Service / Corps",
@@ -127713,7 +127782,8 @@
         "href": "https://www.usajobs.gov/job/893602000",
         "label": "🔗 Biological Science Technician (Plants), Golden Spike NHP — National Park Service, Corinne, UT"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Graduate Program",
@@ -127838,7 +127908,7 @@
       "kind": "s-new",
       "label": "✨ New — November 24, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Mountain West",
     "id": "item-3061",
@@ -128165,7 +128235,8 @@
         "href": "https://www.usajobs.gov/job/893322400",
         "label": "🔗 Biological Science Laboratory Technician (GS-5/7) — USDA Agricultural Research Service, Plant Genetic Resources Unit, Geneva, NY"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -128201,7 +128272,8 @@
         "href": "https://www.usajobs.gov/job/893226700",
         "label": "🔗 Biological Science Technician (GS-5/7) — Agricultural Research Service, Griffin, Georgia"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -128237,7 +128309,8 @@
         "href": "https://www.usajobs.gov/job/893806600",
         "label": "🔗 Agricultural Science Research Technician (GS-5/7) — Agricultural Research Service, Multiple Locations"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -128273,7 +128346,8 @@
         "href": "https://www.usajobs.gov/job/893941700",
         "label": "🔗 Interdisciplinary (Civil Engineer (Hydraulics)/Hydrologist/Physical Scientist) — U.S. Army Corps of Engineers, New Orleans, Louisiana"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -128309,7 +128383,8 @@
         "href": "https://www.usajobs.gov/job/893544000",
         "label": "🔗 Biological Science Technician (GS-5/9) — USDA Agricultural Research Service, Byron, Georgia"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -128345,7 +128420,8 @@
         "href": "https://www.usajobs.gov/job/893644100",
         "label": "🔗 Biological Science Technician (GS-7/9) — USDA Agricultural Research Service, Saint Paul, Minnesota"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -128381,7 +128457,8 @@
         "href": "https://www.usajobs.gov/job/893675100",
         "label": "🔗 Biological Science Technician (GS-7/9) — USDA Agricultural Research Service, Sturgeon Bay, Wisconsin"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -128453,7 +128530,8 @@
         "href": "https://www.usajobs.gov/job/893959100",
         "label": "🔗 Biological Science Technician (GS-5/9) — USDA Agricultural Research Service, Peoria, Illinois"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Internship",
@@ -128673,7 +128751,8 @@
         "href": "https://www.usajobs.gov/job/893407100",
         "label": "🔗 Park Ranger (GS-5/7) - Lower Granite Natural Resources Office — U.S. Army Corps of Engineers (Walla Walla District), Clarkston, WA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Service / Corps",
@@ -128748,7 +128827,8 @@
         "href": "https://ecoworks.eco.ca/jobs/814164893-conservation-technician",
         "label": "🔗 Conservation Technician (35-week contract) - habitat conservation, restoration, GIS mapping and stewardship, western Newfoundland — Stewardship Association of Municipalities (SAM) Inc., Stephenville Crossing, NL"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -129128,7 +129208,8 @@
         "href": "https://ecoworks.eco.ca/jobs/796279936-environmental-field-technician",
         "label": "🔗 Environmental Field Technician - site characterization, hybrid, Toronto (new graduates welcome) — Jacobs, Toronto, ON"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -129289,7 +129370,7 @@
       "kind": "s-new",
       "label": "✨ New — November 24, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Southeast & Appalachia",
     "id": "item-3100",
@@ -129390,7 +129471,8 @@
         "href": "https://www.governmentjobs.com/careers/louisiana/jobs/5550543/wildlife-and-fisheries-technician-a-c-monroe",
         "label": "🔗 Wildlife and Fisheries Technician A-C (Monroe) — Louisiana Department of Wildlife and Fisheries, Monroe, LA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -129427,7 +129509,8 @@
         "href": "https://jobs.myflorida.com/job/TALLAHASSEE-ENVIRONMENTAL-SPECIALIST-II-42005835-1-1-1-FL-32301/1434948200/",
         "label": "🔗 Environmental Specialist II (Division of Aquaculture) — Florida Department of Agriculture and Consumer Services, Tallahassee, FL"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Internship",
@@ -129438,7 +129521,7 @@
       "kind": "s-new",
       "label": "✨ New — November 24, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Southeast & Appalachia",
     "id": "item-3104",
@@ -129540,7 +129623,8 @@
         "href": "https://jobs.myflorida.com/job/BARTOW-OPS-ENVIRONMENTAL-SPECIALIST-I-37950108-FL-32644/1451497100/",
         "label": "🔗 OPS Environmental Specialist I / Land Management Technician (2 positions) — Florida Department of Environmental Protection, Bartow, FL"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -129577,7 +129661,8 @@
         "href": "https://www.conservationjobboard.com/job-listing-habitat-specialist-i-crossville-tennessee/3355742821",
         "label": "🔗 Habitat Specialist I (Crossville) — Pheasants Forever and Quail Forever, Crossville, TN"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Service / Corps",
@@ -129852,7 +129937,7 @@
       "kind": "s-new",
       "label": "✨ New — December 1, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Midwest & Great Plains",
     "id": "item-3116",
@@ -130828,7 +130913,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120390",
         "label": "🔗 Biological Field Technician - (2011) — Western EcoSystems Technology, Inc., Parmer And Castro Counties, TX"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -130979,7 +131065,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120421",
         "label": "🔗 Biological Science Technician GS-3/4/5 — USDA Wildlife Services, Guam (brown treesnake program)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -131617,7 +131704,8 @@
         "href": "https://www.usajobs.gov:443/job/894612700",
         "label": "🔗 Environmental Protection Specialist (GS-7-11) — Veterans Health Administration, Palo Alto CA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -131654,7 +131742,8 @@
         "href": "https://www.usajobs.gov:443/job/893808100",
         "label": "🔗 Biological Science Laboratory Technician (GS-5-6) — USDA ARS, Fargo ND"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -132172,7 +132261,8 @@
         "href": "https://www.conservationjobboard.com/job-listing-hydrogeologist-1-union-gap-washington/5101323594",
         "label": "🔗 Hydrogeologist 1 — WA State Department of Ecology, Union Gap, WA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Service / Corps",
@@ -132553,7 +132643,7 @@
       "kind": "s-new",
       "label": "✨ New — December 1, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Midwest & Great Plains",
     "id": "item-3191",
@@ -133019,7 +133109,8 @@
         "href": "https://goodwork.ca/jobs/ecology-field-work-ecological-restoration-and-habitat-environmental-science-conservation-biology-jobs-76988",
         "label": "🔗 Land Stewardship Assistant (1-year contract) — Bruce Trail Conservancy, Dundas, ON"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -133093,7 +133184,8 @@
         "href": "https://www.governmentjobs.com/careers/oc/jobs/5540049-0/natural-resources-technician",
         "label": "🔗 Natural Resources Technician - OC Parks, Santa Ana CA — County of Orange (OC Parks / OC Community Resources), Santa Ana, CA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -133130,7 +133222,8 @@
         "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=540626",
         "label": "🔗 Environmental Scientist (Mercury and Metals TMDL Unit) - Central Valley Water Board, Rancho Cordova CA — California State Water Resources Control Board (Central Valley Region), Rancho Cordova, CA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Service / Corps",
@@ -133532,7 +133625,8 @@
         "label": "🔗 Environmental Inspector-In-Training — Environment - Environmental Protection, Hampshire County, WV"
       }
     ],
-    "deadline_date": "2026-12-02"
+    "deadline_date": "2026-12-02",
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -133678,7 +133772,8 @@
         "label": "🔗 Environmental Inspector-In-Training — West Virginia Dept. of Environmental Protection, Wood County, WV"
       }
     ],
-    "deadline_date": "2026-12-02"
+    "deadline_date": "2026-12-02",
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -135338,7 +135433,8 @@
         "href": "https://jobs.myflorida.com/job/QUINCY-FISHERIES-&-WILDLIFE-BIO-SCIENTIST-II-77000965-FL-32351/1452725700/",
         "label": "🔗 Fisheries & Wildlife Biological Scientist II - Joe Budd Field Office, Quincy, FL — Florida Fish and Wildlife Conservation Commission, Quincy, FL"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -135375,7 +135471,8 @@
         "href": "https://jobs.myflorida.com/job/TALLAHASSEE-OPS-ENVIRONMENTAL-SPECIALIST-I-37940046-FL-32399/1451920200/",
         "label": "🔗 OPS Environmental Specialist I, Biology and Toxicology Laboratory - Tallahassee, FL — Florida Department of Environmental Protection, Tallahassee, FL"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -135523,7 +135620,8 @@
         "href": "https://jobs.myflorida.com/job/EUSTIS-OPS-BIOLOGICAL-SCIENTIST-II-77907459-FL-32726/1453337500/",
         "label": "🔗 OPS Biological Scientist II, Freshwater Fisheries - Eustis, FL — Florida Fish and Wildlife Conservation Commission (Fish & Wildlife Research Institute), Eustis, FL"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -135559,7 +135657,8 @@
         "href": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Transylvania-County-NC/Mills-River-Conservation-Technician-I_JR-128761",
         "label": "🔗 Wildlife Conservation Technician I - Mills River (Transylvania County), NC — North Carolina Wildlife Resources Commission, Mills River, NC"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -141447,6 +141546,897 @@
       {
         "href": "https://www.usajobs.gov/job/895552200",
         "label": "🔗 Biological Science Technician (Temporary), GS-7 — National Park Service, Tucson, AZ"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 8, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "West Coast / Pacific",
+    "id": "item-3431",
+    "title": "Biological Science Technician (Fish), GS-5/6 — U.S. Fish and Wildlife Service, Lodi, CA",
+    "org": "U.S. Fish and Wildlife Service · Lodi, CA",
+    "location": "Lodi, CA",
+    "deadline": "December 16, 2026",
+    "deadline_date": "2026-12-16",
+    "badge": "Strong fit",
+    "url": "https://www.usajobs.gov/job/894662700",
+    "metaLine": "Lodi, CA · career · $50,925–$73,796 per year (GS-5/6 · by Dec 16",
+    "body": "USFWS fisheries biological science technician based in Lodi, California. Open to the public on USAJOBS (announcement 894662700). Published pay: $50,925–$73,796 per year (GS-5/6). Apply by December 16, 2026.",
+    "desc": "A public-open USFWS technician post at GS-5, the federal entry grade her BS qualifies her for, with the agency she is targeting.",
+    "pills": [
+      "CA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$50,925–$73,796 per year (GS-5/6)",
+    "url_label": "Biological Science Technician (Fish), GS-5/6 — U.S. Fish and Wildlife Service, Lodi, CA",
+    "links": [
+      {
+        "href": "https://www.usajobs.gov/job/894662700",
+        "label": "🔗 Biological Science Technician (Fish), GS-5/6 — U.S. Fish and Wildlife Service, Lodi, CA"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 8, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southwest",
+    "id": "item-3432",
+    "title": "Research Associate - Rangeland Soil & Vegetation Field Data Collection — Texas A&M AgriLife Research, Center for Grazinglands and Ranch Management, College Station, TX",
+    "org": "Texas A&M AgriLife Research, Center for Grazinglands and Ranch Management · College Station, TX",
+    "location": "College Station, TX",
+    "deadline": "December 11, 2026",
+    "deadline_date": "2026-12-11",
+    "badge": "Good fit",
+    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120712",
+    "metaLine": "College Station, TX · career · by Dec 11",
+    "body": "Field-based research role collecting soil and vegetation data on working ranches and coordinating with producers for CGRM projects in the RWFM department. Requires a BS in rangeland or natural resource management, proficiency in ArcGIS and listed related experience. Pay/stipend not published on the posting. Start: after 2027-01-11. Apply by December 11, 2026.",
+    "desc": "ArcGIS and field sampling skills fit a university-based ecological research job.",
+    "pills": [
+      "TX",
+      "career"
+    ],
+    "employer_type": "university",
+    "start": "after 2027-01-11",
+    "url_label": "Research Associate - Rangeland Soil & Vegetation Field Data Collection — Texas A&M AgriLife Research, Center for Grazinglands and Ranch Management, College Station, TX",
+    "links": [
+      {
+        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120712",
+        "label": "🔗 Research Associate - Rangeland Soil & Vegetation Field Data Collection — Texas A&M AgriLife Research, Center for Grazinglands and Ranch Management, College Station, TX"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 8, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southwest",
+    "id": "item-3433",
+    "title": "Research Assistant - Livestock Pest Ecology (screwworm surveillance) — Texas A&M University, Kaufman Lab (Entomology), College Station, TX",
+    "org": "Texas A&M University, Kaufman Lab (Entomology) · College Station, TX",
+    "location": "College Station, TX",
+    "deadline": "January 31, 2027",
+    "deadline_date": "2027-01-31",
+    "badge": "Good fit",
+    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120714",
+    "metaLine": "College Station, TX · career · up to $45,000 per year · by Jan 31",
+    "body": "Full-time research assistant on USDA-funded New World screwworm projects: maintaining a secondary screwworm colony, deploying sentinel traps and running adult surveillance across FL, TX, Mexico and Honduras. BS required, no experience listed. Published pay: up to $45,000 per year. Start: before 2027-02-01. Apply by January 31, 2027.",
+    "desc": "Entry-level field and lab ecology job that doubles as a pathway into a Texas A&M graduate program.",
+    "pills": [
+      "TX",
+      "career"
+    ],
+    "employer_type": "university",
+    "pay": "up to $45,000 per year",
+    "start": "before 2027-02-01",
+    "url_label": "Research Assistant - Livestock Pest Ecology (screwworm surveillance) — Texas A&M University, Kaufman Lab (Entomology), College Station, TX",
+    "links": [
+      {
+        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120714",
+        "label": "🔗 Research Assistant - Livestock Pest Ecology (screwworm surveillance) — Texas A&M University, Kaufman Lab (Entomology), College Station, TX"
+      }
+    ]
+  },
+  {
+    "type": "Internship",
+    "cat": "Internships",
+    "src": "erin_internships.html",
+    "src_label": "Internships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 8, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southeast & Appalachia",
+    "id": "item-3434",
+    "title": "EPA Microplastic Laboratory Research at EPA's Coral Research Facility (ORISE) — U.S. EPA via ORISE/ORAU (Zintellect), Gulf Breeze, FL",
+    "org": "U.S. EPA via ORISE/ORAU (Zintellect) · Gulf Breeze, FL",
+    "location": "Gulf Breeze, FL",
+    "deadline": "January 29, 2027",
+    "deadline_date": "2027-01-29",
+    "badge": "Good fit",
+    "url": "https://www.zintellect.com/Opportunity/Details/EPA-OASES-CSSD-2026-0001",
+    "metaLine": "Gulf Breeze, FL · internship · $63,075 - $77,153 per year (stip · by Jan 29",
+    "body": "One ORISE research appointment at EPA's Gulf Breeze lab studying how environmentally relevant microplastic concentrations from reef sediments affect scleractinian coral growth. Work includes literature reviews, laboratory experiments and QA checks, with a possible manuscript or conference talk. Open to bachelor's or master's degree holders (degree within five years) or current students; U.S. citizens only; reviewed on a rolling basis. Published pay: $63,075 - $77,153 per year (stipend). Start: 2027. Apply by January 29, 2027.",
+    "desc": "Hands-on contaminant/sediment research at a federal lab, which builds on her trace-metal sediment capstone and is a strong pre-grad-school credential.",
+    "pills": [
+      "FL",
+      "internship"
+    ],
+    "employer_type": "government",
+    "pay": "$63,075 - $77,153 per year (stipend)",
+    "start": "2027",
+    "url_label": "EPA Microplastic Laboratory Research at EPA's Coral Research Facility (ORISE) — U.S. EPA via ORISE/ORAU (Zintellect), Gulf Breeze, FL",
+    "links": [
+      {
+        "href": "https://www.zintellect.com/Opportunity/Details/EPA-OASES-CSSD-2026-0001",
+        "label": "🔗 EPA Microplastic Laboratory Research at EPA's Coral Research Facility (ORISE) — U.S. EPA via ORISE/ORAU (Zintellect), Gulf Breeze, FL"
+      }
+    ]
+  },
+  {
+    "type": "Internship",
+    "cat": "Internships",
+    "src": "erin_internships.html",
+    "src_label": "Internships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 8, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southeast & Appalachia",
+    "id": "item-3435",
+    "title": "EPA Developing Data and Models to Protect Puget Sound's Southern Resident Killer Whale (ORISE) — U.S. EPA via ORISE/ORAU (Zintellect), Research Triangle Park, NC",
+    "org": "U.S. EPA via ORISE/ORAU (Zintellect) · Research Triangle Park, NC",
+    "location": "Research Triangle Park, NC",
+    "deadline": "January 29, 2027",
+    "deadline_date": "2027-01-29",
+    "badge": "Good fit",
+    "url": "https://www.zintellect.com/Opportunity/Details/EPA-OASES-CSSD-2026-0002",
+    "metaLine": "Research Triangle Park, NC · internship · $53,173 - $65,866 per year (stip · by Jan 29",
+    "body": "ORISE research appointment with EPA scientists and EPA Region 10 evaluating which environmental contaminants are most likely to harm Southern Resident killer whales, using New Approach Methods (in vitro data and in silico modelling). Bachelor's degree (current or completed) in a relevant field; U.S. citizens only; rolling review. Published pay: $53,173 - $65,866 per year (stipend). Start: 2027. Apply by January 29, 2027.",
+    "desc": "Wildlife contaminant-risk work that links her water-quality and trace-metal background to a marine conservation question.",
+    "pills": [
+      "NC",
+      "internship"
+    ],
+    "employer_type": "government",
+    "pay": "$53,173 - $65,866 per year (stipend)",
+    "start": "2027",
+    "url_label": "EPA Developing Data and Models to Protect Puget Sound's Southern Resident Killer Whale (ORISE) — U.S. EPA via ORISE/ORAU (Zintellect), Research Triangle Park, NC",
+    "links": [
+      {
+        "href": "https://www.zintellect.com/Opportunity/Details/EPA-OASES-CSSD-2026-0002",
+        "label": "🔗 EPA Developing Data and Models to Protect Puget Sound's Southern Resident Killer Whale (ORISE) — U.S. EPA via ORISE/ORAU (Zintellect), Research Triangle Park, NC"
+      }
+    ]
+  },
+  {
+    "type": "Internship",
+    "cat": "Internships",
+    "src": "erin_internships.html",
+    "src_label": "Internships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 8, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "National / Remote / Multiple",
+    "id": "item-3436",
+    "title": "USDA-FS Fire and Weather Analysis Hub Research Fellowship (ORISE, virtual) — USDA Forest Service Northern Research Station via ORISE/ORAU (Zintellect), Remote",
+    "org": "USDA Forest Service Northern Research Station via ORISE/ORAU (Zintellect) · Remote",
+    "location": "Remote",
+    "deadline": "January 1, 2027",
+    "deadline_date": "2027-01-01",
+    "badge": "Good fit",
+    "url": "https://www.zintellect.com/Opportunity/Details/USDA-FS-NRS-2026-0434",
+    "metaLine": "Remote · internship · $5,500 - $50,000 per year (publi · by Jan 1",
+    "body": "Virtual ORISE fellowship with the USDA Northeast Climate Hub, identifying and synthesising fire-occurrence and weather datasets for the region through literature review and partner engagement. Preferred background in natural resources, forestry, environmental science, ecology or data science, with familiarity with remotely sensed data. Associate's, bachelor's or master's degree; rolling review. Published pay: $5,500 - $50,000 per year (published stipend range). Apply by January 1, 2027.",
+    "desc": "Remote, USDA-linked entry fellowship that uses her GIS and remote-sensing skills.",
+    "pills": [
+      "internship"
+    ],
+    "employer_type": "government",
+    "pay": "$5,500 - $50,000 per year (published stipend range)",
+    "url_label": "USDA-FS Fire and Weather Analysis Hub Research Fellowship (ORISE, virtual) — USDA Forest Service Northern Research Station via ORISE/ORAU (Zintellect), Remote",
+    "links": [
+      {
+        "href": "https://www.zintellect.com/Opportunity/Details/USDA-FS-NRS-2026-0434",
+        "label": "🔗 USDA-FS Fire and Weather Analysis Hub Research Fellowship (ORISE, virtual) — USDA Forest Service Northern Research Station via ORISE/ORAU (Zintellect), Remote"
+      }
+    ]
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 8, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "West Coast / Pacific",
+    "id": "item-3437",
+    "title": "Habitat Restoration Crew Member - AmeriCorps (Pinnacles National Park) — Conservation Legacy (Stewards Individual Placements) / Pinnacles National Park, Paicines, CA",
+    "org": "Conservation Legacy (Stewards Individual Placements) / Pinnacles National Park · Paicines, CA",
+    "location": "Paicines, CA",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://secure8.entertimeonline.com/ta/conservationlegacy.careers?ShowJob=755508736&lang=en-US",
+    "metaLine": "Paicines, CA · service · Living allowance $500 per week w · rolling",
+    "body": "21-week AmeriCorps term (Mar 1 - Jul 23, 2027) doing habitat restoration, invasive plant management, and rangeland and plant-population monitoring at Pinnacles NP, supporting native flora and special-status wildlife. Ages 18-30 (35 for veterans). Published pay: Living allowance $500 per week with housing, or $600 per week without; AmeriCorps education award. Start: 2027-03-01. Deadline: Rolling / open until filled.",
+    "desc": "Direct ecological restoration and plant-monitoring experience in a national park.",
+    "pills": [
+      "CA",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "Living allowance $500 per week with housing, or $600 per week without; AmeriCorps education award",
+    "start": "2027-03-01",
+    "url_label": "Habitat Restoration Crew Member - AmeriCorps (Pinnacles National Park) — Conservation Legacy (Stewards Individual Placements) / Pinnacles National Park, Paicines, CA",
+    "links": [
+      {
+        "href": "https://secure8.entertimeonline.com/ta/conservationlegacy.careers?ShowJob=755508736&lang=en-US",
+        "label": "🔗 Habitat Restoration Crew Member - AmeriCorps (Pinnacles National Park) — Conservation Legacy (Stewards Individual Placements) / Pinnacles National Park, Paicines, CA"
+      }
+    ]
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 8, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Mountain West",
+    "id": "item-3438",
+    "title": "Individual Placement - Biological Science Technician at Saratoga National Fish Hatchery — Student Conservation Association (SCA) / USFWS, Saratoga, WY",
+    "org": "Student Conservation Association (SCA) / USFWS · Saratoga, WY",
+    "location": "Saratoga, WY",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001240828406",
+    "metaLine": "Saratoga, WY · service · $430 weekly living allowance, $7 · rolling",
+    "body": "Jan 4 - Dec 31, 2027 placement caring for the endangered Wyoming toad captive-rearing program: husbandry, propagation, egg and tadpole monitoring, culturing feeder insects, record keeping and other hatchery duties. Public Land Corps authority: ages 18-30 (veterans to 35). Published pay: $430 weekly living allowance, $70 weekly commuting allowance, $1,100 round-trip travel allowance, on-site housing. Start: 2027-01-04. Deadline: Rolling / open until filled.",
+    "desc": "Endangered-amphibian husbandry at a USFWS facility, a good entry to the USFWS pathway.",
+    "pills": [
+      "WY",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$430 weekly living allowance, $70 weekly commuting allowance, $1,100 round-trip travel allowance, on-site housing",
+    "start": "2027-01-04",
+    "url_label": "Individual Placement - Biological Science Technician at Saratoga National Fish Hatchery — Student Conservation Association (SCA) / USFWS, Saratoga, WY",
+    "links": [
+      {
+        "href": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001240828406",
+        "label": "🔗 Individual Placement - Biological Science Technician at Saratoga National Fish Hatchery — Student Conservation Association (SCA) / USFWS, Saratoga, WY"
+      }
+    ]
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 8, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Southeast & Appalachia",
+    "id": "item-3439",
+    "title": "Individual Placement - Resource Management Technician (Huguenot Memorial Park) — Student Conservation Association (SCA), Jacksonville, FL",
+    "org": "Student Conservation Association (SCA) · Jacksonville, FL",
+    "location": "Jacksonville, FL",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001240459306",
+    "metaLine": "Jacksonville, FL · service · $425 per week living allowance p · rolling",
+    "body": "Mar 1 - Sep 11, 2027 placement assisting the Park Naturalist with seabird, shorebird and sea turtle protection at an Important Bird Area hosting the largest seabird nesting colony on Florida's east coast. Duties include biological surveys and habitat maintenance and improvement. Public Land Corps authority: ages 18-30 (veterans to 35). Published pay: $425 per week living allowance plus $1,000 per month housing allowance. Start: 2027-03-01. Deadline: Rolling / open until filled.",
+    "desc": "Wildlife monitoring and coastal habitat work in a bird/turtle conservation setting.",
+    "pills": [
+      "FL",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$425 per week living allowance plus $1,000 per month housing allowance",
+    "start": "2027-03-01",
+    "url_label": "Individual Placement - Resource Management Technician (Huguenot Memorial Park) — Student Conservation Association (SCA), Jacksonville, FL",
+    "links": [
+      {
+        "href": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001240459306",
+        "label": "🔗 Individual Placement - Resource Management Technician (Huguenot Memorial Park) — Student Conservation Association (SCA), Jacksonville, FL"
+      }
+    ]
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 8, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Alaska, Hawaii & Territories",
+    "id": "item-3440",
+    "title": "Individual Placement - Alaska - Chugach NF GIS Geospatial Technician — Student Conservation Association (SCA) / USDA Forest Service, Anchorage, AK",
+    "org": "Student Conservation Association (SCA) / USDA Forest Service · Anchorage, AK",
+    "location": "Anchorage, AK",
+    "deadline": "Rolling / open until filled",
+    "badge": "Strong fit",
+    "url": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001240459106",
+    "metaLine": "Anchorage, AK · service · $550 per week living allowance,  · rolling",
+    "body": "Dec 14, 2026 - Jun 12, 2027 full-time GIS internship with the Chugach National Forest GIS team: compiling and maintaining geospatial layers, updating metadata and producing cartographic products across timber, minerals, ecology, recreation and wildlife. Public Land Corps authority: ages 18-30 (veterans to 35). Published pay: $550 per week living allowance, $1,500 per month housing, $1,000 job-related travel reimbursement. Start: 2026-12-14. Deadline: Rolling / open until filled.",
+    "desc": "Directly uses her GIS skills on a US Forest Service team.",
+    "pills": [
+      "AK",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$550 per week living allowance, $1,500 per month housing, $1,000 job-related travel reimbursement",
+    "start": "2026-12-14",
+    "url_label": "Individual Placement - Alaska - Chugach NF GIS Geospatial Technician — Student Conservation Association (SCA) / USDA Forest Service, Anchorage, AK",
+    "links": [
+      {
+        "href": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001240459106",
+        "label": "🔗 Individual Placement - Alaska - Chugach NF GIS Geospatial Technician — Student Conservation Association (SCA) / USDA Forest Service, Anchorage, AK"
+      }
+    ]
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 8, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Midwest & Great Plains",
+    "id": "item-3441",
+    "title": "Individual Placement - Cultural and Natural Resources Generalist (Fort Leavenworth) — Student Conservation Association (SCA), Fort Leavenworth, KS",
+    "org": "Student Conservation Association (SCA) · Fort Leavenworth, KS",
+    "location": "Fort Leavenworth, KS",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001240578206",
+    "metaLine": "Fort Leavenworth, KS · service · $650 per week living allowance,  · rolling",
+    "body": "Feb 1 - Oct 1, 2027 placement with the Fort Leavenworth Environmental Division providing natural resource, cultural resource and GIS support for the installation's Integrated Natural Resources Management Plan, with field and indoor work across 3,500 acres of unimproved land. Public Land Corps authority: ages 18-30 (veterans to 35). Published pay: $650 per week living allowance, $1,100 one-time travel allowance; AmeriCorps eligible. Start: 2027-02-01. Deadline: Rolling / open until filled.",
+    "desc": "Mixes natural-resource field work with GIS on a military installation, an entry to DoD/federal natural resources careers.",
+    "pills": [
+      "KS",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$650 per week living allowance, $1,100 one-time travel allowance; AmeriCorps eligible",
+    "start": "2027-02-01",
+    "url_label": "Individual Placement - Cultural and Natural Resources Generalist (Fort Leavenworth) — Student Conservation Association (SCA), Fort Leavenworth, KS",
+    "links": [
+      {
+        "href": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001240578206",
+        "label": "🔗 Individual Placement - Cultural and Natural Resources Generalist (Fort Leavenworth) — Student Conservation Association (SCA), Fort Leavenworth, KS"
+      }
+    ]
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 8, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "West Coast / Pacific",
+    "id": "item-3442",
+    "title": "Individual Placement - Fisheries at Mid-Columbia Fish and Wildlife Conservation Office — Student Conservation Association (SCA) / USFWS, Leavenworth, WA",
+    "org": "Student Conservation Association (SCA) / USFWS · Leavenworth, WA",
+    "location": "Leavenworth, WA",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001240459506",
+    "metaLine": "Leavenworth, WA · service · $500 per week living allowance,  · rolling",
+    "body": "Feb 1 - Sep 24, 2027 placement with USFWS monitoring conservation hatchery programs: steelhead broodstock collection, biosampling, coded-wire tag work and spawning-ground surveys on the Methow River. Public Land Corps authority: ages 18-30 (veterans to 35). Published pay: $500 per week living allowance, $1,000 per month housing, $1,100 travel allowance, up to $1,500 duty travel. Start: 2027-02-01. Deadline: Rolling / open until filled.",
+    "desc": "Fisheries field work with USFWS, relevant to her federal career target.",
+    "pills": [
+      "WA",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$500 per week living allowance, $1,000 per month housing, $1,100 travel allowance, up to $1,500 duty travel",
+    "start": "2027-02-01",
+    "url_label": "Individual Placement - Fisheries at Mid-Columbia Fish and Wildlife Conservation Office — Student Conservation Association (SCA) / USFWS, Leavenworth, WA",
+    "links": [
+      {
+        "href": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001240459506",
+        "label": "🔗 Individual Placement - Fisheries at Mid-Columbia Fish and Wildlife Conservation Office — Student Conservation Association (SCA) / USFWS, Leavenworth, WA"
+      }
+    ]
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 8, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "West Coast / Pacific",
+    "id": "item-3443",
+    "title": "Individual Placement - Cave and Natural Resource Management Assistant (Oregon Caves) — Student Conservation Association (SCA) / National Park Service, Cave Junction, OR",
+    "org": "Student Conservation Association (SCA) / National Park Service · Cave Junction, OR",
+    "location": "Cave Junction, OR",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001240557906",
+    "metaLine": "Cave Junction, OR · service · $615 per week living allowance,  · rolling",
+    "body": "May 17 - Aug 6, 2027 (one position extended to Oct 29) resource-management placement at Oregon Caves NM: acoustic monitoring of owls and bats, cave climate monitoring, GIS/GPS mapping, wildlife camera review and pollinator surveys, plus an independent project. Public Land Corps authority: ages 18-30 (veterans to 35). Published pay: $615 per week living allowance, $1,100 travel allowance, housing on site. Start: 2027-05-17. Deadline: Rolling / open until filled.",
+    "desc": "Camera-trap review, GIS and wildlife monitoring match her skills closely.",
+    "pills": [
+      "OR",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$615 per week living allowance, $1,100 travel allowance, housing on site",
+    "start": "2027-05-17",
+    "url_label": "Individual Placement - Cave and Natural Resource Management Assistant (Oregon Caves) — Student Conservation Association (SCA) / National Park Service, Cave Junction, OR",
+    "links": [
+      {
+        "href": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001240557906",
+        "label": "🔗 Individual Placement - Cave and Natural Resource Management Assistant (Oregon Caves) — Student Conservation Association (SCA) / National Park Service, Cave Junction, OR"
+      }
+    ]
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 8, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Southeast & Appalachia",
+    "id": "item-3444",
+    "title": "Individual Placement - Forest Technician at Piedmont National Wildlife Refuge — Student Conservation Association (SCA) / USFWS, Round Oak, GA",
+    "org": "Student Conservation Association (SCA) / USFWS · Round Oak, GA",
+    "location": "Round Oak, GA",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001220930906",
+    "metaLine": "Round Oak, GA · service · $460 per week living allowance;  · rolling",
+    "body": "Jan 4 - Nov 12, 2027 placement supporting 9,000+ acres of prescribed fire, red-cockaded woodpecker cluster monitoring, permanent forest plot inventory (including LiDAR scanning) and invasive plant mapping and treatment. Public Land Corps authority: ages 18-30 (veterans to 35). Published pay: $460 per week living allowance; optional AmeriCorps education award up to $7,395. Start: 2027-01-04. Deadline: Rolling / open until filled.",
+    "desc": "Wildlife, forest-plot and GIS/LiDAR work on a refuge.",
+    "pills": [
+      "GA",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$460 per week living allowance; optional AmeriCorps education award up to $7,395",
+    "start": "2027-01-04",
+    "url_label": "Individual Placement - Forest Technician at Piedmont National Wildlife Refuge — Student Conservation Association (SCA) / USFWS, Round Oak, GA",
+    "links": [
+      {
+        "href": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001220930906",
+        "label": "🔗 Individual Placement - Forest Technician at Piedmont National Wildlife Refuge — Student Conservation Association (SCA) / USFWS, Round Oak, GA"
+      }
+    ]
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 8, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Southwest",
+    "id": "item-3445",
+    "title": "Individual Placement - Biological Field Technician at Fort Hood — Student Conservation Association (SCA), Fort Cavazos, TX",
+    "org": "Student Conservation Association (SCA) · Fort Cavazos, TX",
+    "location": "Fort Cavazos, TX",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001221759406",
+    "metaLine": "Fort Cavazos, TX · service · $680 per week living allowance,  · rolling",
+    "body": "Mar 15 - Oct 8, 2027 placement on Fort Hood's Natural and Cultural Resources Management Branch running monarch butterfly and pollinator distribution surveys that support Section 7 consultation and Biological Assessments. Public Land Corps authority: ages 18-30 (veterans to 35). Published pay: $680 per week living allowance, $920 per month housing (8 months), $650 relocation. Start: 2027-03-15. Deadline: Rolling / open until filled.",
+    "desc": "Field survey and ESA compliance data, relevant to federal wildlife work.",
+    "pills": [
+      "TX",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$680 per week living allowance, $920 per month housing (8 months), $650 relocation",
+    "start": "2027-03-15",
+    "url_label": "Individual Placement - Biological Field Technician at Fort Hood — Student Conservation Association (SCA), Fort Cavazos, TX",
+    "links": [
+      {
+        "href": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001221759406",
+        "label": "🔗 Individual Placement - Biological Field Technician at Fort Hood — Student Conservation Association (SCA), Fort Cavazos, TX"
+      }
+    ]
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 8, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Alaska, Hawaii & Territories",
+    "id": "item-3446",
+    "title": "Individual Placement - Resources Management at Kaloko-Honokohau National Historical Park — Student Conservation Association (SCA) / National Park Service, Kailua-Kona, HI",
+    "org": "Student Conservation Association (SCA) / National Park Service · Kailua-Kona, HI",
+    "location": "Kailua-Kona, HI",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001218544706",
+    "metaLine": "Kailua-Kona, HI · service · $600 per week living allowance,  · rolling",
+    "body": "Jan 25 - Jul 17, 2027 placement on the park resource-management team restoring native Hawaiian plants: setting up a shade house and collecting, growing and outplanting native plants. Public Land Corps authority: ages 18-30 (veterans to 35). Published pay: $600 per week living allowance, $800 per month housing, up to $2,000 duty travel. Start: 2027-01-25. Deadline: Rolling / open until filled.",
+    "desc": "Hands-on native-plant restoration.",
+    "pills": [
+      "HI",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$600 per week living allowance, $800 per month housing, up to $2,000 duty travel",
+    "start": "2027-01-25",
+    "url_label": "Individual Placement - Resources Management at Kaloko-Honokohau National Historical Park — Student Conservation Association (SCA) / National Park Service, Kailua-Kona, HI",
+    "links": [
+      {
+        "href": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001218544706",
+        "label": "🔗 Individual Placement - Resources Management at Kaloko-Honokohau National Historical Park — Student Conservation Association (SCA) / National Park Service, Kailua-Kona, HI"
+      }
+    ]
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 8, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Northeast",
+    "id": "item-3447",
+    "title": "Individual Placement - Conservation Steward (Cragsmoor, NY) — Student Conservation Association (SCA) / NY State Parks, Cragsmoor, NY",
+    "org": "Student Conservation Association (SCA) / NY State Parks · Cragsmoor, NY",
+    "location": "Cragsmoor, NY",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001236375106",
+    "metaLine": "Cragsmoor, NY · service · $500 per week living allowance p · rolling",
+    "body": "Jan 25 - Nov 19, 2027 SCA New York 10-month placement leading and assisting conservation stewardship projects in a state park region, with volunteer coordination and natural-resource work. Public Land Corps authority: ages 18-30 (veterans to 35). Published pay: $500 per week living allowance plus $1,000 per month housing allowance. Start: 2027-01-25. Deadline: Rolling / open until filled.",
+    "desc": "Habitat stewardship experience in a state park system.",
+    "pills": [
+      "NY",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$500 per week living allowance plus $1,000 per month housing allowance",
+    "start": "2027-01-25",
+    "url_label": "Individual Placement - Conservation Steward (Cragsmoor, NY) — Student Conservation Association (SCA) / NY State Parks, Cragsmoor, NY",
+    "links": [
+      {
+        "href": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001236375106",
+        "label": "🔗 Individual Placement - Conservation Steward (Cragsmoor, NY) — Student Conservation Association (SCA) / NY State Parks, Cragsmoor, NY"
+      }
+    ]
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 8, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Southeast & Appalachia",
+    "id": "item-3448",
+    "title": "Wildlife Survey Member - Harpers Ferry National Historical Park — American Conservation Experience (ACE) EPIC / NPS, Harpers Ferry, WV",
+    "org": "American Conservation Experience (ACE) EPIC / NPS · Harpers Ferry, WV",
+    "location": "Harpers Ferry, WV",
+    "deadline": "Rolling / open until filled",
+    "badge": "Strong fit",
+    "url": "https://usaconservation.applicantpool.com/jobs/1344612",
+    "metaLine": "Harpers Ferry, WV · service · Living allowance $800 per week ( · rolling",
+    "body": "Mar 8 - Sep 3, 2027 (26-week minimum) wildlife inventory project with park resource-management staff, with fieldwork on the 370-acre Short Hill tract in Loudoun County, VA. Public Land Corps authority: ages 18-30 (veterans to 35). Published pay: Living allowance $800 per week (pre-tax). Start: 2027-03-08. Deadline: Rolling / open until filled.",
+    "desc": "Wildlife inventory field work with NPS, close to Richmond.",
+    "pills": [
+      "WV",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "Living allowance $800 per week (pre-tax)",
+    "start": "2027-03-08",
+    "url_label": "Wildlife Survey Member - Harpers Ferry National Historical Park — American Conservation Experience (ACE) EPIC / NPS, Harpers Ferry, WV",
+    "links": [
+      {
+        "href": "https://usaconservation.applicantpool.com/jobs/1344612",
+        "label": "🔗 Wildlife Survey Member - Harpers Ferry National Historical Park — American Conservation Experience (ACE) EPIC / NPS, Harpers Ferry, WV"
+      }
+    ]
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 8, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southeast & Appalachia",
+    "id": "item-3449",
+    "title": "GIS Member - New River Gorge National Park — American Conservation Experience (ACE) EPIC / NPS, Glen Jean, WV",
+    "org": "American Conservation Experience (ACE) EPIC / NPS · Glen Jean, WV",
+    "location": "Glen Jean, WV",
+    "deadline": "December 30, 2026",
+    "deadline_date": "2026-12-30",
+    "badge": "Strong fit",
+    "url": "https://usaconservation.applicantpool.com/jobs/1343353",
+    "metaLine": "Glen Jean, WV · service · Living allowance $600 per week ( · by Dec 30",
+    "body": "Jan 25 - Apr 17, 2027 (12-week minimum) GIS placement using GPS to locate park infrastructure utilities, updating GIS databases and producing infrastructure maps. Public Land Corps authority: ages 18-30 (veterans to 35). Published pay: Living allowance $600 per week (pre-tax). Start: 2027-01-25. Apply by December 30, 2026.",
+    "desc": "Uses her GIS skills in a national park.",
+    "pills": [
+      "WV",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "Living allowance $600 per week (pre-tax)",
+    "start": "2027-01-25",
+    "url_label": "GIS Member - New River Gorge National Park — American Conservation Experience (ACE) EPIC / NPS, Glen Jean, WV",
+    "links": [
+      {
+        "href": "https://usaconservation.applicantpool.com/jobs/1343353",
+        "label": "🔗 GIS Member - New River Gorge National Park — American Conservation Experience (ACE) EPIC / NPS, Glen Jean, WV"
+      }
+    ]
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 8, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "West Coast / Pacific",
+    "id": "item-3450",
+    "title": "Natural Resource Member (part-time, 2 positions) - John Muir National Historic Site — American Conservation Experience (ACE) EPIC / NPS, Martinez, CA",
+    "org": "American Conservation Experience (ACE) EPIC / NPS · Martinez, CA",
+    "location": "Martinez, CA",
+    "deadline": "December 14, 2026",
+    "deadline_date": "2026-12-14",
+    "badge": "Good fit",
+    "url": "https://usaconservation.applicantpool.com/jobs/1343652",
+    "metaLine": "Martinez, CA · service · Living allowance $432 per week ( · by Dec 14",
+    "body": "Feb 15 - Sep 24, 2027 (32-week minimum) part-time biological monitoring projects assisting NPS staff. Public Land Corps authority: ages 18-30 (veterans to 35). Published pay: Living allowance $432 per week (~24 hours/week); housing not provided. Start: 2027-02-15. Apply by December 14, 2026.",
+    "desc": "Biological monitoring with NPS; part-time and no housing.",
+    "pills": [
+      "CA",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "Living allowance $432 per week (~24 hours/week); housing not provided",
+    "start": "2027-02-15",
+    "url_label": "Natural Resource Member (part-time, 2 positions) - John Muir National Historic Site — American Conservation Experience (ACE) EPIC / NPS, Martinez, CA",
+    "links": [
+      {
+        "href": "https://usaconservation.applicantpool.com/jobs/1343652",
+        "label": "🔗 Natural Resource Member (part-time, 2 positions) - John Muir National Historic Site — American Conservation Experience (ACE) EPIC / NPS, Martinez, CA"
+      }
+    ]
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 8, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Midwest & Great Plains",
+    "id": "item-3451",
+    "title": "Wetland Easement Mapping and Data Management Support Member - Western South Dakota NWR Complex (Lake Andes NWR) — American Conservation Experience (ACE) EPIC / USFWS, Lake Andes, SD",
+    "org": "American Conservation Experience (ACE) EPIC / USFWS · Lake Andes, SD",
+    "location": "Lake Andes, SD",
+    "deadline": "Rolling / open until filled",
+    "badge": "Top recommendation",
+    "url": "https://usaconservation.applicantpool.com/jobs/1341296",
+    "metaLine": "Lake Andes, SD · service · rolling",
+    "body": "Prairie Pothole Region wetland easement mapping and data management support member with USFWS at the Lake Andes NWR; 40-week minimum commitment, flexible Mar-Dec 2027. Public Land Corps authority: ages 18-30 (veterans to 35). Pay/stipend not published on the posting. Start: 2027-03. Deadline: Rolling / open until filled.",
+    "desc": "Wetland mapping and GIS/data management with USFWS, a direct fit.",
+    "pills": [
+      "SD",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "start": "2027-03",
+    "url_label": "Wetland Easement Mapping and Data Management Support Member - Western South Dakota NWR Complex (Lake Andes NWR) — American Conservation Experience (ACE) EPIC / USFWS, Lake Andes, SD",
+    "links": [
+      {
+        "href": "https://usaconservation.applicantpool.com/jobs/1341296",
+        "label": "🔗 Wetland Easement Mapping and Data Management Support Member - Western South Dakota NWR Complex (Lake Andes NWR) — American Conservation Experience (ACE) EPIC / USFWS, Lake Andes, SD"
+      }
+    ]
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 8, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Alaska, Hawaii & Territories",
+    "id": "item-3452",
+    "title": "Individual Placement - Native Plants Biological Technician — Student Conservation Association (SCA) / USFWS, Kahuku, HI",
+    "org": "Student Conservation Association (SCA) / USFWS · Kahuku, HI",
+    "location": "Kahuku, HI",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001240049206",
+    "metaLine": "Kahuku, HI · service · $650 per week living allowance,  · rolling",
+    "body": "Dec 21, 2026 - Aug 13, 2027 placement on the refuge biology team's Native Plant Materials Project, collecting, cleaning, documenting and propagating native Hawaiian seed for post-fire habitat restoration, plus non-native invasive species control. Public Land Corps authority: ages 18-30 (veterans to 35). Published pay: $650 per week living allowance, $800 per month housing stipend. Start: 2026-12-21. Deadline: Rolling / open until filled.",
+    "desc": "Ecological restoration with USFWS.",
+    "pills": [
+      "HI",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$650 per week living allowance, $800 per month housing stipend",
+    "start": "2026-12-21",
+    "url_label": "Individual Placement - Native Plants Biological Technician — Student Conservation Association (SCA) / USFWS, Kahuku, HI",
+    "links": [
+      {
+        "href": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001240049206",
+        "label": "🔗 Individual Placement - Native Plants Biological Technician — Student Conservation Association (SCA) / USFWS, Kahuku, HI"
+      }
+    ]
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 8, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Southwest",
+    "id": "item-3453",
+    "title": "Individual Placement - Husbandry Assistant at Uvalde National Fish Hatchery — Student Conservation Association (SCA) / USFWS, Uvalde, TX",
+    "org": "Student Conservation Association (SCA) / USFWS · Uvalde, TX",
+    "location": "Uvalde, TX",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001236092506",
+    "metaLine": "Uvalde, TX · service · $520 per week living allowance · rolling",
+    "body": "Jan 4 - Dec 31, 2027 placement with the Edwards Aquifer Refugia Program, maintaining captive assurance populations of threatened and endangered aquifer species under the Edwards Aquifer Habitat Conservation Plan. Public Land Corps authority: ages 18-30 (veterans to 35). Published pay: $520 per week living allowance. Start: 2027-01-04. Deadline: Rolling / open until filled.",
+    "desc": "Imperiled aquatic species work with USFWS.",
+    "pills": [
+      "TX",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$520 per week living allowance",
+    "start": "2027-01-04",
+    "url_label": "Individual Placement - Husbandry Assistant at Uvalde National Fish Hatchery — Student Conservation Association (SCA) / USFWS, Uvalde, TX",
+    "links": [
+      {
+        "href": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001236092506",
+        "label": "🔗 Individual Placement - Husbandry Assistant at Uvalde National Fish Hatchery — Student Conservation Association (SCA) / USFWS, Uvalde, TX"
+      }
+    ]
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 8, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Midwest & Great Plains",
+    "id": "item-3454",
+    "title": "Wetland Easement Mapping and Data Management Support Member - Eastern South Dakota NWR Complex (Waubay NWR) — American Conservation Experience (ACE) EPIC / USFWS, Waubay, SD",
+    "org": "American Conservation Experience (ACE) EPIC / USFWS · Waubay, SD",
+    "location": "Waubay, SD",
+    "deadline": "Rolling / open until filled",
+    "badge": "Top recommendation",
+    "url": "https://usaconservation.applicantpool.com/jobs/1341294",
+    "metaLine": "Waubay, SD · service · Living allowance $850 per week · rolling",
+    "body": "Mar - Dec 2027 (flexible; 40-week minimum, about 1,600 hours) member mapping wetland easements in the Prairie Pothole Region, managing data and supporting communications under USFWS mentors. Public Land Corps authority: ages 18-30 (veterans to 35). Published pay: Living allowance $850 per week. Start: 2027-03. Deadline: Rolling / open until filled.",
+    "desc": "Wetland mapping and GIS/data management with USFWS, a direct fit.",
+    "pills": [
+      "SD",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "Living allowance $850 per week",
+    "start": "2027-03",
+    "url_label": "Wetland Easement Mapping and Data Management Support Member - Eastern South Dakota NWR Complex (Waubay NWR) — American Conservation Experience (ACE) EPIC / USFWS, Waubay, SD",
+    "links": [
+      {
+        "href": "https://usaconservation.applicantpool.com/jobs/1341294",
+        "label": "🔗 Wetland Easement Mapping and Data Management Support Member - Eastern South Dakota NWR Complex (Waubay NWR) — American Conservation Experience (ACE) EPIC / USFWS, Waubay, SD"
       }
     ]
   }
