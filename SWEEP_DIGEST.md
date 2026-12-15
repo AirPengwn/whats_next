@@ -1,92 +1,144 @@
 # Weekly opportunity sweep — 2026-12-15
 
-**Added 77 new** opportunities:
-- Biological Science Technician (Sea Lamprey) (Seasonal) — U.S. Fish and Wildlife Service, Marquette, MI — _Good_ · Midwest & Great Plains · deadline: December 21, 2026
-- Biological Science Technician (Fish) (Seasonal) — U.S. Fish and Wildlife Service, Alpena, MI — _Good_ · Midwest & Great Plains · deadline: December 21, 2026
-- Biological Science Technician (Habitat) (Seasonal) — U.S. Fish and Wildlife Service, Seney, MI — _Strong_ · Midwest & Great Plains · deadline: December 21, 2026
-- Biological Science Technician (NWRS) (Seasonal) — U.S. Fish and Wildlife Service, Fergus Falls, MN — _Good_ · Midwest & Great Plains · deadline: December 21, 2026
-- Biological Science Technician (Wildlife) (Seasonal) — U.S. Fish and Wildlife Service, Fergus Falls, MN — _Strong_ · Midwest & Great Plains · deadline: December 21, 2026
-- Biological Science Technician (Invasive Species) (Seasonal) — U.S. Fish and Wildlife Service, Boonville, MO — _Good_ · Midwest & Great Plains · deadline: December 21, 2026
-- Biological Science Technician (General) (Seasonal) — U.S. Fish and Wildlife Service, Windom, MN — _Good_ · Midwest & Great Plains · deadline: December 21, 2026
-- Biological Science Aid/Technician (General) (Seasonal) — U.S. Fish and Wildlife Service, Windom, MN — _Good_ · Midwest & Great Plains · deadline: December 21, 2026
-- Biological Science Technician (General) (Seasonal) — U.S. Fish and Wildlife Service, Morris, MN — _Good_ · Midwest & Great Plains · deadline: December 21, 2026
-- Biological Science Technician (General) (Seasonal) — U.S. Fish and Wildlife Service, Indiahoma, OK — _Good_ · Midwest & Great Plains · deadline: December 18, 2026
-- Biological Science Technician (Plants) (Seasonal) — National Park Service, Interior, SD — _Good_ · Midwest & Great Plains · deadline: December 21, 2026
-- Biologist — Agricultural Research Service, Columbus, OH — _Reach / review_ · Midwest & Great Plains · deadline: December 29, 2026
-- Fish Biologist — U.S. Fish and Wildlife Service, Trenton, MI — _Strong_ · Midwest & Great Plains · deadline: December 30, 2026
-- Agricultural Science Research Technician — Agricultural Research Service, Morris, MN — _Good_ · Midwest & Great Plains · deadline: December 28, 2026
-- Biological Science Technician — Agricultural Research Service, Mandan, ND — _Good_ · Midwest & Great Plains · deadline: December 24, 2026
-- Biological Science Technician (Biochemistry) (Seasonal) — National Park Service, Empire, MI — _Good_ · Midwest & Great Plains · deadline: April 7, 2027
-- Forest Monitoring Technician (2 seasonal positions) — The Nature Conservancy, Cass Lake, MN — _Strong_ · Midwest & Great Plains · deadline: December 28, 2026
-- AmeriCorps Crew Leader and Stewardship Assistant (Bur Oak Land Trust AmeriCorps) — The Nature Conservancy in Iowa, Nichols, IA — _Good_ · Midwest & Great Plains · deadline: Rolling / open until filled
-- Wetland Technician (Pheasants Forever / USFWS PFW / IDNR partnership) — Pheasants Forever and Quail Forever, Mahomet, IL — _Excellent_ · Midwest & Great Plains · deadline: January 24, 2027
-- Regional Specialist, Cooperative Invasive Species Management Areas (NW Indiana) — State of Indiana Cooperative Invasives Management (SICIM), Northwest Indiana, IN — _Good_ · Midwest & Great Plains · deadline: January 15, 2027
-- Rural Conservation Coordinator — City of Lafayette / Tippecanoe County, Lafayette, IN — _Good_ · Midwest & Great Plains · deadline: December 31, 2026
-- Wildlife Technician - Advanced (White River Marsh Wildlife Area) — Wisconsin Department of Natural Resources, Berlin, WI — _Strong_ · Midwest & Great Plains · deadline: December 21, 2026
-- LTE Natural Resources Research Technician - Water Quality (2 positions) — Wisconsin Department of Natural Resources, Fitchburg, WI — _Strong_ · Midwest & Great Plains · deadline: December 21, 2026
-- Wildlife Research Temporary Worker (waterfowl and furbearer) — Iowa Department of Natural Resources, Clear Lake, IA — _Good_ · Midwest & Great Plains · deadline: January 15, 2027
-- Angler Survey Project Surveyor (Calamus Reservoir and Merritt Reservoir) — University of Nebraska-Lincoln School of Natural Resources, Burwell, NE — _Good_ · Midwest & Great Plains · deadline: December 23, 2026
-- Conservation Aide (seasonal, multiple positions) — Story County Conservation, Ames, IA — _Good_ · Midwest & Great Plains · deadline: January 3, 2027
-- Fire and Chainsaw Crew Member — Bluestem Field & Forestry LLC, Bolivar, MO — _Good_ · Midwest & Great Plains · deadline: January 12, 2027
-- 2027 Wilderness Conservation Corps Internship — Siskiyou Mountain Club, Ashland, OR — _Good_ · West Coast / Pacific · deadline: December 29, 2026
-- Restoration Program Coordinator — Bark, Portland, OR — _Good_ · West Coast / Pacific · deadline: January 15, 2027
-- Biologist — Eocene Environmental Group, Sacramento, CA — _Good_ · West Coast / Pacific · deadline: March 1, 2027
-- Research Ecologist — Institute for Applied Ecology, Santa Fe, NM — _Good_ · Southwest · deadline: January 3, 2027
-- NNIS Strike Team Member — Wild South, Pisgah Forest, NC — _Strong_ · Southeast & Appalachia · deadline: December 29, 2026
-- Vegetation Monitoring (AIM) Crew Lead & Technicians — Walker Basin Conservancy, Topaz Rance Estates, NV — _Strong_ · Mountain West · deadline: December 29, 2026
-- Shaver's Creek Greenway Conservation Intern — Penn State University, Petersburg, PA — _Good_ · Northeast · deadline: January 17, 2027
-- Lake Champlain Education & Outreach Steward — NEIWPCC, Burlington, VT — _Good_ · Northeast · deadline: January 12, 2027
-- Coastal Resource Manager — Duxbury Beach Reservation, Duxbury, MA — _Reach / review_ · Northeast · deadline: January 31, 2027
-- Restoration Technician — Grand Staircase Escalante Partners, Escalante, UT — _Strong_ · Mountain West · deadline: February 1, 2027
-- Hatchery Operations Intern at Mt Shavano State Fish Hatchery — Blue Elements, Salida, CO — _Good_ · Mountain West · deadline: December 26, 2026
-- Ranch and Watershed Steward — Blue Elements, Gunnison, CO — _Good_ · Mountain West · deadline: December 26, 2026
-- Watershed Steward & Restoration Coordinator — Blue Elements, Gunnison, CO — _Strong_ · Mountain West · deadline: December 26, 2026
-- Native Plant Restoration Team Member — Blue Elements, Gunnison, CO — _Good_ · Mountain West · deadline: December 26, 2026
-- Geospatial Vegetation Data Scientist — Forest Change Analysis Lab (FOCAL), University of California Davis, Davis, CA — _Strong_ · West Coast / Pacific · deadline: December 28, 2026
-- Aquatic Wildlife Program Manager — Arizona Game and Fish Department, Lakeside, AZ — _Reach / review_ · Southwest · deadline: January 3, 2027
-- Ecological Restoration Crew Leader - DuPage County — Pizzo & Associates LTD, St. Charles, IL — _Good_ · Midwest & Great Plains · deadline: January 31, 2027
-- Stewardship Manager — Great Burn Conservation Alliance, Missoula, MT — _Good_ · Mountain West · deadline: January 22, 2027
-- Seasonal Restoration Crew Member — Mountains to Sound Greenway Trust, Issaquah, WA — _Good_ · West Coast / Pacific · deadline: December 31, 2026
-- EPA Permafrost Data Analysis and Modeling Fellowship — U.S. Environmental Protection Agency (EPA), Research Triangle Park, NC — _Good_ · Southeast & Appalachia · deadline: January 29, 2027
-- USGS The Use of Comprehensive Fish Health Assessments for Invasive Catfish in the Chesapeake Bay Drainage — U.S. Department of the Interior (DOI), Kearneysville, WV — _Good_ · Southeast & Appalachia · deadline: February 28, 2027
-- Ecological Restoration Design Internship — Inter-Fluve, Hood River, OR — _Good_ · West Coast / Pacific · deadline: February 19, 2027
-- Conifer Nursery Intern (Conifer Nursery & Seed Center) — Sierra Pacific Industries, Grenada, CA — _Good_ · West Coast / Pacific · deadline: January 8, 2027
-- Reforestation Intern (Weaverville District) — Sierra Pacific Industries, Weaverville, CA — _Good_ · West Coast / Pacific · deadline: January 8, 2027
-- Field Technician — Conservation Corps North Carolina, Old Fort, NC — _Strong_ · Southeast & Appalachia · deadline: January 8, 2027
-- Program Coordinator — Kalamazoo River Watershed Council, Kalamazoo, MI — _Good_ · Midwest & Great Plains · deadline: December 24, 2026
-- Biological Technician (LANWR & Aplomado Falcon) — The Peregrine Fund, Los Fresnos, TX — _Strong_ · Southwest · deadline: January 8, 2027
-- Lake Superior Reserve Monitoring Coordinator — Lake Superior National Estuarine Research Reserve (UW-Madison Extension), Superior, WI — _Strong_ · Midwest & Great Plains · deadline: January 3, 2027
-- Community Coastal Experience Internship — The Center for Alaskan Coastal Studies, Homer, AK — _Good_ · Alaska, Hawaii & Territories · deadline: February 5, 2027
-- Project Manager - Water Quality & Restoration — Friends of Northern Lake Champlain, Saint Albans, VT — _Strong_ · Northeast · deadline: January 8, 2027
-- Wildlife Data Analyst (Hourly) — Illinois Natural History Survey at the University of Illinois Urbana-Champaign, Champaign, IL — _Strong_ · Midwest & Great Plains · deadline: January 15, 2027
-- Lead Observer Coordinator - New England — A.I.S., Inc., Dartmouth, MA — _Good_ · Northeast · deadline: February 28, 2027
-- Field Supervisor/Project Manager — The Wetlandsbank Company, Naples, FL — _Strong_ · Southeast & Appalachia · deadline: January 7, 2027
-- Conservation Research Crew Lead — Institute for Applied Ecology, Corvallis, OR — _Good_ · West Coast / Pacific · deadline: January 3, 2027
-- Willamette Valley Pollinator Research Technician — Institute for Applied Ecology, Corvallis, OR — _Strong_ · West Coast / Pacific · deadline: January 3, 2027
-- Environmental Analyst – Trainer and Technical Assistance Provider — NEIWPCC, Remote, MA — _Good_ · Northeast · deadline: December 23, 2026
-- Information Officer – Land Acquisition Specialist — NEIWPCC, Albany, NY — _Good_ · Northeast · deadline: December 22, 2026
-- Land Management Intern/Trail Coordinator — Green River Preserve, Cedar Mountain, NC — _Good_ · Southeast & Appalachia · deadline: March 27, 2027
-- USDA-FS Forestry Research Fellow — U.S. Department of Agriculture (USDA), Olympia, WA — _Strong_ · West Coast / Pacific · deadline: January 15, 2027
-- District Manager — Oceana Conservation District, SHELBY, MI — _Good_ · Midwest & Great Plains · deadline: December 20, 2026
-- Regional Wildlife Habitat Manager — Idaho Department of Fish and Game, Lewiston, ID — _Reach / review_ · Mountain West · deadline: December 21, 2026
-- Natural Resources Program Manager — Homer Soil and Water Conservation District, Homer, AK — _Good_ · Alaska, Hawaii & Territories · deadline: December 26, 2026
-- Mid Pinellas County Anchor Steward — Audubon Florida, Pinellas, FL — _Good_ · Southeast & Appalachia · deadline: March 15, 2027
-- Regional Wildlife Biologist - Population (Grizzly Bear) — Idaho Department of Fish and Game, Idaho Falls, ID — _Reach / review_ · Mountain West · deadline: December 22, 2026
-- Seasonal Position - Forest Stewardship Crew Member — Wallowa Resources, Enterprise, OR — _Good_ · West Coast / Pacific · deadline: December 24, 2026
-- Seasonal Position - Forest Stewardship Crew Lead — Wallowa Resources, Enterprise, OR — _Good_ · West Coast / Pacific · deadline: December 24, 2026
-- Watershed Education Coordinator — River Conservation Corps, Monte Vista, CO — _Good_ · Mountain West · deadline: January 4, 2027
-- Spring & Summer Timber Crew Member — Appalachian Conservation Corps, Harrisonburg, VA — _Good_ · Southeast & Appalachia · deadline: January 8, 2027
-- Fisheries Biologist Aide — Pennsylvania Fish and Boat Commission, Linesville, PA — _Good_ · Northeast · deadline: March 29, 2027
-- Assistant State Park Manager — Kansas Department of Wildlife and Parks, Osage City, KS — _Good_ · Midwest & Great Plains · deadline: December 21, 2026
+**Added 132 new** opportunities:
+- Fisheries Biologist Aide — Pennsylvania Fish and Boat Commission, Tionesta, PA (Tionesta) — _Good_ · Northeast · deadline: February 1, 2027
+- Summer Field Technologist (up to 35 positions, May-August 2027) — Alberta Biodiversity Monitoring Institute (ABMI), Various locations, Alberta — _Strong_ · Prairies (AB/SK/MB) · deadline: February 28, 2027
+- Species Conservation Technician — Ontario Land Trust Alliance (OLTA), Remote (travel within Ontario), Ontario — _Strong_ · Ontario · deadline: January 24, 2027
+- Consulting Associate, Environmental Scientist — ERM, Vancouver, British Columbia — _Good_ · British Columbia · deadline: Rolling / open until filled
+- Environmental Scientist (Junior) — Associated Engineering, Calgary, Alberta — _Good_ · Prairies (AB/SK/MB) · deadline: Rolling / open until filled
+- Ecologist / Biologist — AECOM, Calgary, Alberta — _Good_ · Prairies (AB/SK/MB) · deadline: Rolling / open until filled
+- Environmental Technician — WSP, Whitby, Ontario — _Good_ · Ontario · deadline: Rolling / open until filled
+- Junior Hydrogeologist or Environmental Consultant — Waterline Resources Inc., Edmonton, Alberta — _Reach / review_ · Prairies (AB/SK/MB) · deadline: Rolling / open until filled
+- Environmental Technologist — BioNorth Solutions, Rosslyn, Ontario — _Good_ · Ontario · deadline: Rolling / open until filled
+- Biological Science Technician (Plants) (Seasonal) — Department of the Interior Headquarters, Multiple sites (Dingmans Ferry, PA; Luray, VA) — _Good_ · Northeast · deadline: December 21, 2026
+- Biological Science Technician (Plants)(Seasonal) — National Park Service, Gatlinburg, TN — _Good_ · Southeast & Appalachia · deadline: December 21, 2026
+- Biological Science Technician (Avian) (Seasonal) — U.S. Fish and Wildlife Service, Multiple sites (AK, NH, NV, VA) — _Strong_ · National / Remote / Multiple · deadline: December 21, 2026
+- Biological Science Technician (General) (Seasonal) — U.S. Fish and Wildlife Service, Multiple sites (AK, HI) — _Good_ · Alaska, Hawaii & Territories · deadline: December 21, 2026
+- Biological Science Technician (Wildlife) — Animal and Plant Health Inspection Service, Millville, UT — _Good_ · Mountain West · deadline: December 21, 2026
+- Biological Science Technician (Wildlife) — Animal and Plant Health Inspection Service, Fort Collins, CO — _Good_ · Mountain West · deadline: December 21, 2026
+- Ecologist (Seasonal) — National Park Service, Gustavus, AK — _Reach / review_ · Alaska, Hawaii & Territories · deadline: December 21, 2026
+- Biological Science Technician (Plants) (Seasonal) — Bureau of Land Management, Spokane / Wenatchee, WA — _Good_ · West Coast / Pacific · deadline: December 21, 2026
+- Forestry Technician (Seasonal) — U.S. Fish and Wildlife Service, Kennebunk, ME — _Good_ · Northeast · deadline: December 21, 2026
+- Biological Science Aid/ Technician (Seasonal) — Bureau of Reclamation, Glendive, MT; Socorro Co. and Truth or Consequences, NM — _Good_ · Mountain West · deadline: December 21, 2026
+- Biological Science Technician (Wildlife) (Seasonal) — Bureau of Land Management, Spokane / Wenatchee, WA — _Good_ · West Coast / Pacific · deadline: December 21, 2026
+- Acoustic Assistant (20 Weeks) - Grand Canyon National Park — National Park Service / Scientists in Parks (Conservation Legacy), Grand Canyon National Park, AZ — _Good_ · Southwest · deadline: January 17, 2027
+- Biology Assistant (12 Weeks) - Padre Island National Seashore — National Park Service / Scientists in Parks (Conservation Legacy), Padre Island National Seashore, TX — _Good_ · Southwest · deadline: January 17, 2027
+- Biology Assistant (12 Weeks) - Port Angeles — National Park Service / Scientists in Parks (Conservation Legacy), Port Angeles, WA — _Good_ · West Coast / Pacific · deadline: January 17, 2027
+- Biology Assistant (20 Weeks) - Assateague Island National Seashore — National Park Service / Scientists in Parks (Conservation Legacy), Assateague Island National Seashore, MD — _Good_ · Northeast · deadline: January 17, 2027
+- Biology Assistant (12 Weeks) - Pea Ridge National Military Park — National Park Service / Scientists in Parks (Conservation Legacy), Pea Ridge National Military Park, AR — _Good_ · Southeast & Appalachia · deadline: January 17, 2027
+- Biology Assistant (12 Weeks) - Cuyahoga Valley National Park — National Park Service / Scientists in Parks (Conservation Legacy), Cuyahoga Valley National Park, OH — _Good_ · Midwest & Great Plains · deadline: January 17, 2027
+- Biology Assistant (12 Weeks) - Glacier National Park — National Park Service / Scientists in Parks (Conservation Legacy), Glacier National Park, MT — _Good_ · Mountain West · deadline: January 17, 2027
+- Biology Assistant (12 Weeks) - Prince William Forest Park — National Park Service / Scientists in Parks (Conservation Legacy), Prince William Forest Park, VA — _Strong_ · Southeast & Appalachia · deadline: January 17, 2027
+- Biology Assistant (20 Weeks) - Sleeping Bear Dunes National Lakeshore — National Park Service / Scientists in Parks (Conservation Legacy), Sleeping Bear Dunes National Lakeshore, MI — _Good_ · Midwest & Great Plains · deadline: January 17, 2027
+- Biology Assistant (20 Weeks) - Bandelier National Monument — National Park Service / Scientists in Parks (Conservation Legacy), Bandelier National Monument, NM — _Good_ · Southwest · deadline: January 17, 2027
+- Biology Assistant (20 Weeks) - Yukon-Charley Rivers National Preserve — National Park Service / Scientists in Parks (Conservation Legacy), Yukon-Charley Rivers National Preserve, AK — _Good_ · Alaska, Hawaii & Territories · deadline: January 17, 2027
+- Biology Assistant (26 Weeks) - Big Bend National Park — National Park Service / Scientists in Parks (Conservation Legacy), Big Bend National Park, TX — _Good_ · Southwest · deadline: January 17, 2027
+- Biology Assistant (26 Weeks) - Grand Teton National Park — National Park Service / Scientists in Parks (Conservation Legacy), Grand Teton National Park, WY — _Good_ · Mountain West · deadline: January 17, 2027
+- Biology Assistant (26 Weeks) - Hawaii Volcanoes National Park — National Park Service / Scientists in Parks (Conservation Legacy), Hawaii Volcanoes National Park, HI — _Good_ · Alaska, Hawaii & Territories · deadline: January 17, 2027
+- Biology Assistant (52 Weeks) - Great Basin National Park — National Park Service / Scientists in Parks (Conservation Legacy), Great Basin National Park, NV — _Good_ · Mountain West · deadline: January 17, 2027
+- Biology Assistant (26 Weeks) - Hawaii National Park — National Park Service / Scientists in Parks (Conservation Legacy), Hawaii National Park, HI — _Good_ · Alaska, Hawaii & Territories · deadline: January 17, 2027
+- Biology Assistant (26 Weeks) - Asheville — National Park Service / Scientists in Parks (Conservation Legacy), Asheville, NC — _Strong_ · Southeast & Appalachia · deadline: January 17, 2027
+- Biology Assistant (Plant Restoration Ecology) (26 Weeks) - Sequoia and Kings Canyon National Parks — National Park Service / Scientists in Parks (Conservation Legacy), Sequoia and Kings Canyon National Parks, CA — _Good_ · West Coast / Pacific · deadline: January 17, 2027
+- Biology Assistant (Birds and Mammals) (26 Weeks) - Sequoia and Kings Canyon National Parks — National Park Service / Scientists in Parks (Conservation Legacy), Sequoia and Kings Canyon National Parks, CA — _Good_ · West Coast / Pacific · deadline: January 17, 2027
+- Biology Assistant (52 Weeks) - Golden Gate National Recreation Area — National Park Service / Scientists in Parks (Conservation Legacy), Golden Gate National Recreation Area, CA — _Good_ · West Coast / Pacific · deadline: January 17, 2027
+- Biology Assistant (20 Weeks) - Point Reyes — National Park Service / Scientists in Parks (Conservation Legacy), Point Reyes, CA — _Good_ · West Coast / Pacific · deadline: January 17, 2027
+- Ecology Assistant (12 Weeks) - Pinkham's Notch — National Park Service / Scientists in Parks (Conservation Legacy), Pinkham's Notch, NH — _Good_ · Northeast · deadline: January 17, 2027
+- Ecology Assistant (12 Weeks) - Isle Royale National Park — National Park Service / Scientists in Parks (Conservation Legacy), Isle Royale National Park, MI — _Good_ · Midwest & Great Plains · deadline: January 17, 2027
+- Ecology Assistant (12 Weeks) - Ashland — National Park Service / Scientists in Parks (Conservation Legacy), Ashland, OR — _Good_ · West Coast / Pacific · deadline: January 17, 2027
+- Ecology Assistant (20 Weeks) - Fire Island National Seashore — National Park Service / Scientists in Parks (Conservation Legacy), Fire Island National Seashore, NY — _Good_ · Northeast · deadline: January 17, 2027
+- Ecology Assistant (20 Weeks) - Three Rivers — National Park Service / Scientists in Parks (Conservation Legacy), Three Rivers, CA — _Good_ · West Coast / Pacific · deadline: January 17, 2027
+- Ecology Assistant (26 Weeks) - Palmetto Bay — National Park Service / Scientists in Parks (Conservation Legacy), Palmetto Bay, FL — _Good_ · Southeast & Appalachia · deadline: January 17, 2027
+- Ecology Assistant (26 Weeks) - Bozeman — National Park Service / Scientists in Parks (Conservation Legacy), Bozeman, MT — _Good_ · Mountain West · deadline: January 17, 2027
+- Ecology Assistant (26 Weeks) - Santa Fe — National Park Service / Scientists in Parks (Conservation Legacy), Santa Fe, NM — _Good_ · Southwest · deadline: January 17, 2027
+- Ecology Assistant (26 Weeks) - Rapid City — National Park Service / Scientists in Parks (Conservation Legacy), Rapid City, SD — _Good_ · Midwest & Great Plains · deadline: January 17, 2027
+- Ecology Assistant (20 Weeks) - University Park — National Park Service / Scientists in Parks (Conservation Legacy), University Park, PA — _Good_ · Northeast · deadline: January 17, 2027
+- Ecology Assistant (36 Weeks) - Cape Cod National Seashore — National Park Service / Scientists in Parks (Conservation Legacy), Cape Cod National Seashore, MA — _Good_ · Northeast · deadline: January 17, 2027
+- Ecology Assistant (26 Weeks) - Saratoga National Historical Park — National Park Service / Scientists in Parks (Conservation Legacy), Saratoga National Historical Park, NY — _Good_ · Northeast · deadline: January 17, 2027
+- Ecology Assistant (36 Weeks) - Grand Teton National Park — National Park Service / Scientists in Parks (Conservation Legacy), Grand Teton National Park, WY — _Good_ · Mountain West · deadline: January 17, 2027
+- Ecology Assistant (26 Weeks) - Petrified Forest National Park — National Park Service / Scientists in Parks (Conservation Legacy), Petrified Forest National Park, AZ — _Good_ · Southwest · deadline: January 17, 2027
+- Ecology Assistant (52 Weeks) - Moab — National Park Service / Scientists in Parks (Conservation Legacy), Moab, CO — _Good_ · Mountain West · deadline: January 17, 2027
+- Ecology Assistant (52 Weeks) - Anchorage — National Park Service / Scientists in Parks (Conservation Legacy), Anchorage, AK — _Good_ · Alaska, Hawaii & Territories · deadline: January 17, 2027
+- Ecology Assistant (52 Weeks) - Sonoran Desert Network — National Park Service / Scientists in Parks (Conservation Legacy), Sonoran Desert Network (Tucson area), AZ — _Good_ · Southwest · deadline: January 17, 2027
+- Ecology Assistant (52 Weeks) - Biscayne National Park — National Park Service / Scientists in Parks (Conservation Legacy), Biscayne National Park, FL — _Good_ · Southeast & Appalachia · deadline: January 17, 2027
+- Ecology Assistant (52 Weeks) - Gunnison — National Park Service / Scientists in Parks (Conservation Legacy), Gunnison, CO — _Good_ · Mountain West · deadline: January 17, 2027
+- Ecology Assistant (52 Weeks) - Hawaii National Park — National Park Service / Scientists in Parks (Conservation Legacy), Hawaii National Park, HI — _Good_ · Alaska, Hawaii & Territories · deadline: January 17, 2027
+- Ecology Assistant (52 Weeks) - Moscow — National Park Service / Scientists in Parks (Conservation Legacy), Moscow, ID — _Good_ · Mountain West · deadline: January 17, 2027
+- Ecology Assistant (52 Weeks) - Asheville — National Park Service / Scientists in Parks (Conservation Legacy), Asheville, NC — _Strong_ · Southeast & Appalachia · deadline: January 17, 2027
+- Ecology Assistant (52 Weeks) - Canyonlands National Park — National Park Service / Scientists in Parks (Conservation Legacy), Canyonlands National Park, UT — _Good_ · Mountain West · deadline: January 17, 2027
+- Ecology Assistant (52 Weeks) - San Juan Island National Historical Park — National Park Service / Scientists in Parks (Conservation Legacy), San Juan Island National Historical Park, WA — _Good_ · West Coast / Pacific · deadline: January 17, 2027
+- Ecology Assistant (Aquatics) (52 Weeks) - Missouri State University — National Park Service / Scientists in Parks (Conservation Legacy), Missouri State University, MO — _Strong_ · Midwest & Great Plains · deadline: January 17, 2027
+- Ecology Assistant (Butterflies) (52 Weeks) - Fort Collins — National Park Service / Scientists in Parks (Conservation Legacy), Fort Collins, CO — _Good_ · Mountain West · deadline: January 17, 2027
+- Ecology Assistant (Ecological Monitoring) (52 Weeks) - Las Cruces — National Park Service / Scientists in Parks (Conservation Legacy), Las Cruces, NM — _Good_ · Southwest · deadline: January 17, 2027
+- Ecology Assistant (Division Data Science) (52 Weeks) - Fort Collins — National Park Service / Scientists in Parks (Conservation Legacy), Fort Collins, CO — _Good_ · Mountain West · deadline: January 17, 2027
+- Ecology Assistant (Data Science) (52 Weeks) - Las Cruces — National Park Service / Scientists in Parks (Conservation Legacy), Las Cruces, NM — _Good_ · Southwest · deadline: January 17, 2027
+- Ecology Assistant (Park Network Data Science) (52 Weeks) - Fort Collins — National Park Service / Scientists in Parks (Conservation Legacy), Fort Collins, CO — _Good_ · Mountain West · deadline: January 17, 2027
+- Ecology Assistant (Plants) (26 Weeks) - Pictured Rocks National Lakeshore — National Park Service / Scientists in Parks (Conservation Legacy), Pictured Rocks National Lakeshore, MI — _Good_ · Midwest & Great Plains · deadline: January 17, 2027
+- Ecology Assistant (Plants) (52 Weeks) - Wilson’s Creek National Battlefield — National Park Service / Scientists in Parks (Conservation Legacy), Wilson’s Creek National Battlefield, MO — _Good_ · Midwest & Great Plains · deadline: January 17, 2027
+- Ecology Assistant (Vegetation Monitoring) (52 Weeks - July Start) - Las Cruces — National Park Service / Scientists in Parks (Conservation Legacy), Las Cruces, NM — _Good_ · Southwest · deadline: January 17, 2027
+- Ecology Assistant (Streams and Wetlands) (52 Weeks) - Fort Collins — National Park Service / Scientists in Parks (Conservation Legacy), Fort Collins, CO — _Excellent_ · Mountain West · deadline: January 17, 2027
+- Ecology Assistant (Water Quality) (26 Weeks) - Pictured Rocks National Lakeshore — National Park Service / Scientists in Parks (Conservation Legacy), Pictured Rocks National Lakeshore, MI — _Strong_ · Midwest & Great Plains · deadline: January 17, 2027
+- Forestry Assistant (12 Weeks) - Mount Rainier National Park — National Park Service / Scientists in Parks (Conservation Legacy), Mount Rainier National Park, WA — _Good_ · West Coast / Pacific · deadline: January 17, 2027
+- Forestry Assistant (12 Weeks) - Garfield — National Park Service / Scientists in Parks (Conservation Legacy), Garfield, AR — _Good_ · Southeast & Appalachia · deadline: January 17, 2027
+- Forestry Assistant (12 Weeks) - Congaree National Park — National Park Service / Scientists in Parks (Conservation Legacy), Congaree National Park, SC — _Good_ · Southeast & Appalachia · deadline: January 17, 2027
+- Forestry Assistant (20 Weeks) - Harrison — National Park Service / Scientists in Parks (Conservation Legacy), Harrison, AR — _Good_ · Southeast & Appalachia · deadline: January 17, 2027
+- GIS Assistant (26 Weeks) - Casa Grande Ruins National Monument — National Park Service / Scientists in Parks (Conservation Legacy), Casa Grande Ruins National Monument, AZ — _Strong_ · Southwest · deadline: January 17, 2027
+- GIS Assistant (26 Weeks) - Pictured Rocks National Lakeshore — National Park Service / Scientists in Parks (Conservation Legacy), Pictured Rocks National Lakeshore, MI — _Strong_ · Midwest & Great Plains · deadline: January 17, 2027
+- GIS Assistant (52 Weeks) - Chattahoochee River National Recreation Area — National Park Service / Scientists in Parks (Conservation Legacy), Chattahoochee River National Recreation Area, GA — _Strong_ · Southeast & Appalachia · deadline: January 17, 2027
+- GIS Assistant (52 Weeks) - Fort Collins — National Park Service / Scientists in Parks (Conservation Legacy), Fort Collins, CO — _Strong_ · Mountain West · deadline: January 17, 2027
+- GIS Assistant (52 Weeks) - North Cascades National Park — National Park Service / Scientists in Parks (Conservation Legacy), North Cascades National Park, WA — _Strong_ · West Coast / Pacific · deadline: January 17, 2027
+- GIS Assistant (Oil Spill Preparedness) (52 Weeks) - National Park Service Alaska Regional Office — National Park Service / Scientists in Parks (Conservation Legacy), National Park Service Alaska Regional Office, AK — _Strong_ · Alaska, Hawaii & Territories · deadline: January 17, 2027
+- GIS Assistant (Structure-from-Motion) (52 Weeks) - National Park Service Alaska Regional Office — National Park Service / Scientists in Parks (Conservation Legacy), National Park Service Alaska Regional Office, AK — _Strong_ · Alaska, Hawaii & Territories · deadline: January 17, 2027
+- Geomorphology Assistant (12 Weeks) - Mount Rainier National Park — National Park Service / Scientists in Parks (Conservation Legacy), Mount Rainier National Park, WA — _Good_ · West Coast / Pacific · deadline: January 17, 2027
+- Geomorphology Assistant (36 Weeks) - Grand Teton National Park — National Park Service / Scientists in Parks (Conservation Legacy), Grand Teton National Park, WY — _Good_ · Mountain West · deadline: January 17, 2027
+- Hydrology Assistant (20 Weeks) - Three Rivers — National Park Service / Scientists in Parks (Conservation Legacy), Three Rivers, CA — _Strong_ · West Coast / Pacific · deadline: January 17, 2027
+- Hydrology Assistant (36 Weeks) - Rapid City — National Park Service / Scientists in Parks (Conservation Legacy), Rapid City, SD — _Strong_ · Midwest & Great Plains · deadline: January 17, 2027
+- Hydrology Assistant (Streamflow) (52 Weeks) - Fort Collins — National Park Service / Scientists in Parks (Conservation Legacy), Fort Collins, CO — _Strong_ · Mountain West · deadline: January 17, 2027
+- Hydrology Assistant (52 Weeks) - Big South Fork National River and Recreation Area — National Park Service / Scientists in Parks (Conservation Legacy), Big South Fork National River and Recreation Area, TN — _Strong_ · Southeast & Appalachia · deadline: January 17, 2027
+- Hydrology Assistant (36 Weeks) - Acadia National Park — National Park Service / Scientists in Parks (Conservation Legacy), Acadia National Park, ME — _Strong_ · Northeast · deadline: January 17, 2027
+- Hydrology Assistant (Wild and Scenic Rivers) (52 Weeks) - Fort Collins — National Park Service / Scientists in Parks (Conservation Legacy), Fort Collins, CO — _Strong_ · Mountain West · deadline: January 17, 2027
+- Natural Resource Management Assistant (12 Weeks) - Golden Gate National Recreation Area — National Park Service / Scientists in Parks (Conservation Legacy), Golden Gate National Recreation Area, CA — _Good_ · West Coast / Pacific · deadline: January 17, 2027
+- Natural Resource Management Assistant (12 Weeks) - Redwood National Park — National Park Service / Scientists in Parks (Conservation Legacy), Redwood National Park, CA — _Good_ · West Coast / Pacific · deadline: January 17, 2027
+- Natural Resource Management Assistant (12 Weeks) - Lassen Volcanic National Park — National Park Service / Scientists in Parks (Conservation Legacy), Lassen Volcanic National Park, CA — _Good_ · West Coast / Pacific · deadline: January 17, 2027
+- Natural Resource Management Assistant (12 Weeks) - Cabrillo National Monument — National Park Service / Scientists in Parks (Conservation Legacy), Cabrillo National Monument, CA — _Good_ · West Coast / Pacific · deadline: January 17, 2027
+- Natural Resource Management Assistant (12 Weeks) - Rocky Mountain National Park — National Park Service / Scientists in Parks (Conservation Legacy), Rocky Mountain National Park, CO — _Good_ · Mountain West · deadline: January 17, 2027
+- Natural Resource Management Assistant (12 Weeks) - Homestead — National Park Service / Scientists in Parks (Conservation Legacy), Homestead, FL — _Good_ · Southeast & Appalachia · deadline: January 17, 2027
+- Natural Resource Management Assistant (12 Weeks) - Charles Pinckney National Historic Site — National Park Service / Scientists in Parks (Conservation Legacy), Charles Pinckney National Historic Site, SC — _Good_ · Southeast & Appalachia · deadline: January 17, 2027
+- Natural Resource Management Assistant (20 Weeks) - Guilford Courthouse National Military Park — National Park Service / Scientists in Parks (Conservation Legacy), Guilford Courthouse National Military Park, NC — _Strong_ · Southeast & Appalachia · deadline: January 17, 2027
+- Natural Resource Management Assistant (12 Weeks) - Sleeping Bear Dunes National Lakeshore — National Park Service / Scientists in Parks (Conservation Legacy), Sleeping Bear Dunes National Lakeshore, MI — _Good_ · Midwest & Great Plains · deadline: January 17, 2027
+- Natural Resource Management Assistant (20 Weeks) - Bandelier National Monument — National Park Service / Scientists in Parks (Conservation Legacy), Bandelier National Monument, NM — _Good_ · Southwest · deadline: January 17, 2027
+- Natural Resource Management Assistant (26 Weeks) - Sequoia National Park — National Park Service / Scientists in Parks (Conservation Legacy), Sequoia National Park, CA — _Good_ · West Coast / Pacific · deadline: January 17, 2027
+- Natural Resource Management Assistant (26 Weeks) - Tumacacori National Historical Park — National Park Service / Scientists in Parks (Conservation Legacy), Tumacacori National Historical Park, AZ — _Good_ · Southwest · deadline: January 17, 2027
+- Natural Resource Management Assistant (26 Weeks) - Dry Tortugas National Park — National Park Service / Scientists in Parks (Conservation Legacy), Dry Tortugas National Park, FL — _Good_ · Southeast & Appalachia · deadline: January 17, 2027
+- Natural Resource Management Assistant (26 Weeks) - Klondike Gold Rush National Historical Park — National Park Service / Scientists in Parks (Conservation Legacy), Klondike Gold Rush National Historical Park, AK — _Good_ · Alaska, Hawaii & Territories · deadline: January 17, 2027
+- Natural Resource Management Assistant (26 Weeks) - Allegheny Portage Railroad National Historic Site — National Park Service / Scientists in Parks (Conservation Legacy), Allegheny Portage Railroad National Historic Site, PA — _Good_ · Northeast · deadline: January 17, 2027
+- Natural Resource Management Assistant (26 Weeks) - Dinosaur National Monument — National Park Service / Scientists in Parks (Conservation Legacy), Dinosaur National Monument, CO — _Good_ · Mountain West · deadline: January 17, 2027
+- Natural Resource Management Assistant (52 Weeks - May 17 Start) - Dry Tortugas National Park — National Park Service / Scientists in Parks (Conservation Legacy), Dry Tortugas National Park, FL — _Good_ · Southeast & Appalachia · deadline: January 17, 2027
+- Natural Resource Management Assistant (52 Weeks) - San Juan National Historic Site — National Park Service / Scientists in Parks (Conservation Legacy), San Juan National Historic Site, PR — _Good_ · Alaska, Hawaii & Territories · deadline: January 17, 2027
+- Natural Resource Management Assistant (12 Weeks) - Biscayne National Park — National Park Service / Scientists in Parks (Conservation Legacy), Biscayne National Park, FL — _Good_ · Southeast & Appalachia · deadline: January 17, 2027
+- Natural Resource Management Assistant (52 Weeks) - Fort Collins — National Park Service / Scientists in Parks (Conservation Legacy), Fort Collins, CO — _Good_ · Mountain West · deadline: January 17, 2027
+- Natural Resource Management Assistant (52 Weeks) - North Coast and Cascades Network — National Park Service / Scientists in Parks (Conservation Legacy), North Coast and Cascades Network, WA — _Good_ · West Coast / Pacific · deadline: January 17, 2027
+- Natural Resource Management Assistant (52 Weeks) - Congaree National Park — National Park Service / Scientists in Parks (Conservation Legacy), Congaree National Park, SC — _Good_ · Southeast & Appalachia · deadline: January 17, 2027
+- Natural Resource Management Assistant (52 Weeks) - Martin Luther King — National Park Service / Scientists in Parks (Conservation Legacy), Martin Luther King, GA — _Good_ · Southeast & Appalachia · deadline: January 17, 2027
+- Natural Resource Management Assistant (52 Weeks) - National Park Service Alaska Regional Office — National Park Service / Scientists in Parks (Conservation Legacy), National Park Service Alaska Regional Office, AK — _Good_ · Alaska, Hawaii & Territories · deadline: January 17, 2027
+- Natural Resource Management Assistant (52 Weeks) - National Park Service Fairbanks Administrative Center — National Park Service / Scientists in Parks (Conservation Legacy), National Park Service Fairbanks Administrative Center, AK — _Good_ · Alaska, Hawaii & Territories · deadline: January 17, 2027
+- Natural Resource Management Assistant (52 Weeks) - Glacier Bay National Park — National Park Service / Scientists in Parks (Conservation Legacy), Glacier Bay National Park, AK — _Good_ · Alaska, Hawaii & Territories · deadline: January 17, 2027
+- Natural Resource Management Assistant (Coastal Birds) (26 Weeks) - Gulf Islands National Seashore — National Park Service / Scientists in Parks (Conservation Legacy), Gulf Islands National Seashore, MS — _Good_ · Southeast & Appalachia · deadline: January 17, 2027
+- Natural Resource Management Assistant (Horses) (20 Weeks) - Cape Hatteras National Seashore — National Park Service / Scientists in Parks (Conservation Legacy), Cape Hatteras National Seashore, NC — _Good_ · Southeast & Appalachia · deadline: January 17, 2027
+- Natural Resource Management Assistant (Marine Turtles) (26 Weeks) - Gulf Islands National Seashore — National Park Service / Scientists in Parks (Conservation Legacy), Gulf Islands National Seashore, FL — _Good_ · Southeast & Appalachia · deadline: January 17, 2027
+- Natural Resource Management Assistant (Sea Turtles) (20 Weeks) - Cape Hatteras National Seashore — National Park Service / Scientists in Parks (Conservation Legacy), Cape Hatteras National Seashore, NC — _Good_ · Southeast & Appalachia · deadline: January 17, 2027
+- Biology Assistant (52 Weeks, full-year term) - Glacier National Park — National Park Service / Scientists in Parks (Conservation Legacy), Glacier National Park, MT — _Good_ · Mountain West · deadline: January 17, 2027
+- Ecology Assistant (52 Weeks, full-year term) - Palmetto Bay — National Park Service / Scientists in Parks (Conservation Legacy), Palmetto Bay, FL — _Good_ · Southeast & Appalachia · deadline: January 17, 2027
+- Ecology Assistant (52 Weeks, full-year term) - University Park — National Park Service / Scientists in Parks (Conservation Legacy), University Park, PA — _Good_ · Northeast · deadline: January 17, 2027
+- Ecology Assistant (52 Weeks, full-year term) - Fire Island National Seashore — National Park Service / Scientists in Parks (Conservation Legacy), Fire Island National Seashore, NY — _Good_ · Northeast · deadline: January 17, 2027
+- Natural Resource Management Assistant (52 Weeks, full-year term - May 3 Start) - Dry Tortugas National Park — National Park Service / Scientists in Parks (Conservation Legacy), Dry Tortugas National Park, FL — _Good_ · Southeast & Appalachia · deadline: January 17, 2027
+- Natural Resource Management Assistant (52 Weeks, full-year term) - Biscayne National Park — National Park Service / Scientists in Parks (Conservation Legacy), Biscayne National Park, FL — _Good_ · Southeast & Appalachia · deadline: January 17, 2027
+- Biological Science Technician (Fish), GS-7 permanent — U.S. Fish and Wildlife Service, Lodi, CA — _Good_ · West Coast / Pacific · deadline: December 29, 2026
 
 **⚠ Review these (reach / weak fit — your call whether to keep):**
-- Biologist — Agricultural Research Service, Columbus, OH — _Reach / review_ · Midwest & Great Plains · deadline: December 29, 2026
-- Coastal Resource Manager — Duxbury Beach Reservation, Duxbury, MA — _Reach / review_ · Northeast · deadline: January 31, 2027
-- Aquatic Wildlife Program Manager — Arizona Game and Fish Department, Lakeside, AZ — _Reach / review_ · Southwest · deadline: January 3, 2027
-- Regional Wildlife Habitat Manager — Idaho Department of Fish and Game, Lewiston, ID — _Reach / review_ · Mountain West · deadline: December 21, 2026
-- Regional Wildlife Biologist - Population (Grizzly Bear) — Idaho Department of Fish and Game, Idaho Falls, ID — _Reach / review_ · Mountain West · deadline: December 22, 2026
+- Junior Hydrogeologist or Environmental Consultant — Waterline Resources Inc., Edmonton, Alberta — _Reach / review_ · Prairies (AB/SK/MB) · deadline: Rolling / open until filled
+- Ecologist (Seasonal) — National Park Service, Gustavus, AK — _Reach / review_ · Alaska, Hawaii & Territories · deadline: December 21, 2026
 
 **Updated 0** (deadline / status / description changed).
 
-**Total opportunities:** 3643  ·  next-cycle: 781  ·  expired (one-time, no future cycle): 1440
+**Total opportunities:** 3775  ·  next-cycle: 781  ·  expired (one-time, no future cycle): 1440
 Triage: passed-but-recurring → `cycle:"next"`; one-time/discontinued → `expired:true`. Passed/expired are hidden on the site by default (toggle to show); never deleted, never moved to the personal Archive. Fit tiers: _Excellent_ / _Strong_ / _Good_ / _Reach / review_ (set via each entry's badge). The Browse pages render from this data automatically — no HTML edits. Nothing is live until this PR is merged.
