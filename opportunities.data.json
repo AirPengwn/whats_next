@@ -43777,7 +43777,8 @@
     "deadline_date": "2026-12-14",
     "start": "From August 2026, ongoing",
     "start_date": "2026-08-01",
-    "relocation": "local"
+    "relocation": "local",
+    "expired": true
   },
   {
     "type": "Service / Corps",
@@ -85002,7 +85003,7 @@
       "kind": "s-new",
       "label": "✨ New — October 6, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Southeast & Appalachia",
     "id": "item-1953",
@@ -92979,7 +92980,7 @@
       "kind": "s-new",
       "label": "✨ New — October 20, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Midwest & Great Plains",
     "id": "item-2151",
@@ -95113,7 +95114,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=119083",
         "label": "🔗 Conservation Program Coordinator, Upper Rio Grande — coordinating conservation crews and projects (Rocky Mountain Youth Corps, Taos NM)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -102814,7 +102816,7 @@
       "kind": "s-new",
       "label": "✨ New — October 27, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "National / Remote / Multiple",
     "id": "item-2394",
@@ -103791,7 +103793,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=119680",
         "label": "🔗 Seasonal Plant Research Technician — rare plant monitoring and surveys at Fort Irwin National Training Center (Texas A&M Natural Resources Institute, CA)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -104594,7 +104597,8 @@
         "href": "https://www.conservationjobboard.com/job-listing-district-tech-ellendale-north-dakota/8315777856",
         "label": "🔗 District Technician — conservation practices and natural-resource programs for Dickey County (James River Soil Conservation District, Ellendale ND)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -105050,7 +105054,7 @@
       "kind": "s-new",
       "label": "✨ New — November 3, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Southwest",
     "id": "item-2449",
@@ -106162,7 +106166,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=119857",
         "label": "🔗 Marine Scientist — Fisheries Observer (at-sea, training January 2027) — Fathom Resources"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -111667,7 +111672,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=119936",
         "label": "🔗 Wildlife Field Technician I (11-month, coastal) — NC Wildlife Resources Commission, Swanquarter, NC"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -112303,7 +112309,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120042",
         "label": "🔗 Fisheries Ecology Positions (B.S. and M.S. level contractors) — U.S. Geological Survey CERC, Columbia, MO"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -115403,7 +115410,8 @@
         "href": "https://landtrustalliance.org/job-board/a2a-ecological-connectivity-project-coordinator-1793715503736",
         "label": "🔗 A2A Ecological Connectivity Project Coordinator (part-time contract) — Algonquin to Adirondacks Collaborative / Thousand Islands Land Trust, northern NY"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -115551,7 +115559,8 @@
         "href": "https://ecoworks.eco.ca/jobs/465393907-junior-hydrologist",
         "label": "🔗 Junior Hydrologist — Stantec, Whitehorse, YT"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -115588,7 +115597,8 @@
         "href": "https://ecoworks.eco.ca/jobs/698577611-graduate-technical-consultant-environmental-scientist",
         "label": "🔗 Graduate Technical Consultant, Environmental Scientist (contaminated sites) — Worley, Calgary, AB"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -116084,7 +116094,8 @@
         "href": "https://ecoworks.eco.ca/jobs/770655133-technical-trainer-project-coordinator",
         "label": "🔗 Technical Trainer / Project Coordinator — Water First, Creemore, ON"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Service / Corps",
@@ -116356,7 +116367,7 @@
       "kind": "s-new",
       "label": "✨ New — November 17, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Mountain West",
     "id": "item-2752",
@@ -117562,7 +117573,7 @@
       "kind": "s-new",
       "label": "✨ New — November 17, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Midwest & Great Plains",
     "id": "item-2784",
@@ -123697,7 +123708,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120365",
         "label": "🔗 Smolt Monitoring Assistant (Biological Science Assistant) REQ-210061 — Oregon Department of Fish and Wildlife, Asotin, WA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -124153,7 +124165,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120295",
         "label": "🔗 Habitat and Access Feedground Specialist — Wyoming Game & Fish Division, Jackson, WY"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -124191,7 +124204,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120297",
         "label": "🔗 Habitat and Access Specialist — Wyoming Game & Fish Division, Pinedale, WY"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -124229,7 +124243,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120298",
         "label": "🔗 Statewide Spawning Crew Technician — Wyoming Game & Fish Division, Pinedale, WY"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -124611,7 +124626,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120262",
         "label": "🔗 Prairie Specialist Temporary Worker — Iowa DNR, Lehigh, IA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Internship",
@@ -124684,7 +124700,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120253",
         "label": "🔗 Botanist Contractor — Tennessee Valley Authority, Tennessee Valley (multiple sites)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -124837,7 +124854,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120327",
         "label": "🔗 Conservation Forestry Technician 11-month Temporary — North Carolina Wildlife Resources Commission, Hoffman, NC"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -125028,7 +125046,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120261",
         "label": "🔗 Forest Wildlife Specialist — Ruffed Grouse Society, Richland Center, WI"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -125848,7 +125867,8 @@
         "href": "https://www.usajobs.gov/job/894019200",
         "label": "🔗 Wildland Firefighter (Fire Effects and Fuels Monitoring) (Seasonal) - Direct Hire Authority — US Wildland Fire Service (NPS units), Estes Park CO; Porter IN; Waynesville NC; Luray VA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -126073,7 +126093,8 @@
         "href": "https://www.conservationjobboard.com/job-listing-environmental-scientist-jc-539007-oakland-california/6774795247",
         "label": "🔗 Environmental Scientist (JC-539007) — California State Water Resources Control Board, Oakland, CA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Internship",
@@ -126753,7 +126774,7 @@
       "kind": "s-new",
       "label": "✨ New — November 24, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Midwest & Great Plains",
     "id": "item-3030",
@@ -126790,7 +126811,7 @@
       "kind": "s-new",
       "label": "✨ New — November 24, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Midwest & Great Plains",
     "id": "item-3031",
@@ -126827,7 +126848,7 @@
       "kind": "s-new",
       "label": "✨ New — November 24, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Midwest & Great Plains",
     "id": "item-3032",
@@ -127114,7 +127135,8 @@
         "href": "https://www.conservationjobboard.com/job-listing-environmental-scientist-jc-539345-south-lake-tahoe-california/4158257159",
         "label": "🔗 Environmental Scientist (JC-539345) — California State Water Resources Control Board, South Lake Tahoe, CA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -128502,7 +128524,8 @@
         "href": "https://www.usajobs.gov/job/893894800",
         "label": "🔗 Biological Science Technician (GS-7/8) — USDA Agricultural Research Service, Gainesville, Florida"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -129367,7 +129390,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=108840",
         "label": "🔗 Snail Kite Research Technicians (2 positions) — University of Florida, Okeechobee, FL"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Internship",
@@ -130047,7 +130071,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120457",
         "label": "🔗 Seed Collection Crew Member (BLM, Lakeview Oregon) — Great Basin Institute, Lakeview, OR"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Internship",
@@ -130123,7 +130148,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120459",
         "label": "🔗 Natural Resources Specialist — Mason-Lake Conservation District, MI"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -130161,7 +130187,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120464",
         "label": "🔗 Vegetation Technician (NPS, Sausalito CA) — Great Basin Institute, Sausalito, CA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -130199,7 +130226,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120465",
         "label": "🔗 San Clemente Island Research Assistant I - Seasonal — San Diego Zoo Wildlife Alliance, San Clemente Island, CA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -130324,7 +130352,7 @@
       "kind": "s-new",
       "label": "✨ New — December 1, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Southeast & Appalachia",
     "id": "item-3126",
@@ -130400,7 +130428,7 @@
       "kind": "s-new",
       "label": "✨ New — December 1, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Southwest",
     "id": "item-3128",
@@ -130438,7 +130466,7 @@
       "kind": "s-new",
       "label": "✨ New — December 1, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Southeast & Appalachia",
     "id": "item-3129",
@@ -130628,7 +130656,7 @@
       "kind": "s-new",
       "label": "✨ New — December 1, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Southeast & Appalachia",
     "id": "item-3134",
@@ -130883,7 +130911,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120391",
         "label": "🔗 Fisheries Technician 1- Chinook and Steelhead Monitoring — Pacific States Marine Fisheries Commission, Lewiston, ID"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -131112,7 +131141,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120474",
         "label": "🔗 2027 Seasonal Restoration Technician (Botany Emphasis) — Mid-Columbia Fisheries Enhancement Group, Ellensburg, WA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Service / Corps",
@@ -131123,7 +131153,7 @@
       "kind": "s-new",
       "label": "✨ New — December 1, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Southwest",
     "id": "item-3147",
@@ -131161,7 +131191,7 @@
       "kind": "s-new",
       "label": "✨ New — December 1, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Southwest",
     "id": "item-3148",
@@ -131199,7 +131229,7 @@
       "kind": "s-new",
       "label": "✨ New — December 1, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Southwest",
     "id": "item-3149",
@@ -131453,7 +131483,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120429",
         "label": "🔗 Wildlife Management Specialist (2 positions, Dec 2026) — Pheasants Forever & Quail Forever"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -131490,7 +131521,8 @@
         "href": "https://www.usajobs.gov:443/job/894264900",
         "label": "🔗 Biological Science Technician (GS-7-9) — USDA ARS, Mandan ND"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -131527,7 +131559,8 @@
         "href": "https://www.usajobs.gov:443/job/894309600",
         "label": "🔗 Biological Science Technician (GS-7-9) — USDA ARS, Mandan ND (second announcement)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -131564,7 +131597,8 @@
         "href": "https://www.usajobs.gov:443/job/894528900",
         "label": "🔗 Biological Science Technician (GS-5-9) — USDA ARS, Peoria IL"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -131601,7 +131635,8 @@
         "href": "https://www.usajobs.gov:443/job/894534100",
         "label": "🔗 Biological Science Technician (GS-5-9) — USDA ARS, Brookings SD"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -131675,7 +131710,8 @@
         "href": "https://www.usajobs.gov:443/job/894089100",
         "label": "🔗 Fish Biologist (GS-7-9) — USFWS, Elmira MI"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -131825,7 +131861,8 @@
         "href": "https://www.conservationjobboard.com/job-listing-state-natural-resource-manager-coeur-dalene-idaho/9090063496",
         "label": "🔗 State Natural Resource Manager — Idaho Department of Parks & Recreation, Coeur d'Alene, ID"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Service / Corps",
@@ -131973,7 +132010,8 @@
         "href": "https://www.conservationjobboard.com/job-listing-natural-resource-specialist-or-conservation-planner-clarkston-washington/6641688047",
         "label": "🔗 Natural Resource Specialist OR Conservation Planner — Asotin County Conservation District, Clarkston, WA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -132010,7 +132048,8 @@
         "href": "https://www.conservationjobboard.com/job-listing-district-managerdistrict-specialist-hillsboro-missouri/4062053735",
         "label": "🔗 District Manager/District Specialist — Jefferson County Soil and Water Conservation District, Hillsboro, MO"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -132195,7 +132234,8 @@
         "href": "https://www.conservationjobboard.com/job-listing-conservation-project-manager-hanover-new-hampshire/6647496601",
         "label": "🔗 Conservation Project Manager — Upper Valley Land Trust, Hanover, NH"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -132281,7 +132321,7 @@
       "kind": "s-new",
       "label": "✨ New — December 1, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "West Coast / Pacific",
     "id": "item-3181",
@@ -132603,7 +132643,8 @@
         "href": "https://www.conservationjobboard.com/job-listing-wildlife-biological-technician-ii-williston-north-dakota/1892718076",
         "label": "🔗 Wildlife Biological Technician II — North Dakota Game and Fish, Williston ND"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Service / Corps",
@@ -132835,7 +132876,7 @@
       "kind": "s-new",
       "label": "✨ New — December 1, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Northeast",
     "id": "item-3196",
@@ -132872,7 +132913,7 @@
       "kind": "s-new",
       "label": "✨ New — December 1, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Northeast",
     "id": "item-3197",
@@ -132972,7 +133013,8 @@
         "href": "https://idfg.idaho.gov/job/163354",
         "label": "🔗 Biological Aide (hatchery, Jan-May 2027) — Idaho Fish and Game, American Falls Fish Hatchery, American Falls, ID"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Service / Corps",
@@ -133707,7 +133749,8 @@
         "href": "https://www.governmentjobs.com/careers/pabureau/jobs/5553775/forester-loyalsock-forest-district",
         "label": "🔗 Forester - Loyalsock Forest District — Department of Conservation & Natural Resources, Sullivan County, PA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Internship",
@@ -135367,7 +135410,8 @@
         "href": "https://www.governmentjobs.com/careers/alabama/jobs/5549833",
         "label": "🔗 Biologist I, Ecology - Tuscaloosa, AL — Geological Survey of Alabama, Tuscaloosa, AL"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -135517,7 +135561,8 @@
         "href": "https://jobs.myflorida.com/job/TALLAHASSEE-GIS-MAPPING-ANALYST-I-55003655-FL-32399/1419331400/",
         "label": "🔗 GIS Mapping Analyst I - Tallahassee, FL — Florida Department of Transportation, Tallahassee, FL"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -135554,7 +135599,8 @@
         "href": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Caldwell-County-NC/Forestry-Technician-I---Educational-State-Forest-Ranger_JR-128881",
         "label": "🔗 Forestry Technician I, Educational State Forest Ranger - Caldwell County, NC — North Carolina Forest Service (NC Department of Agriculture and Consumer Services), Lenoir, NC"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -135591,7 +135637,8 @@
         "href": "https://www.governmentjobs.com/careers/alabama/jobs/5547881",
         "label": "🔗 Biologist I, Wildlife - Barbour County (Wildlife Management District IV), AL — Alabama Department of Conservation & Natural Resources, Barbour County, AL"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -135702,7 +135749,8 @@
         "href": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Bladen-County-NC/Suggs-Mill-Conservation-Technician-I--LAWA---60034124-_JR-129050-1",
         "label": "🔗 Wildlife Conservation Technician I - Suggs Mill (Bladen County), NC — North Carolina Wildlife Resources Commission, Suggs Mill, NC"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -136230,7 +136278,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120604",
         "label": "🔗 GIS Analyst II — Idaho Department of Fish and Game, Boise, ID"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -136835,7 +136884,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=111310",
         "label": "🔗 Biological Technician - Wildlife, GS0404 5/6: Full-time Term — USDA-Wildlife Services, Tomahawk, WI"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -136947,7 +136997,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120663",
         "label": "🔗 Greater Banded Hornet (GBH) Biological Technician — CEMML, Santa Rita, Guam"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -137022,7 +137073,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120408",
         "label": "🔗 Conservation Program Biologist I - Arkansas Game and Fish Commission — Arkansas Game and Fish Commission, Monticello, AR"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Service / Corps",
@@ -137698,7 +137750,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120590",
         "label": "🔗 LTE Assistant Public Lands Specialist — Wisconsin Department of Natural Resources, Wisconsin (multiple sites / remote)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -138189,7 +138242,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120606",
         "label": "🔗 Fish Culturist — Idaho Department of Fish and Game, Idaho (statewide/multiple sites)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -139069,7 +139123,7 @@
       "kind": "s-new",
       "label": "✨ New — December 8, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "West Coast / Pacific",
     "id": "item-3365",
@@ -139286,7 +139340,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120369",
         "label": "🔗 Wildlife Biological Technician II — ND Game and Fish, Williston, ND"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -139400,7 +139455,8 @@
         "href": "https://www.usajobs.gov/job/895432200",
         "label": "🔗 Geographer/Biologist/Physical Scientist/Cartographer (Interdisciplinary) (Seasonal) — St. Croix"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -139734,7 +139790,8 @@
         "href": "https://www.conservationjobboard.com/job-listing-land-protection-coordinator-state-college-pennsylvania/6241474429",
         "label": "🔗 Land Protection Coordinator — ClearWater Conservancy, State College, PA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Internship",
@@ -139845,7 +139902,8 @@
         "href": "https://www.conservationjobboard.com/job-listing-staff-biologist---technical-assistance-program---terrestrial-statewide-idaho/3970762056",
         "label": "🔗 Staff Biologist - Technical Assistance Program - Terrestrial — Idaho Department of Fish and Game, Statewide, ID"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Service / Corps",
@@ -140104,7 +140162,8 @@
         "href": "https://www.conservationjobboard.com/job-listing-scientific-aid-jc-537013-los-angeles-california/4512559960",
         "label": "🔗 Scientific Aid (JC-537013) — California State Water Resources Control Board, Los Angeles, CA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -141555,7 +141614,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120712",
         "label": "🔗 Research Associate - Rangeland Soil & Vegetation Field Data Collection — Texas A&M AgriLife Research, Center for Grazinglands and Ranch Management, College Station, TX"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -142198,7 +142258,7 @@
       "kind": "s-new",
       "label": "✨ New — December 8, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "West Coast / Pacific",
     "id": "item-3450",
@@ -142557,7 +142617,8 @@
         "href": "https://www.governmentjobs.com/careers/washington/jobs/5566837",
         "label": "🔗 Fish Science Technician — Scientific Technician 2 (Career Seasonal 2026-10012)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -142890,7 +142951,8 @@
         "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=539068",
         "label": "🔗 Scientific Aid — Environmental Chemistry Laboratory (JC-539068, 2 positions)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -142964,7 +143026,8 @@
         "href": "https://www.governmentjobs.com/careers/washington/jobs/5569870",
         "label": "🔗 Juvenile Salmon Monitoring Technician — Scientific Technician 2 (Career Seasonal 2026-10086; Non-Permanent twin 2026-10085)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -143003,7 +143066,8 @@
         "href": "https://www.jobbank.gc.ca/jobsearch/jobposting/50808839",
         "label": "🔗 Technical Assistant (Ecobiologist) - macroinvertebrate field surveys — Water Security Agency (Saskatchewan), Saskatoon, SK"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -143042,7 +143106,8 @@
         "href": "https://www.jobbank.gc.ca/jobsearch/jobposting/50809393",
         "label": "🔗 Technical Assistant - Natural Resources Technician (Biology), surface water quality — Water Security Agency (Saskatchewan), Saskatoon, SK"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -143081,7 +143146,8 @@
         "href": "https://www.jobbank.gc.ca/jobsearch/jobposting/50809409",
         "label": "🔗 Technical Assistant - Natural Resources Technician (Biology), surface water quality (Regina) — Water Security Agency (Saskatchewan), Regina, SK"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -143195,7 +143261,8 @@
         "href": "https://www.jobbank.gc.ca/jobsearch/jobposting/50864122",
         "label": "🔗 Environmental Technician (Geoscience) (Sarnia, ON) — RWDI, Sarnia, ON"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -143233,7 +143300,8 @@
         "href": "https://www.jobbank.gc.ca/jobsearch/jobposting/50864128",
         "label": "🔗 Environmental Technician (Geoscience) (Windsor, ON) — RWDI, Windsor, ON"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -156070,6 +156138,226 @@
       {
         "href": "https://www.usajobs.gov/job/896609400",
         "label": "🔗 Biological Science Technician (Fish), GS-7 permanent — U.S. Fish and Wildlife Service, Lodi, CA"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 15, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Midwest & Great Plains",
+    "id": "item-3819",
+    "title": "Hydrologic Technician (GS-5-5) — Geological Survey, Indianapolis IN",
+    "org": "Geological Survey · Indianapolis, IN",
+    "location": "Indianapolis, IN",
+    "deadline": "December 18, 2026",
+    "deadline_date": "2026-12-18",
+    "badge": "Strong fit",
+    "url": "https://www.usajobs.gov:443/job/896210500",
+    "metaLine": "Indianapolis, IN · career · $41,115–$53,450 per year · by Dec 18",
+    "body": "You will serve as a Hydrologic Technician within the Department of the Interior, US Geological Survey, Midcontinent Region, Ohio-Kentucky-Indiana Water Science Center, in Indianapolis, IN. You may be required to travel overnight away from home up to 10 nights per month. You must obtain a government charge card for travel purposes. Published pay: $41,115–$53,450 per year. Apply by December 18, 2026.",
+    "desc": "Entry-grade federal science technician role open to the public — a direct step toward the federal career she is building.",
+    "pills": [
+      "IN",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$41,115–$53,450 per year",
+    "url_label": "Hydrologic Technician (GS-5-5) — Geological Survey, Indianapolis IN",
+    "links": [
+      {
+        "href": "https://www.usajobs.gov:443/job/896210500",
+        "label": "🔗 Hydrologic Technician (GS-5-5) — Geological Survey, Indianapolis IN"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 15, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "National / Remote / Multiple",
+    "id": "item-3820",
+    "title": "Hydrologic Technician (Seasonal) (GS-5-7) — Bureau of Land Management, Multiple Locations",
+    "org": "Bureau of Land Management · Multiple Locations",
+    "location": "Multiple locations (see posting)",
+    "deadline": "December 21, 2026",
+    "deadline_date": "2026-12-21",
+    "badge": "Strong fit",
+    "url": "https://www.usajobs.gov:443/job/896589800",
+    "metaLine": "Multiple locations · career · $19.52–$31.43 PH · by Dec 21",
+    "body": "You will serve as a Hydrologic Technician (Seasonal). The typical seasonal entry-on-duty period is March-September; April-October; May-November , but can be variable during these months due to weather conditions, project needs, or funding. Anticipated Entry on Duty: March - July 2027. Published pay: $19.52–$31.43 PH. Apply by December 21, 2026.",
+    "desc": "Entry-grade federal science technician role open to the public — a direct step toward the federal career she is building.",
+    "pills": [
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$19.52–$31.43 PH",
+    "url_label": "Hydrologic Technician (Seasonal) (GS-5-7) — Bureau of Land Management, Multiple Locations",
+    "links": [
+      {
+        "href": "https://www.usajobs.gov:443/job/896589800",
+        "label": "🔗 Hydrologic Technician (Seasonal) (GS-5-7) — Bureau of Land Management, Multiple Locations"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 15, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Mountain West",
+    "id": "item-3821",
+    "title": "Hydrologic Technician (Seasonal) (GS-7-7) — USFWS, Denver CO",
+    "org": "U.S. Fish and Wildlife Service · Denver, CO",
+    "location": "Denver, CO",
+    "deadline": "December 22, 2026",
+    "deadline_date": "2026-12-22",
+    "badge": "Strong fit",
+    "url": "https://www.usajobs.gov:443/job/896633500",
+    "metaLine": "Denver, CO · career · $26.96–$35.05 PH · by Dec 22",
+    "body": "Hydrologic Technicians collect and maintain surface-water and groundwater information used to assess water resources and support conservation activities. They perform field measurements, operate monitoring instruments, review data, and prepare technical records and reports. Anticipated Entry on Duty: March - July 2027 but can be variable during these months due to weather conditions, project needs, or funding. Published pay: $26.96–$35.05 PH. Apply by December 22, 2026.",
+    "desc": "Entry-grade federal science technician role open to the public — a direct step toward the federal career she is building.",
+    "pills": [
+      "CO",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$26.96–$35.05 PH",
+    "url_label": "Hydrologic Technician (Seasonal) (GS-7-7) — USFWS, Denver CO",
+    "links": [
+      {
+        "href": "https://www.usajobs.gov:443/job/896633500",
+        "label": "🔗 Hydrologic Technician (Seasonal) (GS-7-7) — USFWS, Denver CO"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 15, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "National / Remote / Multiple",
+    "id": "item-3822",
+    "title": "Hydrologic Technician (Seasonal) (GS-5-5) — USFWS, Multiple Locations",
+    "org": "U.S. Fish and Wildlife Service · Multiple Locations",
+    "location": "Multiple locations (see posting)",
+    "deadline": "December 22, 2026",
+    "deadline_date": "2026-12-22",
+    "badge": "Strong fit",
+    "url": "https://www.usajobs.gov:443/job/896634200",
+    "metaLine": "Multiple locations · career · $19.52–$28.69 PH · by Dec 22",
+    "body": "Hydrologic Technicians support water-resource monitoring by collecting, measuring, recording, and reviewing surface-water and groundwater information. They use field instruments and established techniques to support water-quality monitoring, streamflow measurements, and accurate hydrologic records. Published pay: $19.52–$28.69 PH. Apply by December 22, 2026.",
+    "desc": "Entry-grade federal science technician role open to the public — a direct step toward the federal career she is building.",
+    "pills": [
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$19.52–$28.69 PH",
+    "url_label": "Hydrologic Technician (Seasonal) (GS-5-5) — USFWS, Multiple Locations",
+    "links": [
+      {
+        "href": "https://www.usajobs.gov:443/job/896634200",
+        "label": "🔗 Hydrologic Technician (Seasonal) (GS-5-5) — USFWS, Multiple Locations"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 15, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Alaska, Hawaii & Territories",
+    "id": "item-3824",
+    "title": "Biological Science Technician (Plants) (GS-6-8) — USDA ARS, Hilo HI",
+    "org": "Agricultural Research Service · Hilo, HI",
+    "location": "Hilo, HI",
+    "deadline": "December 21, 2026",
+    "deadline_date": "2026-12-21",
+    "badge": "Good fit",
+    "url": "https://www.usajobs.gov:443/job/896079600",
+    "metaLine": "Hilo, HI · career · $47,406–$75,840 per year · by Dec 21",
+    "body": "This position is located in the Tropical Plant Genetic Resources and Disease Research Unit (TPGRDRU), Pacific West Area (PWA), in Hilo, Hawaii. Published pay: $47,406–$75,840 per year. Apply by December 21, 2026.",
+    "desc": "Entry-grade federal science technician role open to the public — a direct step toward the federal career she is building.",
+    "pills": [
+      "HI",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$47,406–$75,840 per year",
+    "url_label": "Biological Science Technician (Plants) (GS-6-8) — USDA ARS, Hilo HI",
+    "links": [
+      {
+        "href": "https://www.usajobs.gov:443/job/896079600",
+        "label": "🔗 Biological Science Technician (Plants) (GS-6-8) — USDA ARS, Hilo HI"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 15, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Mountain West",
+    "id": "item-3825",
+    "title": "Biological Science Technician (GS-5-9) — USDA ARS, Kimberly ID",
+    "org": "Agricultural Research Service · Kimberly, ID",
+    "location": "Kimberly, ID",
+    "deadline": "December 29, 2026",
+    "deadline_date": "2026-12-29",
+    "badge": "Good fit",
+    "url": "https://www.usajobs.gov:443/job/896428400",
+    "metaLine": "Kimberly, ID · career · $40,736–$80,243 per year · by Dec 29",
+    "body": "This position is located within the Agricultural Research Service, Pacific West Area, Northwest Irrigation and Soils Research Laboratory, Kimberly, ID. In this position, you will be involved in almost all phases of the scientist's study and have responsibility for selected phases or conducting test applications of scientific and technical theories when the methods, techniques, and procedures are clearly outlined. Published pay: $40,736–$80,243 per year. Apply by December 29, 2026.",
+    "desc": "Entry-grade federal science technician role open to the public — a direct step toward the federal career she is building.",
+    "pills": [
+      "ID",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$40,736–$80,243 per year",
+    "url_label": "Biological Science Technician (GS-5-9) — USDA ARS, Kimberly ID",
+    "links": [
+      {
+        "href": "https://www.usajobs.gov:443/job/896428400",
+        "label": "🔗 Biological Science Technician (GS-5-9) — USDA ARS, Kimberly ID"
       }
     ]
   }
