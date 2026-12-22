@@ -1,138 +1,38 @@
 # Weekly opportunity sweep — 2026-12-22
 
-**Added 114 new** opportunities:
-- Biological Science Laboratory Technician (Soil & Water), GS-5 to GS-9 — USDA Agricultural Research Service, Saint Paul, MN — _Good_ · Midwest & Great Plains · deadline: January 7, 2027
-- Biological Science Technician (Plant & Soil), GS-5 to GS-7 — USDA Agricultural Research Service, Morris, MN — _Good_ · Midwest & Great Plains · deadline: January 4, 2027
-- Biological Science Technician (Natural Resource Management), GS-7 to GS-9 — USDA Agricultural Research Service, Mandan, ND — _Good_ · Midwest & Great Plains · deadline: January 6, 2027
-- Biological Science Technician (Fish), GS-7 to GS-8 — U.S. Fish and Wildlife Service, Wilmington, IL — _Strong_ · Midwest & Great Plains · deadline: December 31, 2026
-- Seasonal Biological Science Technician (National Wildlife Refuge System), GS-6 — U.S. Fish and Wildlife Service, Multiple refuges (Bismarck / Kenmare / Upham, ND; Fergus Falls, MN; Trenton, MI) — _Strong_ · Midwest & Great Plains · deadline: December 23, 2026
-- Acoustic Assistant (20 Weeks) - AmeriCorps — National Park Service / Scientists in Parks (Conservation Legacy), Denali National Park and Preserve, AK — _Strong_ · Alaska, Hawaii & Territories · deadline: January 17, 2027
-- Cave and Karst Assistant (12 Weeks) - AmeriCorps — National Park Service / Scientists in Parks (Conservation Legacy), Great Basin National Park, NV — _Good_ · Mountain West · deadline: January 17, 2027
-- Ecology Assistant (Education and Outreach) (52 Weeks) - AmeriCorps — National Park Service / Scientists in Parks (Conservation Legacy), Fort Collins, CO — _Good_ · Mountain West · deadline: January 17, 2027
-- GIS Assistant (26 Weeks) - AmeriCorps — National Park Service / Scientists in Parks (Conservation Legacy), Fort Collins, CO — _Excellent_ · Mountain West · deadline: January 17, 2027
-- GIS Assistant (26 Weeks) - AmeriCorps — National Park Service / Scientists in Parks (Conservation Legacy), Grand Teton National Park, WY — _Excellent_ · Mountain West · deadline: January 17, 2027
-- Geology Assistant (26 Weeks) - AmeriCorps — National Park Service / Scientists in Parks (Conservation Legacy), Yellowstone National Park, WY — _Good_ · Mountain West · deadline: January 17, 2027
-- Geology Assistant (26 Weeks) - AmeriCorps — National Park Service / Scientists in Parks (Conservation Legacy), Denali National Park and Preserve, AK — _Good_ · Alaska, Hawaii & Territories · deadline: January 17, 2027
-- Natural Resource Management Assistant (12 Weeks) - AmeriCorps — National Park Service / Scientists in Parks (Conservation Legacy), Keweenaw National Historical Park, MI — _Strong_ · Midwest & Great Plains · deadline: January 17, 2027
-- Natural Resource Management Assistant (12 Weeks) - AmeriCorps — National Park Service / Scientists in Parks (Conservation Legacy), Great Sand Dunes National Park and Preserve, CO — _Strong_ · Mountain West · deadline: January 17, 2027
-- Natural Resource Management Assistant (20 Weeks) - AmeriCorps — National Park Service / Scientists in Parks (Conservation Legacy), Buffalo National River, AR — _Strong_ · Southeast & Appalachia · deadline: January 17, 2027
-- Natural Resource Management Assistant (26 Weeks) - AmeriCorps — National Park Service / Scientists in Parks (Conservation Legacy), Rocky Mountain National Park, CO — _Strong_ · Mountain West · deadline: January 17, 2027
-- Natural Resource Management Assistant (52 Weeks) - AmeriCorps — National Park Service / Scientists in Parks (Conservation Legacy), Mesa Verde National Park, CO — _Strong_ · Mountain West · deadline: January 17, 2027
-- Natural Resource Management Assistant (52 Weeks) - AmeriCorps — National Park Service / Scientists in Parks (Conservation Legacy), University of Rhode Island - Bay Campus, RI — _Strong_ · Northeast · deadline: January 17, 2027
-- Paleontology Assistant (26 Weeks) - AmeriCorps — National Park Service / Scientists in Parks (Conservation Legacy), Florissant Fossil Beds National Monument, CO — _Reach / review_ · Mountain West · deadline: January 17, 2027
-- Hawikku GIS Individual Placement (AmeriCorps) — Conservation Legacy / Ancestral Lands Conservation Corps, Zuni, NM — _Excellent_ · Southwest · deadline: Rolling / open until filled
-- Refuge Support Specialist (2 openings), Jocelyn Nungaray NWR (AmeriCorps) — Conservation Legacy / Conservation Corps New Mexico with USFWS, Winnie, TX — _Excellent_ · Southwest · deadline: Rolling / open until filled
-- Aquatic Invasives Strike Team Project Manager, Whiskeytown NRA (AmeriCorps) — Conservation Legacy / Stewards Individual Placements, Whiskeytown, CA — _Strong_ · West Coast / Pacific · deadline: Rolling / open until filled
-- AZCC 2027 Spring Flagstaff Field Crew Member (AmeriCorps) — Conservation Legacy / Arizona Conservation Corps, Flagstaff, AZ — _Good_ · Southwest · deadline: February 7, 2027
-- 2027 Long-Term Conservation Crew Member, SCC Los Valles (AmeriCorps) — Conservation Legacy / Southwest Conservation Corps, Salida, CO — _Good_ · Mountain West · deadline: Rolling / open until filled
-- 2027 Field Technician, SCC Los Valles (AmeriCorps) — Conservation Legacy / Southwest Conservation Corps, Salida, CO — _Good_ · Mountain West · deadline: Rolling / open until filled
-- Urban Forestry Crew Member (AmeriCorps) — Conservation Legacy / Southeast Conservation Corps, Chattanooga, TN — _Good_ · Southeast & Appalachia · deadline: Rolling / open until filled
-- Pollinator Science Member, Tennessee NWR Complex — US Fish and Wildlife Service / American Conservation Experience, Springville, TN — _Reach / review_ · Southeast & Appalachia · deadline: Rolling / open until filled
-- Refuge Support Member, Ouray National Wildlife Refuge — US Fish and Wildlife Service / American Conservation Experience, Vernal, UT — _Strong_ · Mountain West · deadline: Rolling / open until filled
-- Conservation Crew Member, 6-Month Chainsaw Position (ACE Utah) — American Conservation Experience, Hurricane, UT — _Reach / review_ · Mountain West · deadline: Rolling / open until filled
-- Eastern Conservation Crew Member — American Conservation Experience, Asheville, NC — _Good_ · Southeast & Appalachia · deadline: Rolling / open until filled
-- Seasonal Steward — Coastal Mountains Land Trust, Camden, ME — _Good_ · Northeast · deadline: February 5, 2027
-- Pendleton Stewardship Internship — Coastal Mountains Land Trust, Camden, ME — _Good_ · Northeast · deadline: February 5, 2027
-- Seasonal Stewardship Coordinator — Kennebec Estuary Land Trust, Bath, ME — _Strong_ · Northeast · deadline: February 12, 2027
-- Summer Preserve Steward (2 positions) — Kennebec Estuary Land Trust, Bath, ME — _Good_ · Northeast · deadline: February 12, 2027
-- Environmental Specialist 1 / Trainee (NY HELPS), Region 5 Design — New York State Department of Transportation, Buffalo, NY — _Strong_ · Northeast · deadline: December 30, 2026
-- Environmental Engineering Technician 1, Bureau of Air Quality Surveillance — New York State Department of Environmental Conservation, Rensselaer, NY — _Strong_ · Northeast · deadline: January 4, 2027
-- Environmental Engineering Technician 1, Materials Management (Region 1) — New York State Department of Environmental Conservation, Stony Brook, NY — _Excellent_ · Northeast · deadline: December 30, 2026
-- Sanitarian Trainee (Environmental Trainee), Safe Drinking Water — Pennsylvania Department of Environmental Protection, Berks County, PA — _Strong_ · Northeast · deadline: January 4, 2027
-- Aquatic Biologist 1, Vector Management — Pennsylvania Department of Environmental Protection, Dauphin County, PA — _Strong_ · Northeast · deadline: January 1, 2027
-- Surface Mine Conservation Inspector Trainee (Environmental Trainee) — Pennsylvania Department of Environmental Protection, Lycoming County, PA — _Strong_ · Northeast · deadline: January 1, 2027
-- Sewage Planning Specialist Trainee (Environmental Trainee) — Pennsylvania Department of Environmental Protection, Montgomery County, PA — _Strong_ · Northeast · deadline: December 31, 2026
-- Solid Waste Specialist Trainee (Environmental Trainee) — Pennsylvania Department of Environmental Protection, Dauphin County, PA — _Strong_ · Northeast · deadline: December 31, 2026
-- Fish Culturist 1 (Seasonal), Pleasant Mount State Fish Hatchery — Pennsylvania Fish and Boat Commission, Wayne County, PA — _Good_ · Northeast · deadline: December 30, 2026
-- Biologist (Temporary), Terrestrial Wildlife Branch — National Park Service, Yosemite National Park, Yosemite National Park, CA — _Reach / review_ · West Coast / Pacific · deadline: January 5, 2027
-- Wildlife Biologist (Term) — National Park Service, Yosemite National Park, Yosemite National Park, CA — _Reach / review_ · West Coast / Pacific · deadline: December 28, 2026
-- Geographic Information Specialist (Temporary), Joshua Tree — National Park Service, Twentynine Palms, CA — _Reach / review_ · West Coast / Pacific · deadline: December 28, 2026
-- Biological Science Laboratory Technician, Invasive Species and Pollinator Health — USDA Agricultural Research Service, Albany, CA — _Good_ · West Coast / Pacific · deadline: December 29, 2026
-- Natural Resources Specialist (Seasonal) — Bureau of Land Management, Redding, CA — _Strong_ · West Coast / Pacific · deadline: December 28, 2026
-- Biological Science Technician (Natural Resource Monitoring), Seasonal — Bureau of Land Management, Marina, CA — _Strong_ · West Coast / Pacific · deadline: December 30, 2026
-- Biological Science Technician (Wildlife), Imperial/San Diego Counties — USDA APHIS Wildlife Services, San Diego, CA — _Good_ · West Coast / Pacific · deadline: December 23, 2026
-- Biological Science Technician (Wildlife), Modoc/Shasta Counties — USDA APHIS Wildlife Services, Redding, CA — _Good_ · West Coast / Pacific · deadline: December 23, 2026
-- Biological Science Technician (Wildlife), Cabo Rojo — USDA APHIS Wildlife Services, Cabo Rojo, PR — _Good_ · Alaska, Hawaii & Territories · deadline: December 28, 2026
-- Biological Science Technician (Wildlife), San Juan — USDA APHIS Wildlife Services, San Juan, PR — _Good_ · Alaska, Hawaii & Territories · deadline: December 28, 2026
-- Funded graduate positions (2) — wetland methane and lake water quality (Lewis lab, UGA Odum School) — _Excellent_ · Southeast & Appalachia · deadline: Contact the lead first (no fixed deadline posted)
-- Funded MSc/PhD — greenhouse gas exchange in marsh wetlands and restored peatlands (AER Lab, Queen's) — _Reach / review_ · Ontario · deadline: Contact the lead first (no fixed deadline posted)
-- PhD (BS or MS) — sheepshead movement ecology with acoustic telemetry (Baker Lab) — _Reach / review_ · Southeast & Appalachia · deadline: January 15, 2027
-- Funded PhD (BS with research experience) — fire, soils and isotope biogeochemistry (TCU) — _Reach / review_ · Southwest · deadline: January 31, 2027
-- PhD (exceptional BS considered) — black bear movement and road ecology (Buchholtz Lab, Clemson) — _Reach / review_ · Southeast & Appalachia · deadline: January 8, 2027
-- PhD (BS with strong record) — soil health and soil microbial ecology in organic systems (University of Florida) — _Reach / review_ · Southeast & Appalachia · deadline: Contact the lead first (no fixed deadline posted)
-- Biological Science Technician (Wildlife) (GS-6, announcement 896719400) — Animal and Plant Health Inspection Service, Elkins, WV (six WV sites plus Robbins, TN) — _Good_ · Southeast & Appalachia · deadline: December 23, 2026
-- Biological Science Technician (Wildlife) (GS-6, announcement 896958000) — Animal and Plant Health Inspection Service, Fort Collins, CO — _Good_ · Mountain West · deadline: December 23, 2026
-- Biological Science Technician (Plants) (Seasonal) (GS-5, announcement 896985900) — Department of the Interior Headquarters, Washington, DC — _Strong_ · Northeast · deadline: December 29, 2026
-- Biological Science Technician (GS-7, announcement 896986300) — Animal and Plant Health Inspection Service, Raleigh, NC — _Good_ · Southeast & Appalachia · deadline: December 23, 2026
-- Biological Science Technician (Fish) (GS-5, announcement 897205200) — U.S. Fish and Wildlife Service, Whiteriver, AZ — _Good_ · Southwest · deadline: December 31, 2026
-- Biological Science Tech (Wildlife) (GS-7, announcement 897543600) — U.S. Fish and Wildlife Service, Yuma, AZ — _Strong_ · Southwest · deadline: January 5, 2027
-- Rangeland Management Specialist (GS-7-11, announcement 897229600) — Bureau of Land Management, Safford, AZ — _Strong_ · Southwest · deadline: January 19, 2027
-- Hydrologic Technician (GS-7, announcement 896960300) — Geological Survey, Pennsylvania (Ambler, Bridgeville, Fairview or Williamsport) — _Excellent_ · Northeast · deadline: December 30, 2026
-- Hydrologic Technician (Seasonal) (GS-6-7, announcement 897442300) — National Park Service, Gunnison, CO — _Strong_ · Mountain West · deadline: December 28, 2026
-- Wildlife Resources Specialist 1/2 — West Virginia Division of Natural Resources, Cabell County, WV — _Good_ · Southeast & Appalachia · deadline: Rolling / open until filled
-- Wildlife Biologist I — South Carolina Department of Natural Resources, Charleston County, SC — _Strong_ · Southeast & Appalachia · deadline: December 30, 2026
-- Fisheries Tech II — South Carolina Department of Natural Resources, York County, SC — _Good_ · Southeast & Appalachia · deadline: December 30, 2026
-- Wildlife Biologist Intern — Louisiana Department of Wildlife and Fisheries, Statewide, LA — _Good_ · Southeast & Appalachia · deadline: Rolling / open until filled
-- Environmental Inspector-In-Training — West Virginia Department of Environmental Protection, Logan County, WV — _Strong_ · Southeast & Appalachia · deadline: Rolling / open until filled
-- Fisheries Research Technician — Clemson University, Pickens County, SC — _Good_ · Southeast & Appalachia · deadline: Rolling / open until filled
-- FIA Forester I — South Carolina Forestry Commission, Horry County, SC — _Good_ · Southeast & Appalachia · deadline: Rolling / open until filled
-- Pinyon Jay and Black Rosy-Finch Survey Technician — Wyoming Game and Fish Department, Lander, WY — _Good_ · Mountain West · deadline: Rolling / open until filled
-- Fish Hatchery Technician — Wyoming Game and Fish Department, Statewide, WY — _Good_ · Mountain West · deadline: Rolling / open until filled
-- Habitat & Access/Access Yes Technician — Wyoming Game and Fish Department, Sheridan, WY — _Good_ · Mountain West · deadline: Rolling / open until filled
-- Geoscience Trainee — Department of Environmental Protection, Luzerne County, PA — _Reach / review_ · Northeast · deadline: December 31, 2026
-- Forest Technician - Moshannon Forest District — Department of Conservation & Natural Resources, Clearfield County, PA — _Good_ · Northeast · deadline: December 24, 2026
-- Cave and Karst Assistant (20 Weeks, longer term) - AmeriCorps — National Park Service / Scientists in Parks (Conservation Legacy), Great Basin National Park, NV — _Good_ · Mountain West · deadline: January 17, 2027
-- Summer Tidal Wetland Restoration Steward — Kennebec Estuary Land Trust, Bath, ME — _Excellent_ · Northeast · deadline: January 31, 2027
-- Seasonal Land Steward — Blue Hill Heritage Trust, Blue Hill, ME — _Good_ · Northeast · deadline: February 14, 2027
-- Fisheries Biologist — Sturgeon Crew Leader (Hourly) — _Good_ · Midwest & Great Plains · deadline: January 8, 2027
-- Resource Science Aide — Bat Acoustic and Telemetry (Hourly) — _Strong_ · Midwest & Great Plains · deadline: January 15, 2027
-- Seasonal Natural Resources Worker — CFM & Property Interns — _Good_ · Midwest & Great Plains · deadline: Rolling / open until filled
-- Environmental Manager — INDOT Seymour District — _Good_ · Midwest & Great Plains · deadline: Rolling / open until filled
-- Life Sciences Career Trainee — Illinois EPA — _Excellent_ · Midwest & Great Plains · deadline: January 4, 2027
-- Environmental Protection Specialist I — Illinois Environmental Protection Agency, Des Plaines, IL — _Strong_ · Midwest & Great Plains · deadline: December 29, 2026
-- GIS Specialist 1 - Sage Grouse Habitat Conservation Program — Montana Department of Natural Resources and Conservation, Helena, MT — _Excellent_ · Mountain West · deadline: January 17, 2027
-- Fish Tech 4 - Libby — Montana Fish, Wildlife & Parks, Libby, MT — _Good_ · Mountain West · deadline: January 17, 2027
-- Fish Hatchery Biological Aide — Idaho Department of Fish and Game, Filer, ID — _Good_ · Mountain West · deadline: Rolling / open until filled
-- Watershed & Restoration Monitoring Technician (River Corps AmeriCorps) — River Science / Grand County Water Information Network, Grand Lake, CO — _Excellent_ · Mountain West · deadline: January 4, 2027
-- Native Seed Technician (16 positions, DOI lands) — The Great Basin Institute, Reno, NV — _Strong_ · Mountain West · deadline: Rolling / open until filled
-- Wildlife Technician — Little River Band of Ottawa Indians, Manistee, MI — _Strong_ · Midwest & Great Plains · deadline: January 4, 2027
-- Resource Management Technician (Hourly) — Clinton — _Good_ · Midwest & Great Plains · deadline: December 28, 2026
-- Resource Management Technician (Hourly) — J.N. Kearn Memorial Wildlife Area (2 positions) — _Good_ · Midwest & Great Plains · deadline: December 28, 2026
-- Resource Management Technician (Hourly) — Warsaw — _Good_ · Midwest & Great Plains · deadline: December 28, 2026
-- Fisheries Technician I (Hourly) — Roaring River Hatchery — _Good_ · Midwest & Great Plains · deadline: January 8, 2027
-- Bat Survey Science Aide (Hourly) — Missouri Department of Conservation, Columbia, MO — _Strong_ · Midwest & Great Plains · deadline: January 15, 2027
-- Environmental Quality Analyst 9-P11 — Water Resources, Jackson District (2 vacancies) — _Strong_ · Midwest & Great Plains · deadline: January 10, 2027
-- Environmental Quality Analyst 9-P11/12 — Kalamazoo District (Materials Management) — _Strong_ · Midwest & Great Plains · deadline: December 28, 2026
-- Environmental Quality Analyst 9-P11/12 — Coastal Management Program — _Strong_ · Midwest & Great Plains · deadline: December 23, 2026
-- Environmental Quality Analyst 9-P11 — Water Quality Enforcement Unit — _Strong_ · Midwest & Great Plains · deadline: December 29, 2026
-- Natural Resources Analyst - Title V Air Permit Writer — Wyoming Department of Environmental Quality, Cheyenne, WY — _Reach / review_ · Mountain West · deadline: Rolling / open until filled
-- Fishery Technician (5-month) - Clearwater Region — Idaho Department of Fish and Game, Lewiston, ID — _Good_ · Mountain West · deadline: January 20, 2027
-- Fishery Technician (8-month, benefited) - Clearwater Region — Idaho Department of Fish and Game, Lewiston, ID — _Good_ · Mountain West · deadline: January 20, 2027
-- Fisheries Technician - Rotary Screw Trap Tender (2 positions) — Idaho Department of Fish and Game, Stanley, ID — _Good_ · Mountain West · deadline: January 15, 2027
-- Fisheries Technician - Screw Trap / Hatchery Technician (3 positions) — Idaho Department of Fish and Game, Nampa, ID — _Good_ · Mountain West · deadline: January 15, 2027
-- Fisheries Technician - Assistant Snorkel Crew Leader — Idaho Department of Fish and Game, Nampa, ID — _Good_ · Mountain West · deadline: January 15, 2027
-- Fisheries Biological Aide - Snorkel Crew (4 positions) — Idaho Department of Fish and Game, Nampa, ID — _Good_ · Mountain West · deadline: January 15, 2027
-- Fisheries Technician - Henrys Fork (5 months) — Idaho Department of Fish and Game, Idaho Falls, ID — _Good_ · Mountain West · deadline: February 28, 2027
-- Fishery Technician - Potlatch River Steelhead M&E (2 positions) — Idaho Department of Fish and Game, Lewiston, ID — _Good_ · Mountain West · deadline: February 28, 2027
-- Wildlife Technician (benefited) - Upper Snake Region — Idaho Department of Fish and Game, Idaho Falls, ID — _Good_ · Mountain West · deadline: December 23, 2026
+**Added 23 new** opportunities:
+- Radiation Protection Specialist I (EHM I), Bureau of Land and Waste Management — South Carolina Department of Environmental Services, Columbia, SC — _Reach / review_ · Southeast & Appalachia · deadline: December 27, 2026
+- Compliance Specialist (EHM II), Bureau of Air Quality — South Carolina Department of Environmental Services, Columbia, SC — _Good_ · Southeast & Appalachia · deadline: January 3, 2027
+- Midlands Lead Risk Assessor (Environmental Health Manager II) — South Carolina Department of Public Health, Lexington, SC — _Reach / review_ · Southeast & Appalachia · deadline: January 14, 2027
+- Sanitarian 1 (entry-level environmental health) — Berkeley-Morgan County Health Department, Martinsburg, WV — _Good_ · Southeast & Appalachia · deadline: December 27, 2026
+- Biologist 1-3, Oil Spill and Wildlife Response (Lafayette) — Louisiana Department of Wildlife and Fisheries, Lafayette, LA — _Strong_ · Southeast & Appalachia · deadline: December 31, 2026
+- Biologist 1-3, Rockefeller Wildlife Refuge — Louisiana Department of Wildlife and Fisheries, Cameron Parish, LA — _Excellent_ · Southeast & Appalachia · deadline: January 6, 2027
+- Environmental Health Scientist 1-2 / Coordinator (Occupational Heat Illness Prevention) — Louisiana Department of Health, Office of Public Health, New Orleans, LA — _Reach / review_ · Southeast & Appalachia · deadline: December 25, 2026
+- Geographic Information Systems (GIS) Technician (21070) — Alabama Law Enforcement Agency, Montgomery, AL — _Strong_ · Southeast & Appalachia · deadline: December 30, 2026
+- Conservation Biologist I, Helene Restoration Division — North Carolina Wildlife Resources Commission, Buncombe County, NC — _Excellent_ · Southeast & Appalachia · deadline: January 6, 2027
+- Environmental Specialist II, Water Quality Regional Operations — North Carolina Department of Environmental Quality, Division of Water Resources, Buncombe County, NC — _Excellent_ · Southeast & Appalachia · deadline: January 5, 2027
+- Microbiology Laboratory Specialist, Shellfish Sanitation and Recreational Water Quality — North Carolina DEQ, Division of Marine Fisheries, Morehead City, NC — _Good_ · Southeast & Appalachia · deadline: December 30, 2026
+- Environmental Technician II (underground storage tank incident response) — North Carolina Department of Environmental Quality, Raleigh, NC — _Strong_ · Southeast & Appalachia · deadline: December 23, 2026
+- Forestry Technician I, Assistant County Ranger — North Carolina Forest Service, Hertford County, NC — _Good_ · Southeast & Appalachia · deadline: January 5, 2027
+- Park Ranger I (DPR65044375) — North Carolina Division of Parks and Recreation, Robeson County, NC — _Reach / review_ · Southeast & Appalachia · deadline: December 30, 2026
+- District Wildlife Biologist (Southeast Virginia district) — Virginia Department of Wildlife Resources, Chesapeake, VA — _Reach / review_ · Southeast & Appalachia · deadline: January 4, 2027
+- Water Monitoring Specialist (NRO, P4439) — Virginia Department of Environmental Quality, Woodbridge, VA — _Excellent_ · Southeast & Appalachia · deadline: December 30, 2026
+- Groundwater Data Coordinator (CO, P4695) — Virginia Department of Environmental Quality, Richmond, VA — _Excellent_ · Southeast & Appalachia · deadline: December 30, 2026
+- Environmental Health Specialist I/II (Rappahannock) — Virginia Department of Health, Stafford, VA — _Good_ · Southeast & Appalachia · deadline: January 3, 2027
+- Environmental Health Specialist I/II (Crater Health District) — Virginia Department of Health, Petersburg, VA — _Good_ · Southeast & Appalachia · deadline: December 31, 2026
+- Environmental Health Specialist I / II (four openings) — Alexandria Health Department (Virginia Department of Health), Alexandria, VA — _Good_ · Southeast & Appalachia · deadline: December 28, 2026
+- Environmental Health Associate (Three Rivers Health District) — Virginia Department of Health, Warsaw, VA — _Good_ · Southeast & Appalachia · deadline: December 31, 2026
+- Ranger Conservation Corps Intern, Virginia State Parks (summer 2027) — Virginia Department of Conservation and Recreation, Virginia (statewide state parks), VA — _Strong_ · Southeast & Appalachia · deadline: January 3, 2027
+- Golden-winged Warbler Field Technician (3 positions) — Virginia Commonwealth University, Bulluck Lab, Virginia Highlands, VA — _Strong_ · Southeast & Appalachia · deadline: Rolling / open until filled
 
 **⚠ Review these (reach / weak fit — your call whether to keep):**
-- Paleontology Assistant (26 Weeks) - AmeriCorps — National Park Service / Scientists in Parks (Conservation Legacy), Florissant Fossil Beds National Monument, CO — _Reach / review_ · Mountain West · deadline: January 17, 2027
-- Pollinator Science Member, Tennessee NWR Complex — US Fish and Wildlife Service / American Conservation Experience, Springville, TN — _Reach / review_ · Southeast & Appalachia · deadline: Rolling / open until filled
-- Conservation Crew Member, 6-Month Chainsaw Position (ACE Utah) — American Conservation Experience, Hurricane, UT — _Reach / review_ · Mountain West · deadline: Rolling / open until filled
-- Biologist (Temporary), Terrestrial Wildlife Branch — National Park Service, Yosemite National Park, Yosemite National Park, CA — _Reach / review_ · West Coast / Pacific · deadline: January 5, 2027
-- Wildlife Biologist (Term) — National Park Service, Yosemite National Park, Yosemite National Park, CA — _Reach / review_ · West Coast / Pacific · deadline: December 28, 2026
-- Geographic Information Specialist (Temporary), Joshua Tree — National Park Service, Twentynine Palms, CA — _Reach / review_ · West Coast / Pacific · deadline: December 28, 2026
-- Funded MSc/PhD — greenhouse gas exchange in marsh wetlands and restored peatlands (AER Lab, Queen's) — _Reach / review_ · Ontario · deadline: Contact the lead first (no fixed deadline posted)
-- PhD (BS or MS) — sheepshead movement ecology with acoustic telemetry (Baker Lab) — _Reach / review_ · Southeast & Appalachia · deadline: January 15, 2027
-- Funded PhD (BS with research experience) — fire, soils and isotope biogeochemistry (TCU) — _Reach / review_ · Southwest · deadline: January 31, 2027
-- PhD (exceptional BS considered) — black bear movement and road ecology (Buchholtz Lab, Clemson) — _Reach / review_ · Southeast & Appalachia · deadline: January 8, 2027
-- PhD (BS with strong record) — soil health and soil microbial ecology in organic systems (University of Florida) — _Reach / review_ · Southeast & Appalachia · deadline: Contact the lead first (no fixed deadline posted)
-- Geoscience Trainee — Department of Environmental Protection, Luzerne County, PA — _Reach / review_ · Northeast · deadline: December 31, 2026
-- Natural Resources Analyst - Title V Air Permit Writer — Wyoming Department of Environmental Quality, Cheyenne, WY — _Reach / review_ · Mountain West · deadline: Rolling / open until filled
+- Radiation Protection Specialist I (EHM I), Bureau of Land and Waste Management — South Carolina Department of Environmental Services, Columbia, SC — _Reach / review_ · Southeast & Appalachia · deadline: December 27, 2026
+- Midlands Lead Risk Assessor (Environmental Health Manager II) — South Carolina Department of Public Health, Lexington, SC — _Reach / review_ · Southeast & Appalachia · deadline: January 14, 2027
+- Environmental Health Scientist 1-2 / Coordinator (Occupational Heat Illness Prevention) — Louisiana Department of Health, Office of Public Health, New Orleans, LA — _Reach / review_ · Southeast & Appalachia · deadline: December 25, 2026
+- Park Ranger I (DPR65044375) — North Carolina Division of Parks and Recreation, Robeson County, NC — _Reach / review_ · Southeast & Appalachia · deadline: December 30, 2026
+- District Wildlife Biologist (Southeast Virginia district) — Virginia Department of Wildlife Resources, Chesapeake, VA — _Reach / review_ · Southeast & Appalachia · deadline: January 4, 2027
 
-**Updated 1** (deadline / status / description changed):
-- Maajii-akii-Gikenjigewin Field Crew Member — Conservation Corps Minnesota and Iowa, Cloquet, MN — _Good_ · Midwest & Great Plains · deadline: December 27, 2026
+**Updated 0** (deadline / status / description changed).
 
-**Total opportunities:** 4164  ·  next-cycle: 827  ·  expired (one-time, no future cycle): 1634
+**Total opportunities:** 4185  ·  next-cycle: 827  ·  expired (one-time, no future cycle): 1634
 Triage: passed-but-recurring → `cycle:"next"`; one-time/discontinued → `expired:true`. Passed/expired are hidden on the site by default (toggle to show); never deleted, never moved to the personal Archive. Fit tiers: _Excellent_ / _Strong_ / _Good_ / _Reach / review_ (set via each entry's badge). The Browse pages render from this data automatically — no HTML edits. Nothing is live until this PR is merged.
