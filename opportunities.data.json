@@ -177570,5 +177570,552 @@
     ],
     "housing_provided": false,
     "relocation": "local"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southwest",
+    "id": "item-4392",
+    "title": "Natural Resources Technician (Education & Outreach, Temporary) — Travis County Natural Resources, Balcones Canyonlands Preserve, Austin, TX",
+    "org": "Travis County Natural Resources, Balcones Canyonlands Preserve · Austin, TX",
+    "location": "Austin, TX",
+    "deadline": "January 15, 2027",
+    "deadline_date": "2027-01-15",
+    "badge": "Good fit",
+    "url": "https://www.governmentjobs.com/careers/traviscounty/jobs/5576932/natural-resources-tech-bcp-education-outreach-temporary",
+    "metaLine": "Austin, TX · career · $24 per hour · by Jan 15",
+    "body": "School programs, guided hikes, volunteer events plus restoration and biological surveys. Six-month term; bachelor's listed, no experience required; no housing or relocation help. Published pay: $24 per hour. Start: Late February 2027. Apply by January 15, 2027.",
+    "desc": "Entry-level preserve work with some survey duties.",
+    "pills": [
+      "TX",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$24 per hour",
+    "start": "Late February 2027",
+    "url_label": "Natural Resources Technician (Education & Outreach, Temporary) — Travis County Natural Resources, Balcones Canyonlands Preserve, Austin, TX",
+    "links": [
+      {
+        "href": "https://www.governmentjobs.com/careers/traviscounty/jobs/5576932/natural-resources-tech-bcp-education-outreach-temporary",
+        "label": "🔗 Natural Resources Technician (Education & Outreach, Temporary) — Travis County Natural Resources, Balcones Canyonlands Preserve, Austin, TX"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "unknown"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southwest",
+    "id": "item-4393",
+    "title": "Environmental Technician — City of Mesa, Mesa, AZ",
+    "org": "City of Mesa · Mesa, AZ",
+    "location": "Mesa, AZ",
+    "deadline": "December 24, 2026",
+    "deadline_date": "2026-12-24",
+    "badge": "Strong fit",
+    "url": "https://www.governmentjobs.com/careers/mesaaz/jobs/5558578/environmental-technician",
+    "metaLine": "Mesa, AZ · career · $66,210.77-$92,983.49 per year · by Dec 24",
+    "body": "Municipal environmental compliance role; requires a bachelor's in environmental science or related field and 1-3 years of field or compliance experience. Closes December 24; housing not offered. Published pay: $66,210.77-$92,983.49 per year. Apply by December 24, 2026.",
+    "desc": "Well-paid BS-level environmental compliance job; apply immediately.",
+    "pills": [
+      "AZ",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$66,210.77-$92,983.49 per year",
+    "url_label": "Environmental Technician — City of Mesa, Mesa, AZ",
+    "links": [
+      {
+        "href": "https://www.governmentjobs.com/careers/mesaaz/jobs/5558578/environmental-technician",
+        "label": "🔗 Environmental Technician — City of Mesa, Mesa, AZ"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "unknown"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southwest",
+    "id": "item-4394",
+    "title": "Environmental Response Specialist — Harris County Pollution Control Services, Houston, TX",
+    "org": "Harris County Pollution Control Services · Houston, TX",
+    "location": "Houston, TX",
+    "deadline": "January 31, 2027",
+    "deadline_date": "2027-01-31",
+    "badge": "Reach",
+    "url": "https://www.governmentjobs.com/careers/harriscountytx/jobs/5538091/environmental-response-specialist",
+    "metaLine": "Houston, TX · career · $20.00 per hour (posting salary  · by Jan 31",
+    "body": "Responds to spills and emission events, does air monitoring and complaint inspections, with on-call rotation. Requires a bachelor's in environmental science or related field plus 2 years of related experience; max 150 applicants. Published pay: $20.00 per hour (posting salary field). Apply by January 31, 2027.",
+    "desc": "Environmental investigation role for her degree if her AmeriCorps and field time meet the 2 years.",
+    "pills": [
+      "TX",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$20.00 per hour (posting salary field)",
+    "url_label": "Environmental Response Specialist — Harris County Pollution Control Services, Houston, TX",
+    "links": [
+      {
+        "href": "https://www.governmentjobs.com/careers/harriscountytx/jobs/5538091/environmental-response-specialist",
+        "label": "🔗 Environmental Response Specialist — Harris County Pollution Control Services, Houston, TX"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "unknown"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southwest",
+    "id": "item-4395",
+    "title": "Water Quality Inspector - Watershed Protection — Harris County Engineering Department, Houston, TX",
+    "org": "Harris County Engineering Department · Houston, TX",
+    "location": "Houston, TX",
+    "deadline": "December 28, 2026",
+    "deadline_date": "2026-12-28",
+    "badge": "Good fit",
+    "url": "https://www.governmentjobs.com/careers/harriscountytx/jobs/5369941/water-quality-inspector-watershed-protection",
+    "metaLine": "Houston, TX · career · by Dec 28",
+    "body": "Inspects on-site sewage facilities and construction sites for stormwater and wastewater compliance. High school minimum (bachelor's in natural science preferred); must become a state Designated Representative within 6 months. Pay/stipend not published on the posting. Apply by December 28, 2026.",
+    "desc": "Accessible entry into county water-quality enforcement.",
+    "pills": [
+      "TX",
+      "career"
+    ],
+    "employer_type": "government",
+    "url_label": "Water Quality Inspector - Watershed Protection — Harris County Engineering Department, Houston, TX",
+    "links": [
+      {
+        "href": "https://www.governmentjobs.com/careers/harriscountytx/jobs/5369941/water-quality-inspector-watershed-protection",
+        "label": "🔗 Water Quality Inspector - Watershed Protection — Harris County Engineering Department, Houston, TX"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "unknown"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southwest",
+    "id": "item-4396",
+    "title": "GIS Technician — City of College Station, College Station, TX",
+    "org": "City of College Station · College Station, TX",
+    "location": "College Station, TX",
+    "deadline": "February 5, 2027",
+    "deadline_date": "2027-02-05",
+    "badge": "Strong fit",
+    "url": "https://www.governmentjobs.com/careers/cstx/jobs/5565641/gis-technician",
+    "metaLine": "College Station, TX · career · $21.75 per hour · by Feb 5",
+    "body": "Maintains geodatabases, produces maps and analyses for planning services. Associate degree in geography or equivalent required, bachelor's preferred; position is not benefits-eligible; open until filled or closing date. Published pay: $21.75 per hour. Apply by February 5, 2027.",
+    "desc": "Entry GIS job that builds remote-sensing and mapping experience.",
+    "pills": [
+      "TX",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$21.75 per hour",
+    "url_label": "GIS Technician — City of College Station, College Station, TX",
+    "links": [
+      {
+        "href": "https://www.governmentjobs.com/careers/cstx/jobs/5565641/gis-technician",
+        "label": "🔗 GIS Technician — City of College Station, College Station, TX"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "unknown"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southwest",
+    "id": "item-4397",
+    "title": "Park Ranger Senior - Slide Rock water testing lead — Arizona State Parks and Trails, Sedona, AZ",
+    "org": "Arizona State Parks and Trails · Sedona, AZ",
+    "location": "Sedona, AZ",
+    "deadline": "December 28, 2026",
+    "deadline_date": "2026-12-28",
+    "badge": "Strong fit",
+    "url": "https://www.azstatejobs.gov/jobs/park-ranger-senior-sedona-arizona-united-states",
+    "metaLine": "Sedona, AZ · career · $20.00-$22.00 per hour · by Dec 28",
+    "body": "Potable water operator, Oak Creek surface-water testing lead and lab QA/QC, plus ranger duties. A biology or natural resources bachelor's is a selective preference; must obtain water operator certification. Housing not available. Published pay: $20.00-$22.00 per hour. Apply by December 28, 2026.",
+    "desc": "Recreational water-quality sampling suits her water-quality focus.",
+    "pills": [
+      "AZ",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$20.00-$22.00 per hour",
+    "url_label": "Park Ranger Senior - Slide Rock water testing lead — Arizona State Parks and Trails, Sedona, AZ",
+    "links": [
+      {
+        "href": "https://www.azstatejobs.gov/jobs/park-ranger-senior-sedona-arizona-united-states",
+        "label": "🔗 Park Ranger Senior - Slide Rock water testing lead — Arizona State Parks and Trails, Sedona, AZ"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "unknown"
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Southwest",
+    "id": "item-4398",
+    "title": "AZCC 2027 Spring Flagstaff Crew Leader — Arizona Conservation Corps (Conservation Legacy), Flagstaff, AZ",
+    "org": "Arizona Conservation Corps (Conservation Legacy) · Flagstaff, AZ",
+    "location": "Flagstaff, AZ",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://secure8.entertimeonline.com/ta/conservationlegacy.careers?ShowJob=755518788",
+    "metaLine": "Flagstaff, AZ · service · $925-$1,125 per week ($750 per w · rolling",
+    "body": "Leads a camping conservation crew on trails, habitat, fuels and invasive plant projects, March 15 - August 10, 2027. Ages 18-30. No housing provided. Published pay: $925-$1,125 per week ($750 per week during training). Start: March 15, 2027. Deadline: Rolling / open until filled.",
+    "desc": "Crew leadership step for an NCCC alumna.",
+    "pills": [
+      "AZ",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$925-$1,125 per week ($750 per week during training)",
+    "start": "March 15, 2027",
+    "url_label": "AZCC 2027 Spring Flagstaff Crew Leader — Arizona Conservation Corps (Conservation Legacy), Flagstaff, AZ",
+    "links": [
+      {
+        "href": "https://secure8.entertimeonline.com/ta/conservationlegacy.careers?ShowJob=755518788",
+        "label": "🔗 AZCC 2027 Spring Flagstaff Crew Leader — Arizona Conservation Corps (Conservation Legacy), Flagstaff, AZ"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "lead"
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Southwest",
+    "id": "item-4399",
+    "title": "AZCC 2027 Spring Flagstaff Roving Team Leader (AmeriCorps) — Arizona Conservation Corps (Conservation Legacy), Flagstaff, AZ",
+    "org": "Arizona Conservation Corps (Conservation Legacy) · Flagstaff, AZ",
+    "location": "Flagstaff, AZ",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://secure8.entertimeonline.com/ta/conservationlegacy.careers?ShowJob=755518787",
+    "metaLine": "Flagstaff, AZ · service · $600 per week living allowance p · rolling",
+    "body": "675-hour AmeriCorps leadership term on public-land conservation projects, March 15 - August 13, 2027. Ages 18-30. No housing provided. Published pay: $600 per week living allowance plus $300 per week additional benefit; $2,817.14 education award. Start: March 15, 2027. Deadline: Rolling / open until filled.",
+    "desc": "Leadership term building on NCCC service.",
+    "pills": [
+      "AZ",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$600 per week living allowance plus $300 per week additional benefit; $2,817.14 education award",
+    "start": "March 15, 2027",
+    "url_label": "AZCC 2027 Spring Flagstaff Roving Team Leader (AmeriCorps) — Arizona Conservation Corps (Conservation Legacy), Flagstaff, AZ",
+    "links": [
+      {
+        "href": "https://secure8.entertimeonline.com/ta/conservationlegacy.careers?ShowJob=755518787",
+        "label": "🔗 AZCC 2027 Spring Flagstaff Roving Team Leader (AmeriCorps) — Arizona Conservation Corps (Conservation Legacy), Flagstaff, AZ"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "lead"
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Southwest",
+    "id": "item-4400",
+    "title": "AZCC 2027 Spring Flagstaff Assistant Crew Leader (AmeriCorps) — Arizona Conservation Corps (Conservation Legacy), Flagstaff, AZ",
+    "org": "Arizona Conservation Corps (Conservation Legacy) · Flagstaff, AZ",
+    "location": "Flagstaff, AZ",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://secure8.entertimeonline.com/ta/conservationlegacy.careers?ShowJob=755518786",
+    "metaLine": "Flagstaff, AZ · service · $480 per week living allowance p · rolling",
+    "body": "675-hour AmeriCorps crew assistant-leader term on habitat, fuels, trail and invasive projects, March 15 - August 13, 2027. Ages 18-30. No housing provided. Published pay: $480 per week living allowance plus $195 per week additional benefit; $2,817.14 education award. Start: March 15, 2027. Deadline: Rolling / open until filled.",
+    "desc": "Entry leadership on a conservation crew.",
+    "pills": [
+      "AZ",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$480 per week living allowance plus $195 per week additional benefit; $2,817.14 education award",
+    "start": "March 15, 2027",
+    "url_label": "AZCC 2027 Spring Flagstaff Assistant Crew Leader (AmeriCorps) — Arizona Conservation Corps (Conservation Legacy), Flagstaff, AZ",
+    "links": [
+      {
+        "href": "https://secure8.entertimeonline.com/ta/conservationlegacy.careers?ShowJob=755518786",
+        "label": "🔗 AZCC 2027 Spring Flagstaff Assistant Crew Leader (AmeriCorps) — Arizona Conservation Corps (Conservation Legacy), Flagstaff, AZ"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "lead"
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Southwest",
+    "id": "item-4401",
+    "title": "Recreation Technician Crewmember (AmeriCorps, 2 openings) - Tonto National Forest — Arizona Conservation Corps (Conservation Legacy), Roosevelt, AZ",
+    "org": "Arizona Conservation Corps (Conservation Legacy) · Roosevelt, AZ",
+    "location": "Roosevelt, AZ",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://secure8.entertimeonline.com/ta/conservationlegacy.careers?ShowJob=738772160",
+    "metaLine": "Roosevelt, AZ · service · $480 per week living allowance p · rolling",
+    "body": "900-hour recreation-site service term on the Tonto Basin Ranger District, February 8 - July 30, 2027. Public Lands Corps certificate limited to ages 18-30. Forest Service housing may be provided at no cost. Published pay: $480 per week living allowance plus $180 per week additional benefit; $3,697.50 education award. Start: February 8, 2027. Deadline: Rolling / open until filled.",
+    "desc": "National Forest service experience with possible free housing.",
+    "pills": [
+      "AZ",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$480 per week living allowance plus $180 per week additional benefit; $3,697.50 education award",
+    "start": "February 8, 2027",
+    "url_label": "Recreation Technician Crewmember (AmeriCorps, 2 openings) - Tonto National Forest — Arizona Conservation Corps (Conservation Legacy), Roosevelt, AZ",
+    "links": [
+      {
+        "href": "https://secure8.entertimeonline.com/ta/conservationlegacy.careers?ShowJob=738772160",
+        "label": "🔗 Recreation Technician Crewmember (AmeriCorps, 2 openings) - Tonto National Forest — Arizona Conservation Corps (Conservation Legacy), Roosevelt, AZ"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "lead"
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Southwest",
+    "id": "item-4402",
+    "title": "Fisheries Technician (AmeriCorps) - Grand Canyon National Park — Conservation Legacy Stewards Individual Placements, Flagstaff, AZ",
+    "org": "Conservation Legacy Stewards Individual Placements · Flagstaff, AZ",
+    "location": "Flagstaff, AZ",
+    "deadline": "Rolling / open until filled",
+    "badge": "Reach",
+    "url": "https://secure8.entertimeonline.com/ta/conservationlegacy.careers?ShowJob=738771456",
+    "metaLine": "Flagstaff, AZ · service · $600 per week living allowance p · rolling",
+    "body": "900-hour placement with the park fisheries program, March 1 - August 27, 2027, hosted under the WaterCorps program that targets tribal members (check eligibility priority). No government housing. Published pay: $600 per week living allowance plus $120 per week additional benefit; $3,697 education award. Start: March 1, 2027. Deadline: Rolling / open until filled.",
+    "desc": "Native fish and water-resource monitoring with NPS.",
+    "pills": [
+      "AZ",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$600 per week living allowance plus $120 per week additional benefit; $3,697 education award",
+    "start": "March 1, 2027",
+    "url_label": "Fisheries Technician (AmeriCorps) - Grand Canyon National Park — Conservation Legacy Stewards Individual Placements, Flagstaff, AZ",
+    "links": [
+      {
+        "href": "https://secure8.entertimeonline.com/ta/conservationlegacy.careers?ShowJob=738771456",
+        "label": "🔗 Fisheries Technician (AmeriCorps) - Grand Canyon National Park — Conservation Legacy Stewards Individual Placements, Flagstaff, AZ"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "lead"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Southwest",
+    "id": "item-4403",
+    "title": "2027 Conservation Crew Supervisor — Rocky Mountain Youth Corps, Taos, NM",
+    "org": "Rocky Mountain Youth Corps · Taos, NM",
+    "location": "Taos, NM",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a01c3d71-4d0d-46a0-8a8f-3d500fa70bbe&ccId=19000101_000001&lang=en_US&jobId=567295",
+    "metaLine": "Taos, NM · career · $19.50-$20 per hour · rolling",
+    "body": "Seasonal staff lead for a conservation crew (trails, fuels, invasives, habitat restoration), February 1 - November 12, 2027, with health and dental. Staff minimum age 21; housing not offered in posting. Published pay: $19.50-$20 per hour. Start: February 1, 2027. Deadline: Rolling / open until filled.",
+    "desc": "Paid benefited crew-lead job suited to an AmeriCorps alumna.",
+    "pills": [
+      "NM",
+      "career"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$19.50-$20 per hour",
+    "start": "February 1, 2027",
+    "url_label": "2027 Conservation Crew Supervisor — Rocky Mountain Youth Corps, Taos, NM",
+    "links": [
+      {
+        "href": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a01c3d71-4d0d-46a0-8a8f-3d500fa70bbe&ccId=19000101_000001&lang=en_US&jobId=567295",
+        "label": "🔗 2027 Conservation Crew Supervisor — Rocky Mountain Youth Corps, Taos, NM"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "lead"
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Southwest",
+    "id": "item-4404",
+    "title": "Lands, Minerals and Special Uses Individual Placement - Santa Fe National Forest — Rocky Mountain Youth Corps, Santa Fe National Forest, NM",
+    "org": "Rocky Mountain Youth Corps · Santa Fe National Forest, NM",
+    "location": "Santa Fe National Forest, NM",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a01c3d71-4d0d-46a0-8a8f-3d500fa70bbe&ccId=19000101_000001&lang=en_US&jobId=572140",
+    "metaLine": "Santa Fe National Forest, NM · service · $24.44 per hour · rolling",
+    "body": "One-year placement doing permit and land-status records, database management, field verification and post-fire/flood recovery coordination; mostly office with some field work. Ages 18-30 at start date; housing not offered in posting. Published pay: $24.44 per hour. Start: January 2027. Deadline: Rolling / open until filled.",
+    "desc": "Forest Service experience with data management and post-disaster recovery work.",
+    "pills": [
+      "NM",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$24.44 per hour",
+    "start": "January 2027",
+    "url_label": "Lands, Minerals and Special Uses Individual Placement - Santa Fe National Forest — Rocky Mountain Youth Corps, Santa Fe National Forest, NM",
+    "links": [
+      {
+        "href": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a01c3d71-4d0d-46a0-8a8f-3d500fa70bbe&ccId=19000101_000001&lang=en_US&jobId=572140",
+        "label": "🔗 Lands, Minerals and Special Uses Individual Placement - Santa Fe National Forest — Rocky Mountain Youth Corps, Santa Fe National Forest, NM"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "lead"
+  },
+  {
+    "type": "Internship",
+    "cat": "Internships",
+    "src": "erin_internships.html",
+    "src_label": "Internships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southwest",
+    "id": "item-4405",
+    "title": "Biology Internship - coastal bird monitoring (summer 2027) — Gulf Coast Bird Observatory, Lake Jackson, TX",
+    "org": "Gulf Coast Bird Observatory · Lake Jackson, TX",
+    "location": "Lake Jackson, TX",
+    "deadline": "March 1, 2027",
+    "deadline_date": "2027-03-01",
+    "badge": "Strong fit",
+    "url": "https://www.gcbo.org/connect/jobs-internships-research/",
+    "metaLine": "Lake Jackson, TX · internship · $200 per week stipend · by Mar 1",
+    "body": "Monitoring and banding beach-nesting birds by boat and on foot plus office data entry, mid-May to mid-August (deadline March 1). Open to recent college graduates; onsite housing provided. Published pay: $200 per week stipend. Start: Mid-May 2027. Apply by March 1, 2027.",
+    "desc": "Housed coastal field monitoring at a non-profit observatory.",
+    "pills": [
+      "TX",
+      "internship"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$200 per week stipend",
+    "start": "Mid-May 2027",
+    "url_label": "Biology Internship - coastal bird monitoring (summer 2027) — Gulf Coast Bird Observatory, Lake Jackson, TX",
+    "links": [
+      {
+        "href": "https://www.gcbo.org/connect/jobs-internships-research/",
+        "label": "🔗 Biology Internship - coastal bird monitoring (summer 2027) — Gulf Coast Bird Observatory, Lake Jackson, TX"
+      }
+    ],
+    "housing_provided": true,
+    "relocation": "housed"
   }
 ]
