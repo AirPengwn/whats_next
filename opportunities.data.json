@@ -172499,5 +172499,2569 @@
     "housing_provided": true,
     "relocation": "local",
     "benefits": "Housing provided (per the posting)"
+  },
+  {
+    "type": "Internship",
+    "cat": "Internships",
+    "src": "erin_internships.html",
+    "src_label": "Internships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Mountain West",
+    "id": "item-4252",
+    "title": "Lucky Peak Migration Technicians (avian banding / raptor trapping / hawk watch) — Intermountain Bird Observatory (Boise State University), Boise, ID",
+    "org": "Intermountain Bird Observatory (Boise State University) · Boise, ID",
+    "location": "Boise, ID",
+    "deadline": "Rolling / open until filled",
+    "badge": "Strong fit",
+    "url": "https://www.boisestate.edu/ibo/2026/12/17/job-posting-lucky-peak-migration-technicians/",
+    "metaLine": "Boise, ID · internship · Monthly stipend, $750-$1,000 · rolling",
+    "body": "Seasonal migration monitoring at a remote research station with training for new biologists. Housing is tent camping at the field station. Published pay: Monthly stipend, $750-$1,000. Start: July-October 2027. Deadline: Rolling / open until filled.",
+    "desc": "Hands-on wildlife capture and monitoring experience.",
+    "pills": [
+      "ID",
+      "internship"
+    ],
+    "employer_type": "university",
+    "pay": "Monthly stipend, $750-$1,000",
+    "start": "July-October 2027",
+    "url_label": "Lucky Peak Migration Technicians (avian banding / raptor trapping / hawk watch) — Intermountain Bird Observatory (Boise State University), Boise, ID",
+    "links": [
+      {
+        "href": "https://www.boisestate.edu/ibo/2026/12/17/job-posting-lucky-peak-migration-technicians/",
+        "label": "🔗 Lucky Peak Migration Technicians (avian banding / raptor trapping / hawk watch) — Intermountain Bird Observatory (Boise State University), Boise, ID"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "lead"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Mountain West",
+    "id": "item-4253",
+    "title": "Seasonal Field Projects Coordinator - San Luis Valley — Volunteers for Outdoor Colorado, Monte Vista, CO",
+    "org": "Volunteers for Outdoor Colorado · Monte Vista, CO",
+    "location": "Monte Vista, CO",
+    "deadline": "January 3, 2027",
+    "deadline_date": "2027-01-03",
+    "badge": "Good fit",
+    "url": "https://www.conservationjobboard.com/job-listing-seasonal-field-projects-coordinator-monte-vista-colorado/2345335866",
+    "metaLine": "Monte Vista, CO · career · $20.50 - $22.50 per hour · by Jan 3",
+    "body": "Coordinates volunteer stewardship field projects supporting the Rio Grande National Forest partnership. Housing not stated. Published pay: $20.50 - $22.50 per hour. Start: 2027 field season. Apply by January 3, 2027.",
+    "desc": "Public-lands stewardship project experience.",
+    "pills": [
+      "CO",
+      "career"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$20.50 - $22.50 per hour",
+    "start": "2027 field season",
+    "url_label": "Seasonal Field Projects Coordinator - San Luis Valley — Volunteers for Outdoor Colorado, Monte Vista, CO",
+    "links": [
+      {
+        "href": "https://www.conservationjobboard.com/job-listing-seasonal-field-projects-coordinator-monte-vista-colorado/2345335866",
+        "label": "🔗 Seasonal Field Projects Coordinator - San Luis Valley — Volunteers for Outdoor Colorado, Monte Vista, CO"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "unknown"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Mountain West",
+    "id": "item-4254",
+    "title": "Seasonal Field Projects Coordinator - Front Range — Volunteers for Outdoor Colorado, Lakewood, CO",
+    "org": "Volunteers for Outdoor Colorado · Lakewood, CO",
+    "location": "Lakewood, CO",
+    "deadline": "January 3, 2027",
+    "deadline_date": "2027-01-03",
+    "badge": "Good fit",
+    "url": "https://www.conservationjobboard.com/job-listing-seasonal-field-projects-coordinator-lakewood-colorado/1495166061",
+    "metaLine": "Lakewood, CO · career · $20.50 - $22.50 per hour · by Jan 3",
+    "body": "Coordinates volunteer stewardship field projects from the Denver-area office. Housing not stated. Published pay: $20.50 - $22.50 per hour. Start: 2027 field season. Apply by January 3, 2027.",
+    "desc": "Public-lands stewardship project experience.",
+    "pills": [
+      "CO",
+      "career"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$20.50 - $22.50 per hour",
+    "start": "2027 field season",
+    "url_label": "Seasonal Field Projects Coordinator - Front Range — Volunteers for Outdoor Colorado, Lakewood, CO",
+    "links": [
+      {
+        "href": "https://www.conservationjobboard.com/job-listing-seasonal-field-projects-coordinator-lakewood-colorado/1495166061",
+        "label": "🔗 Seasonal Field Projects Coordinator - Front Range — Volunteers for Outdoor Colorado, Lakewood, CO"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "unknown"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Mountain West",
+    "id": "item-4255",
+    "title": "Fuels Crew Member - Southeast Area — Utah Division of Forestry, Fire & State Lands, Moab, UT",
+    "org": "Utah Division of Forestry, Fire & State Lands · Moab, UT",
+    "location": "Moab, UT",
+    "deadline": "February 15, 2027",
+    "deadline_date": "2027-02-15",
+    "badge": "Good fit",
+    "url": "https://www.conservationjobboard.com/job-listing-utah-state-fuels-crew-member-moab-utah/2745808671",
+    "metaLine": "Moab, UT · career · $18.11 - $27.19 per hour · by Feb 15",
+    "body": "6-8 person state saw crew doing fuels reduction and prescribed burning. Housing not stated. Published pay: $18.11 - $27.19 per hour. Start: March 29, 2027. Apply by February 15, 2027.",
+    "desc": "Land management field season with a state agency.",
+    "pills": [
+      "UT",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$18.11 - $27.19 per hour",
+    "start": "March 29, 2027",
+    "url_label": "Fuels Crew Member - Southeast Area — Utah Division of Forestry, Fire & State Lands, Moab, UT",
+    "links": [
+      {
+        "href": "https://www.conservationjobboard.com/job-listing-utah-state-fuels-crew-member-moab-utah/2745808671",
+        "label": "🔗 Fuels Crew Member - Southeast Area — Utah Division of Forestry, Fire & State Lands, Moab, UT"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "unknown"
+  },
+  {
+    "type": "Internship",
+    "cat": "Internships",
+    "src": "erin_internships.html",
+    "src_label": "Internships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Midwest & Great Plains",
+    "id": "item-4256",
+    "title": "NEON Field Ecology Intern — North Dakota",
+    "org": "Battelle (NEON) · Jamestown, ND",
+    "location": "Jamestown, ND",
+    "deadline": "June 7, 2027",
+    "deadline_date": "2027-06-07",
+    "badge": "Good fit",
+    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120521",
+    "metaLine": "Jamestown, ND · internship · $16.67 to $17.17 per hour · by Jun 7",
+    "body": "Seasonal field ecology internship collecting ecological monitoring data for the National Ecological Observatory Network. Interns arrange their own housing and transportation. Published pay: $16.67 to $17.17 per hour. Apply by June 7, 2027.",
+    "desc": "Standardized field sampling experience across small mammals, plants and water.",
+    "pills": [
+      "ND",
+      "internship"
+    ],
+    "employer_type": "private",
+    "pay": "$16.67 to $17.17 per hour",
+    "url_label": "NEON Field Ecology Intern — North Dakota",
+    "links": [
+      {
+        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120521",
+        "label": "🔗 NEON Field Ecology Intern — North Dakota"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "unknown"
+  },
+  {
+    "type": "Internship",
+    "cat": "Internships",
+    "src": "erin_internships.html",
+    "src_label": "Internships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Midwest & Great Plains",
+    "id": "item-4257",
+    "title": "Fisheries Seasonal Worker / Internship — Iowa Department of Natural Resources, Multiple locations, IA",
+    "org": "Iowa Department of Natural Resources · Multiple locations, IA",
+    "location": "Multiple locations, IA",
+    "deadline": "January 8, 2027",
+    "deadline_date": "2027-01-08",
+    "badge": "Good fit",
+    "url": "https://www.governmentjobs.com/careers/iowa/jobs/5560808/fisheries-seasonal-worker-internship",
+    "metaLine": "Multiple locations, IA · internship · $16.13 - $17.13 per hour · by Jan 8",
+    "body": "Seasonal fisheries field work at Iowa DNR stations; minimum age 18 and a valid driver's license, with natural resource coursework preferred. Housing not mentioned. Published pay: $16.13 - $17.13 per hour. Start: 2027 season. Apply by January 8, 2027.",
+    "desc": "Aquatic field experience.",
+    "pills": [
+      "IA",
+      "internship"
+    ],
+    "employer_type": "government",
+    "pay": "$16.13 - $17.13 per hour",
+    "start": "2027 season",
+    "url_label": "Fisheries Seasonal Worker / Internship — Iowa Department of Natural Resources, Multiple locations, IA",
+    "links": [
+      {
+        "href": "https://www.governmentjobs.com/careers/iowa/jobs/5560808/fisheries-seasonal-worker-internship",
+        "label": "🔗 Fisheries Seasonal Worker / Internship — Iowa Department of Natural Resources, Multiple locations, IA"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "unknown"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Midwest & Great Plains",
+    "id": "item-4258",
+    "title": "Environmental Monitoring Field Technician — Water Quality Improvement",
+    "org": "Iowa Department of Natural Resources · Des Moines, IA",
+    "location": "Des Moines, IA",
+    "deadline": "December 28, 2026",
+    "deadline_date": "2026-12-28",
+    "badge": "Top recommendation",
+    "url": "https://www.conservationjobboard.com/job-listing-environmental-monitoring-field-technician-des-moines-iowa/2561794143",
+    "metaLine": "Des Moines, IA · career · $16 - $18 per hour · by Dec 28",
+    "body": "Seasonal technician doing water quality and biological sampling for the Water Quality Improvement Section. Housing not listed. Published pay: $16 - $18 per hour. Apply by December 28, 2026.",
+    "desc": "Water quality sampling matching her sediment and watershed work.",
+    "pills": [
+      "IA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$16 - $18 per hour",
+    "url_label": "Environmental Monitoring Field Technician — Water Quality Improvement",
+    "links": [
+      {
+        "href": "https://www.conservationjobboard.com/job-listing-environmental-monitoring-field-technician-des-moines-iowa/2561794143",
+        "label": "🔗 Environmental Monitoring Field Technician — Water Quality Improvement"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "unknown"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Midwest & Great Plains",
+    "id": "item-4259",
+    "title": "Environmental Monitoring Field Technician — Water Quality Monitoring and Assessment",
+    "org": "Iowa Department of Natural Resources · Des Moines, IA",
+    "location": "Des Moines, IA",
+    "deadline": "December 28, 2026",
+    "deadline_date": "2026-12-28",
+    "badge": "Top recommendation",
+    "url": "https://www.conservationjobboard.com/job-listing-environmental-monitoring-field-technician-des-moines-iowa/7320641713",
+    "metaLine": "Des Moines, IA · career · $16 - $18 per hour · by Dec 28",
+    "body": "Seasonal technician assisting the Water Quality Monitoring and Assessment Section with water and biological sampling. Housing not listed. Published pay: $16 - $18 per hour. Apply by December 28, 2026.",
+    "desc": "Stream and lake sampling experience.",
+    "pills": [
+      "IA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$16 - $18 per hour",
+    "url_label": "Environmental Monitoring Field Technician — Water Quality Monitoring and Assessment",
+    "links": [
+      {
+        "href": "https://www.conservationjobboard.com/job-listing-environmental-monitoring-field-technician-des-moines-iowa/7320641713",
+        "label": "🔗 Environmental Monitoring Field Technician — Water Quality Monitoring and Assessment"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "unknown"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Midwest & Great Plains",
+    "id": "item-4260",
+    "title": "Seasonal Technician — SPARC Shortgrass Prairie Avian Monitoring (2 positions)",
+    "org": "Bird Conservancy of the Rockies · Western Nebraska / South Dakota (also WY, MT)",
+    "location": "Western Nebraska / South Dakota (also WY, MT)",
+    "deadline": "January 15, 2027",
+    "deadline_date": "2027-01-15",
+    "badge": "Good fit",
+    "url": "https://www.conservationjobboard.com/job-listing-seasonal-avian-technician-wyoming-montana-south-dakota-nebraska/8609248563",
+    "metaLine": "Western Nebraska / South Dakota (also WY, MT) · career · $21 per hour · by Jan 15",
+    "body": "Grassland bird monitoring technicians for the shortgrass prairie program. Check posting for lodging. Published pay: $21 per hour. Apply by January 15, 2027.",
+    "desc": "Grassland wildlife monitoring.",
+    "pills": [
+      "MT",
+      "career"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$21 per hour",
+    "url_label": "Seasonal Technician — SPARC Shortgrass Prairie Avian Monitoring (2 positions)",
+    "links": [
+      {
+        "href": "https://www.conservationjobboard.com/job-listing-seasonal-avian-technician-wyoming-montana-south-dakota-nebraska/8609248563",
+        "label": "🔗 Seasonal Technician — SPARC Shortgrass Prairie Avian Monitoring (2 positions)"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "unknown"
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Midwest & Great Plains",
+    "id": "item-4261",
+    "title": "AmeriCorps READY Member — Air Quality and Flood Resilience",
+    "org": "AmeriCorps READY · Detroit, MI",
+    "location": "Detroit, MI",
+    "deadline": "Rolling / open until filled",
+    "badge": "Strong fit",
+    "url": "https://www.conservationjobboard.com/job-listing-paid-americorps-volunteer-detroit-michigan/4914922401",
+    "metaLine": "Detroit, MI · service · $12 per hour + education award u · rolling",
+    "body": "Members help improve air quality and flood resilience on Detroit's east side, including environmental education. Check posting for age and housing terms. Published pay: $12 per hour + education award up to $7,395. Deadline: Rolling / open until filled.",
+    "desc": "Urban watershed and flood resilience service.",
+    "pills": [
+      "MI",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$12 per hour + education award up to $7,395",
+    "url_label": "AmeriCorps READY Member — Air Quality and Flood Resilience",
+    "links": [
+      {
+        "href": "https://www.conservationjobboard.com/job-listing-paid-americorps-volunteer-detroit-michigan/4914922401",
+        "label": "🔗 AmeriCorps READY Member — Air Quality and Flood Resilience"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "lead"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Northeast",
+    "id": "item-4263",
+    "title": "GIS Specialist (Administrator I), Maryland Park Service — Maryland Department of Natural Resources, Annapolis, MD",
+    "org": "Maryland Department of Natural Resources · Annapolis, MD",
+    "location": "Annapolis, MD",
+    "deadline": "December 31, 2026",
+    "deadline_date": "2026-12-31",
+    "badge": "Strong fit",
+    "url": "https://www.jobapscloud.com/MD/sup/bulpreview.asp?b=&R1=25&R2=002586&R3=0023",
+    "metaLine": "Annapolis, MD · career · $60,987.00 - $98,313.00/year · by Dec 31",
+    "body": "Primary land-use and geospatial database specialist for the Park Service, supporting master planning, land acquisition mapping and field staff. A bachelor's degree substitutes for the four years of required experience; no housing. Published pay: $60,987.00 - $98,313.00/year. Apply by December 31, 2026.",
+    "desc": "Uses her GIS and multi-criteria suitability skills at BS entry level.",
+    "pills": [
+      "MD",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$60,987.00 - $98,313.00/year",
+    "url_label": "GIS Specialist (Administrator I), Maryland Park Service — Maryland Department of Natural Resources, Annapolis, MD",
+    "links": [
+      {
+        "href": "https://www.jobapscloud.com/MD/sup/bulpreview.asp?b=&R1=25&R2=002586&R3=0023",
+        "label": "🔗 GIS Specialist (Administrator I), Maryland Park Service — Maryland Department of Natural Resources, Annapolis, MD"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "local"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Northeast",
+    "id": "item-4264",
+    "title": "Seasonal Natural Resource Associate, Albert Powell Fish Hatchery — Maryland Department of Natural Resources, Hagerstown, MD",
+    "org": "Maryland Department of Natural Resources · Hagerstown, MD",
+    "location": "Hagerstown, MD",
+    "deadline": "December 24, 2026",
+    "deadline_date": "2026-12-24",
+    "badge": "Good fit",
+    "url": "https://www.jobapscloud.com/MD/sup/bulpreview.asp?b=&R1=26&R2=002293&R3=0031",
+    "metaLine": "Hagerstown, MD · career · $19.65/hour · by Dec 24",
+    "body": "Contractual seasonal position in fish culture and aquatic programmes at the Albert Powell and Cushwa hatcheries. High-school minimum, coldwater hatchery experience preferred; no housing stated. Published pay: $19.65/hour. Apply by December 24, 2026.",
+    "desc": "Hands-on aquatic resources work; closes Dec 24.",
+    "pills": [
+      "MD",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$19.65/hour",
+    "url_label": "Seasonal Natural Resource Associate, Albert Powell Fish Hatchery — Maryland Department of Natural Resources, Hagerstown, MD",
+    "links": [
+      {
+        "href": "https://www.jobapscloud.com/MD/sup/bulpreview.asp?b=&R1=26&R2=002293&R3=0031",
+        "label": "🔗 Seasonal Natural Resource Associate, Albert Powell Fish Hatchery — Maryland Department of Natural Resources, Hagerstown, MD"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "local"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Northeast",
+    "id": "item-4265",
+    "title": "Environmental Health Specialist Trainee (statewide) — Maryland Department of Health / local health departments, Statewide, MD",
+    "org": "Maryland Department of Health / local health departments · Statewide, MD",
+    "location": "Statewide, MD",
+    "deadline": "Rolling / open until filled",
+    "badge": "Strong fit",
+    "url": "https://www.jobapscloud.com/MD/sup/bulpreview.asp?b=&R1=18&R2=002428&R3=0004",
+    "metaLine": "Statewide, MD · career · $63,154.00 - $99,603.00/year · rolling",
+    "body": "Entry-level inspections and investigations enforcing environmental health laws at local health departments, with no experience required. Candidates need a Maryland certificate of eligibility for Environmental Health Specialist licensure at hire; continuous recruitment. Published pay: $63,154.00 - $99,603.00/year. Deadline: Rolling / open until filled.",
+    "desc": "Open-continuous BS-level environmental inspection track.",
+    "pills": [
+      "MD",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$63,154.00 - $99,603.00/year",
+    "url_label": "Environmental Health Specialist Trainee (statewide) — Maryland Department of Health / local health departments, Statewide, MD",
+    "links": [
+      {
+        "href": "https://www.jobapscloud.com/MD/sup/bulpreview.asp?b=&R1=18&R2=002428&R3=0004",
+        "label": "🔗 Environmental Health Specialist Trainee (statewide) — Maryland Department of Health / local health departments, Statewide, MD"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "local"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Northeast",
+    "id": "item-4266",
+    "title": "Land Stewardship Technician — Orleans Conservation Trust, Orleans, MA",
+    "org": "Orleans Conservation Trust · Orleans, MA",
+    "location": "Orleans, MA",
+    "deadline": "January 20, 2027",
+    "deadline_date": "2027-01-20",
+    "badge": "Strong fit",
+    "url": "https://massland.org/resources/job-board/land-stewardship-technician-0",
+    "metaLine": "Orleans, MA · career · $24-$27 per hour, commensurate w · by Jan 20",
+    "body": "Monitors and manages 700+ acres of land-trust fee properties and conservation restrictions on Cape Cod: invasive plant control, habitat restoration, GIS property records and volunteer coordination. Asks for a related bachelor's or equivalent and at least one year of land-conservation experience; housing not stated. Published pay: $24-$27 per hour, commensurate with experience. Apply by January 20, 2027.",
+    "desc": "Habitat restoration and GIS record-keeping that her AmeriCorps and ES background supports.",
+    "pills": [
+      "MA",
+      "career"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$24-$27 per hour, commensurate with experience",
+    "url_label": "Land Stewardship Technician — Orleans Conservation Trust, Orleans, MA",
+    "links": [
+      {
+        "href": "https://massland.org/resources/job-board/land-stewardship-technician-0",
+        "label": "🔗 Land Stewardship Technician — Orleans Conservation Trust, Orleans, MA"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "local"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Northeast",
+    "id": "item-4267",
+    "title": "Stewardship Assistant, Chester Springs Preserves — Natural Lands, Chester Springs, PA",
+    "org": "Natural Lands · Chester Springs, PA",
+    "location": "Chester Springs, PA",
+    "deadline": "Rolling / open until filled",
+    "badge": "Strong fit",
+    "url": "https://secure10.saashr.com/ta/6192807.careers?ShowJob=705334021",
+    "metaLine": "Chester Springs, PA · career · $39,000 - $43,000 per year · rolling",
+    "body": "Full-time preserve maintenance at Bryn Coed and Binky Lee preserves, including restoration of degraded natural areas, bird censuses, boundary posting and prescribed fire. Driver's licence required; housing not stated. Published pay: $39,000 - $43,000 per year. Deadline: Rolling / open until filled.",
+    "desc": "Permanent-style land stewardship with restoration and prescribed fire at a large regional land trust.",
+    "pills": [
+      "PA",
+      "career"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$39,000 - $43,000 per year",
+    "url_label": "Stewardship Assistant, Chester Springs Preserves — Natural Lands, Chester Springs, PA",
+    "links": [
+      {
+        "href": "https://secure10.saashr.com/ta/6192807.careers?ShowJob=705334021",
+        "label": "🔗 Stewardship Assistant, Chester Springs Preserves — Natural Lands, Chester Springs, PA"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "local"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Northeast",
+    "id": "item-4268",
+    "title": "Environmental Services Trainee, Surface Water Permitting (WRM-2026-48, 3 vacancies) — New Jersey Department of Environmental Protection, Trenton, NJ",
+    "org": "New Jersey Department of Environmental Protection · Trenton, NJ",
+    "location": "Trenton, NJ",
+    "deadline": "December 23, 2026",
+    "deadline_date": "2026-12-23",
+    "badge": "Top recommendation",
+    "url": "https://njdepartmentofenvironmentalprotection.applytojob.com/apply/sXCh0x5a50/WRM202648-Environmental-Services-Trainee",
+    "metaLine": "Trenton, NJ · career · $55,690.52 · by Dec 23",
+    "body": "Entry-level trainee preparing NJPDES surface-water discharge permits or reviewing water-quality studies and effluent data, including site visits. Bachelor's in environmental or biological science qualifies; must establish NJ residency within one year; no housing. Published pay: $55,690.52. Apply by December 23, 2026.",
+    "desc": "Entry-level surface water-quality work; closes Dec 23.",
+    "pills": [
+      "NJ",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$55,690.52",
+    "url_label": "Environmental Services Trainee, Surface Water Permitting (WRM-2026-48, 3 vacancies) — New Jersey Department of Environmental Protection, Trenton, NJ",
+    "links": [
+      {
+        "href": "https://njdepartmentofenvironmentalprotection.applytojob.com/apply/sXCh0x5a50/WRM202648-Environmental-Services-Trainee",
+        "label": "🔗 Environmental Services Trainee, Surface Water Permitting (WRM-2026-48, 3 vacancies) — New Jersey Department of Environmental Protection, Trenton, NJ"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "local"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Northeast",
+    "id": "item-4269",
+    "title": "Environmental Services Trainee, Water Supply and Geoscience (WRM-2026-47) — New Jersey Department of Environmental Protection, Ewing, NJ",
+    "org": "New Jersey Department of Environmental Protection · Ewing, NJ",
+    "location": "Ewing, NJ",
+    "deadline": "December 23, 2026",
+    "deadline_date": "2026-12-23",
+    "badge": "Top recommendation",
+    "url": "https://njdepartmentofenvironmentalprotection.applytojob.com/apply/yc8SsMtAFd/WRM202647-Environmental-Services-Trainee",
+    "metaLine": "Ewing, NJ · career · $55,690.52 · by Dec 23",
+    "body": "Trainee role in water-use data analysis, ground and surface water resource evaluation, drought management and water-supply planning. Bachelor's in environmental science or related; must establish NJ residency within one year; no housing. Published pay: $55,690.52. Apply by December 23, 2026.",
+    "desc": "Water-resources data analysis at BS level; closes Dec 23.",
+    "pills": [
+      "NJ",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$55,690.52",
+    "url_label": "Environmental Services Trainee, Water Supply and Geoscience (WRM-2026-47) — New Jersey Department of Environmental Protection, Ewing, NJ",
+    "links": [
+      {
+        "href": "https://njdepartmentofenvironmentalprotection.applytojob.com/apply/yc8SsMtAFd/WRM202647-Environmental-Services-Trainee",
+        "label": "🔗 Environmental Services Trainee, Water Supply and Geoscience (WRM-2026-47) — New Jersey Department of Environmental Protection, Ewing, NJ"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "local"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Northeast",
+    "id": "item-4270",
+    "title": "Seasonal Conservation Biologist I - Shorebird Monitor, Salisbury Beach (Summer 2027, 2 positions) — Massachusetts Department of Conservation and Recreation, Salisbury, MA",
+    "org": "Massachusetts Department of Conservation and Recreation · Salisbury, MA",
+    "location": "Salisbury, MA",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260008RA&lang=en",
+    "metaLine": "Salisbury, MA · career · $2,457.36 biweekly · rolling",
+    "body": "Entry-level surveying and protection of nesting state-listed shorebirds, April 4 to July 31, 2027. Minimum is three years of endangered-species experience or an equivalent combination (a zoology, botany, ornithology or herpetology degree counts for up to two years); no housing stated. Published pay: $2,457.36 biweekly. Start: 2027-04-04. Deadline: Rolling / open until filled.",
+    "desc": "Seasonal state-listed shorebird monitoring; her wildlife survey work helps, but she should check the experience requirement.",
+    "pills": [
+      "MA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$2,457.36 biweekly",
+    "start": "2027-04-04",
+    "url_label": "Seasonal Conservation Biologist I - Shorebird Monitor, Salisbury Beach (Summer 2027, 2 positions) — Massachusetts Department of Conservation and Recreation, Salisbury, MA",
+    "links": [
+      {
+        "href": "https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260008RA&lang=en",
+        "label": "🔗 Seasonal Conservation Biologist I - Shorebird Monitor, Salisbury Beach (Summer 2027, 2 positions) — Massachusetts Department of Conservation and Recreation, Salisbury, MA"
+      }
+    ],
+    "housing_provided": false,
+    "start_date": "2027-04-04",
+    "relocation": "local"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Northeast",
+    "id": "item-4271",
+    "title": "Seasonal Conservation Biologist I - Shorebird Monitor, Horseneck Beach (Summer 2027) — Massachusetts Department of Conservation and Recreation, Westport, MA",
+    "org": "Massachusetts Department of Conservation and Recreation · Westport, MA",
+    "location": "Westport, MA",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260008NC&lang=en",
+    "metaLine": "Westport, MA · career · $2,457.36 biweekly · rolling",
+    "body": "Entry-level monitoring and protection of nesting shorebirds at Horseneck Beach for the 2027 season. Minimum is three years of endangered-species experience or an equivalent combination (a zoology, botany, ornithology or herpetology degree counts for up to two years); no housing stated. Published pay: $2,457.36 biweekly. Start: 2027-04-04. Deadline: Rolling / open until filled.",
+    "desc": "Seasonal state-listed shorebird monitoring; her wildlife survey work helps, but she should check the experience requirement.",
+    "pills": [
+      "MA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$2,457.36 biweekly",
+    "start": "2027-04-04",
+    "url_label": "Seasonal Conservation Biologist I - Shorebird Monitor, Horseneck Beach (Summer 2027) — Massachusetts Department of Conservation and Recreation, Westport, MA",
+    "links": [
+      {
+        "href": "https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260008NC&lang=en",
+        "label": "🔗 Seasonal Conservation Biologist I - Shorebird Monitor, Horseneck Beach (Summer 2027) — Massachusetts Department of Conservation and Recreation, Westport, MA"
+      }
+    ],
+    "housing_provided": false,
+    "start_date": "2027-04-04",
+    "relocation": "local"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Northeast",
+    "id": "item-4272",
+    "title": "Seasonal Conservation Biologist I - Shorebird Monitor, Revere Beach (Summer 2027) — Massachusetts Department of Conservation and Recreation, Revere, MA",
+    "org": "Massachusetts Department of Conservation and Recreation · Revere, MA",
+    "location": "Revere, MA",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260008O2&lang=en",
+    "metaLine": "Revere, MA · career · $2,457.36 biweekly · rolling",
+    "body": "Entry-level monitoring and protection of nesting shorebirds at Revere Beach for the 2027 season. Minimum is three years of endangered-species experience or an equivalent combination (a zoology, botany, ornithology or herpetology degree counts for up to two years); no housing stated. Published pay: $2,457.36 biweekly. Start: 2027-04-04. Deadline: Rolling / open until filled.",
+    "desc": "Seasonal state-listed shorebird monitoring; her wildlife survey work helps, but she should check the experience requirement.",
+    "pills": [
+      "MA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$2,457.36 biweekly",
+    "start": "2027-04-04",
+    "url_label": "Seasonal Conservation Biologist I - Shorebird Monitor, Revere Beach (Summer 2027) — Massachusetts Department of Conservation and Recreation, Revere, MA",
+    "links": [
+      {
+        "href": "https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260008O2&lang=en",
+        "label": "🔗 Seasonal Conservation Biologist I - Shorebird Monitor, Revere Beach (Summer 2027) — Massachusetts Department of Conservation and Recreation, Revere, MA"
+      }
+    ],
+    "housing_provided": false,
+    "start_date": "2027-04-04",
+    "relocation": "local"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Northeast",
+    "id": "item-4273",
+    "title": "South Shore Diadromous Fisheries Technician — Massachusetts Department of Fish and Game, Division of Marine Fisheries, New Bedford, MA",
+    "org": "Massachusetts Department of Fish and Game, Division of Marine Fisheries · New Bedford, MA",
+    "location": "New Bedford, MA",
+    "deadline": "Rolling / open until filled",
+    "badge": "Strong fit",
+    "url": "https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260008BU&lang=en",
+    "metaLine": "New Bedford, MA · career · $18.00 - $22.00 hourly · rolling",
+    "body": "Four-month seasonal contract sampling diadromous fish from March 8, 2027, handling nets and compiling field data. Asks for marine fish and invertebrate identification and diadromous fisheries data experience; no benefits beyond sick leave, no housing stated. Published pay: $18.00 - $22.00 hourly. Start: 2027-03-08. Deadline: Rolling / open until filled.",
+    "desc": "Spring fish-run field sampling in coastal watersheds.",
+    "pills": [
+      "MA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$18.00 - $22.00 hourly",
+    "start": "2027-03-08",
+    "url_label": "South Shore Diadromous Fisheries Technician — Massachusetts Department of Fish and Game, Division of Marine Fisheries, New Bedford, MA",
+    "links": [
+      {
+        "href": "https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260008BU&lang=en",
+        "label": "🔗 South Shore Diadromous Fisheries Technician — Massachusetts Department of Fish and Game, Division of Marine Fisheries, New Bedford, MA"
+      }
+    ],
+    "housing_provided": false,
+    "start_date": "2027-03-08",
+    "relocation": "local"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "West Coast / Pacific",
+    "id": "item-4274",
+    "title": "Assistant District Wildlife Biologist (Fish & Wildlife Biologist 2) — Washington Department of Fish and Wildlife, Walla Walla, WA",
+    "org": "Washington Department of Fish and Wildlife · Walla Walla, WA",
+    "location": "Walla Walla, WA",
+    "deadline": "January 3, 2027",
+    "deadline_date": "2027-01-03",
+    "badge": "Reach",
+    "url": "https://www.governmentjobs.com/careers/washington/jobs/5587102/assistant-district-wildlife-biologist-fish-wildlife-biologist-2-permanent",
+    "metaLine": "Walla Walla, WA · career · $6,384 per month (posted figure) · by Jan 3",
+    "body": "Permanent district wildlife management position. Requires a BS (environmental science qualifies) plus one year of professional wildlife or habitat experience and ability to possess a firearm. Housing not stated. Published pay: $6,384 per month (posted figure). Apply by January 3, 2027.",
+    "desc": "Permanent state wildlife biologist role; her AmeriCorps and field experience may count toward the one year.",
+    "pills": [
+      "WA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$6,384 per month (posted figure)",
+    "url_label": "Assistant District Wildlife Biologist (Fish & Wildlife Biologist 2) — Washington Department of Fish and Wildlife, Walla Walla, WA",
+    "links": [
+      {
+        "href": "https://www.governmentjobs.com/careers/washington/jobs/5587102/assistant-district-wildlife-biologist-fish-wildlife-biologist-2-permanent",
+        "label": "🔗 Assistant District Wildlife Biologist (Fish & Wildlife Biologist 2) — Washington Department of Fish and Wildlife, Walla Walla, WA"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "unknown"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "West Coast / Pacific",
+    "id": "item-4275",
+    "title": "Coded Wire Tagging & Mass Marking Specialist (Fish & Wildlife Biologist 2, Seasonal) — Washington Department of Fish and Wildlife, Olympia, WA",
+    "org": "Washington Department of Fish and Wildlife · Olympia, WA",
+    "location": "Olympia, WA",
+    "deadline": "December 27, 2026",
+    "deadline_date": "2026-12-27",
+    "badge": "Reach",
+    "url": "https://www.governmentjobs.com/careers/washington/jobs/5584901/coded-wire-tagging-mass-marking-specialist-fish-wildlife-biologist-2-seas",
+    "metaLine": "Olympia, WA · career · $6,384 per month (posted figure) · by Dec 27",
+    "body": "Seasonal hatchery salmon tagging and marking work using mobile wet labs and coded wire tag equipment. Requires a BS in environmental science or similar plus one year of professional experience. Housing not stated. Published pay: $6,384 per month (posted figure). Apply by December 27, 2026.",
+    "desc": "Environmental science degree is an explicit qualifier.",
+    "pills": [
+      "WA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$6,384 per month (posted figure)",
+    "url_label": "Coded Wire Tagging & Mass Marking Specialist (Fish & Wildlife Biologist 2, Seasonal) — Washington Department of Fish and Wildlife, Olympia, WA",
+    "links": [
+      {
+        "href": "https://www.governmentjobs.com/careers/washington/jobs/5584901/coded-wire-tagging-mass-marking-specialist-fish-wildlife-biologist-2-seas",
+        "label": "🔗 Coded Wire Tagging & Mass Marking Specialist (Fish & Wildlife Biologist 2, Seasonal) — Washington Department of Fish and Wildlife, Olympia, WA"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "unknown"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "West Coast / Pacific",
+    "id": "item-4276",
+    "title": "Private Lands Technician (Natural Resource Technician 3 In-Training) — Washington Department of Fish and Wildlife, Colfax, WA",
+    "org": "Washington Department of Fish and Wildlife · Colfax, WA",
+    "location": "Colfax, WA",
+    "deadline": "December 27, 2026",
+    "deadline_date": "2026-12-27",
+    "badge": "Strong fit",
+    "url": "https://www.governmentjobs.com/careers/washington/jobs/5581766/private-lands-technician-natural-resource-technician-3-in-training-permanen",
+    "metaLine": "Colfax, WA · career · $4,980 per month (posted figure) · by Dec 27",
+    "body": "Permanent Whitman County habitat and private-lands access technician, hired at NRT2/3 level. Entry requires about one year of fisheries, wildlife or habitat experience plus equipment and tool use. Housing not stated. Published pay: $4,980 per month (posted figure). Apply by December 27, 2026.",
+    "desc": "Entry-level permanent habitat job with a state wildlife agency.",
+    "pills": [
+      "WA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$4,980 per month (posted figure)",
+    "url_label": "Private Lands Technician (Natural Resource Technician 3 In-Training) — Washington Department of Fish and Wildlife, Colfax, WA",
+    "links": [
+      {
+        "href": "https://www.governmentjobs.com/careers/washington/jobs/5581766/private-lands-technician-natural-resource-technician-3-in-training-permanen",
+        "label": "🔗 Private Lands Technician (Natural Resource Technician 3 In-Training) — Washington Department of Fish and Wildlife, Colfax, WA"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "unknown"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "West Coast / Pacific",
+    "id": "item-4277",
+    "title": "Environmental Scientist, Systemwide Ecosystem Enhancement (3 positions) — California Department of Water Resources, Sacramento, CA",
+    "org": "California Department of Water Resources · Sacramento, CA",
+    "location": "Sacramento, CA",
+    "deadline": "January 6, 2027",
+    "deadline_date": "2027-01-06",
+    "badge": "Strong fit",
+    "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=541086",
+    "metaLine": "Sacramento, CA · career · $4,551.00 - $9,787.00 per month · by Jan 6",
+    "body": "Plans and implements multi-benefit ecosystem improvements to the Central Valley flood control system. Environmental Scientist classification; entry range A is open to science-degree holders through the state exam/eligibility process. Housing not stated. Published pay: $4,551.00 - $9,787.00 per month. Apply by January 6, 2027.",
+    "desc": "Floodplain restoration matches her wetlands and GIS suitability background.",
+    "pills": [
+      "CA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$4,551.00 - $9,787.00 per month",
+    "url_label": "Environmental Scientist, Systemwide Ecosystem Enhancement (3 positions) — California Department of Water Resources, Sacramento, CA",
+    "links": [
+      {
+        "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=541086",
+        "label": "🔗 Environmental Scientist, Systemwide Ecosystem Enhancement (3 positions) — California Department of Water Resources, Sacramento, CA"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "unknown"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "West Coast / Pacific",
+    "id": "item-4278",
+    "title": "Environmental Scientist, Pesticide Enforcement (4 positions) — California Department of Pesticide Regulation, Sacramento, CA",
+    "org": "California Department of Pesticide Regulation · Sacramento, CA",
+    "location": "Sacramento, CA",
+    "deadline": "January 9, 2027",
+    "deadline_date": "2027-01-09",
+    "badge": "Good fit",
+    "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=542461",
+    "metaLine": "Sacramento, CA · career · $4,551.00 - $9,787.00 per month · by Jan 9",
+    "body": "Enforcement Headquarters work ensuring pesticide sellers and producers comply with regulations. Environmental Scientist classification; entry range A is open to science-degree holders through the state exam/eligibility process. Housing not stated. Published pay: $4,551.00 - $9,787.00 per month. Apply by January 9, 2027.",
+    "desc": "A permanent entry-level state scientist job matching her environmental science degree.",
+    "pills": [
+      "CA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$4,551.00 - $9,787.00 per month",
+    "url_label": "Environmental Scientist, Pesticide Enforcement (4 positions) — California Department of Pesticide Regulation, Sacramento, CA",
+    "links": [
+      {
+        "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=542461",
+        "label": "🔗 Environmental Scientist, Pesticide Enforcement (4 positions) — California Department of Pesticide Regulation, Sacramento, CA"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "unknown"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "West Coast / Pacific",
+    "id": "item-4279",
+    "title": "Environmental Scientist, Surface Water Quality TMDLs — Central Coast Regional Water Quality Control Board, San Luis Obispo, CA",
+    "org": "Central Coast Regional Water Quality Control Board · San Luis Obispo, CA",
+    "location": "San Luis Obispo, CA",
+    "deadline": "January 7, 2027",
+    "deadline_date": "2027-01-07",
+    "badge": "Top recommendation",
+    "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=542476",
+    "metaLine": "San Luis Obispo, CA · career · $4,551.00 - $9,787.00 per month · by Jan 7",
+    "body": "Develops total maximum daily loads and implementation plans for impaired surface waters; the posting seeks an experienced candidate. Environmental Scientist classification; entry range A is open to science-degree holders through the state exam/eligibility process. Housing not stated. Published pay: $4,551.00 - $9,787.00 per month. Apply by January 7, 2027.",
+    "desc": "Surface water contaminant work aligned with her sediment metals capstone.",
+    "pills": [
+      "CA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$4,551.00 - $9,787.00 per month",
+    "url_label": "Environmental Scientist, Surface Water Quality TMDLs — Central Coast Regional Water Quality Control Board, San Luis Obispo, CA",
+    "links": [
+      {
+        "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=542476",
+        "label": "🔗 Environmental Scientist, Surface Water Quality TMDLs — Central Coast Regional Water Quality Control Board, San Luis Obispo, CA"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "unknown"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "West Coast / Pacific",
+    "id": "item-4280",
+    "title": "Environmental Scientist-Inspector, Wildfire Vegetation Management — California Office of Energy Infrastructure Safety, Sacramento, CA",
+    "org": "California Office of Energy Infrastructure Safety · Sacramento, CA",
+    "location": "Sacramento, CA",
+    "deadline": "December 28, 2026",
+    "deadline_date": "2026-12-28",
+    "badge": "Good fit",
+    "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=542957",
+    "metaLine": "Sacramento, CA · career · $4,551.00 - $9,787.00 per month · by Dec 28",
+    "body": "Evaluates vegetation management in electric utility wildfire mitigation plans. Environmental Scientist classification; entry range A is open to science-degree holders through the state exam/eligibility process. Housing not stated. Published pay: $4,551.00 - $9,787.00 per month. Apply by December 28, 2026.",
+    "desc": "A permanent entry-level state scientist job matching her environmental science degree.",
+    "pills": [
+      "CA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$4,551.00 - $9,787.00 per month",
+    "url_label": "Environmental Scientist-Inspector, Wildfire Vegetation Management — California Office of Energy Infrastructure Safety, Sacramento, CA",
+    "links": [
+      {
+        "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=542957",
+        "label": "🔗 Environmental Scientist-Inspector, Wildfire Vegetation Management — California Office of Energy Infrastructure Safety, Sacramento, CA"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "unknown"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "West Coast / Pacific",
+    "id": "item-4281",
+    "title": "Environmental Scientist, Marine Invasive Species GIS — California Department of Fish and Wildlife, Sacramento, CA",
+    "org": "California Department of Fish and Wildlife · Sacramento, CA",
+    "location": "Sacramento, CA",
+    "deadline": "December 29, 2026",
+    "deadline_date": "2026-12-29",
+    "badge": "Top recommendation",
+    "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=542970",
+    "metaLine": "Sacramento, CA · career · $4,551.00 - $9,787.00 per month · by Dec 29",
+    "body": "Office of Spill Prevention and Response role managing and visualizing non-native marine species data with a strong GIS and spatial analysis emphasis (Yolo County). Environmental Scientist classification; entry range A is open to science-degree holders through the state exam/eligibility process. Housing not stated. Published pay: $4,551.00 - $9,787.00 per month. Apply by December 29, 2026.",
+    "desc": "Strong direct use of her GIS skills.",
+    "pills": [
+      "CA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$4,551.00 - $9,787.00 per month",
+    "url_label": "Environmental Scientist, Marine Invasive Species GIS — California Department of Fish and Wildlife, Sacramento, CA",
+    "links": [
+      {
+        "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=542970",
+        "label": "🔗 Environmental Scientist, Marine Invasive Species GIS — California Department of Fish and Wildlife, Sacramento, CA"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "unknown"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "West Coast / Pacific",
+    "id": "item-4282",
+    "title": "Environmental Scientist, Chinook Salmon and Water Operations — California Department of Fish and Wildlife, Sacramento, CA",
+    "org": "California Department of Fish and Wildlife · Sacramento, CA",
+    "location": "Sacramento, CA",
+    "deadline": "December 30, 2026",
+    "deadline_date": "2026-12-30",
+    "badge": "Strong fit",
+    "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=542980",
+    "metaLine": "Sacramento, CA · career · $4,551.00 - $9,787.00 per month · by Dec 30",
+    "body": "Works on management of threatened spring-run and winter-run Chinook salmon relative to Delta water operations (Yolo County). Environmental Scientist classification; entry range A is open to science-degree holders through the state exam/eligibility process. Housing not stated. Published pay: $4,551.00 - $9,787.00 per month. Apply by December 30, 2026.",
+    "desc": "A permanent entry-level state scientist job matching her environmental science degree.",
+    "pills": [
+      "CA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$4,551.00 - $9,787.00 per month",
+    "url_label": "Environmental Scientist, Chinook Salmon and Water Operations — California Department of Fish and Wildlife, Sacramento, CA",
+    "links": [
+      {
+        "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=542980",
+        "label": "🔗 Environmental Scientist, Chinook Salmon and Water Operations — California Department of Fish and Wildlife, Sacramento, CA"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "unknown"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "West Coast / Pacific",
+    "id": "item-4283",
+    "title": "Environmental Scientist, Habitat Conservation Program (Region 2) — California Department of Fish and Wildlife, Rancho Cordova, CA",
+    "org": "California Department of Fish and Wildlife · Rancho Cordova, CA",
+    "location": "Rancho Cordova, CA",
+    "deadline": "January 12, 2027",
+    "deadline_date": "2027-01-12",
+    "badge": "Top recommendation",
+    "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=543022",
+    "metaLine": "Rancho Cordova, CA · career · $4,551.00 - $9,787.00 per month · by Jan 12",
+    "body": "Reviews projects and coordinates with applicants to avoid and minimize impacts to fish and wildlife habitat. Environmental Scientist classification; entry range A is open to science-degree holders through the state exam/eligibility process. Housing not stated. Published pay: $4,551.00 - $9,787.00 per month. Apply by January 12, 2027.",
+    "desc": "Habitat and wetland review matches her delineation skills.",
+    "pills": [
+      "CA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$4,551.00 - $9,787.00 per month",
+    "url_label": "Environmental Scientist, Habitat Conservation Program (Region 2) — California Department of Fish and Wildlife, Rancho Cordova, CA",
+    "links": [
+      {
+        "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=543022",
+        "label": "🔗 Environmental Scientist, Habitat Conservation Program (Region 2) — California Department of Fish and Wildlife, Rancho Cordova, CA"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "unknown"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "West Coast / Pacific",
+    "id": "item-4284",
+    "title": "Environmental Scientist, Delta Smelt Supplementation (12-month limited term) — California Department of Fish and Wildlife, Sacramento, CA",
+    "org": "California Department of Fish and Wildlife · Sacramento, CA",
+    "location": "Sacramento, CA",
+    "deadline": "December 27, 2026",
+    "deadline_date": "2026-12-27",
+    "badge": "Strong fit",
+    "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=543116",
+    "metaLine": "Sacramento, CA · career · $4,551.00 - $9,787.00 per month · by Dec 27",
+    "body": "Supports production, transport and release of endangered Delta smelt (Yolo County). Environmental Scientist classification; entry range A is open to science-degree holders through the state exam/eligibility process. Housing not stated. Published pay: $4,551.00 - $9,787.00 per month. Apply by December 27, 2026.",
+    "desc": "A permanent entry-level state scientist job matching her environmental science degree.",
+    "pills": [
+      "CA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$4,551.00 - $9,787.00 per month",
+    "url_label": "Environmental Scientist, Delta Smelt Supplementation (12-month limited term) — California Department of Fish and Wildlife, Sacramento, CA",
+    "links": [
+      {
+        "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=543116",
+        "label": "🔗 Environmental Scientist, Delta Smelt Supplementation (12-month limited term) — California Department of Fish and Wildlife, Sacramento, CA"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "unknown"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "West Coast / Pacific",
+    "id": "item-4285",
+    "title": "Environmental Scientist, Criminal Investigations — California Department of Toxic Substances Control, Cypress, CA",
+    "org": "California Department of Toxic Substances Control · Cypress, CA",
+    "location": "Cypress, CA",
+    "deadline": "January 11, 2027",
+    "deadline_date": "2027-01-11",
+    "badge": "Good fit",
+    "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=543609",
+    "metaLine": "Cypress, CA · career · $4,551.00 - $9,787.00 per month · by Jan 11",
+    "body": "Investigates violations of the Hazardous Waste Control Law as part of an investigations team. Environmental Scientist classification; entry range A is open to science-degree holders through the state exam/eligibility process. Housing not stated. Published pay: $4,551.00 - $9,787.00 per month. Apply by January 11, 2027.",
+    "desc": "Contamination investigation fits her trace-metal sampling background.",
+    "pills": [
+      "CA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$4,551.00 - $9,787.00 per month",
+    "url_label": "Environmental Scientist, Criminal Investigations — California Department of Toxic Substances Control, Cypress, CA",
+    "links": [
+      {
+        "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=543609",
+        "label": "🔗 Environmental Scientist, Criminal Investigations — California Department of Toxic Substances Control, Cypress, CA"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "unknown"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "West Coast / Pacific",
+    "id": "item-4287",
+    "title": "Scientific Aid, Pesticide Residue Monitoring (Orange County) — California Department of Pesticide Regulation, Anaheim, CA",
+    "org": "California Department of Pesticide Regulation · Anaheim, CA",
+    "location": "Anaheim, CA",
+    "deadline": "January 9, 2027",
+    "deadline_date": "2027-01-09",
+    "badge": "Good fit",
+    "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=522184",
+    "metaLine": "Anaheim, CA · career · $18.26 - $21.67 per hour · by Jan 9",
+    "body": "Intermittent aid collecting fresh and processed food samples for the Pesticide Residue Monitoring Program. Housing not stated. Published pay: $18.26 - $21.67 per hour. Apply by January 9, 2027.",
+    "desc": "Entry-level field sampling job.",
+    "pills": [
+      "CA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$18.26 - $21.67 per hour",
+    "url_label": "Scientific Aid, Pesticide Residue Monitoring (Orange County) — California Department of Pesticide Regulation, Anaheim, CA",
+    "links": [
+      {
+        "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=522184",
+        "label": "🔗 Scientific Aid, Pesticide Residue Monitoring (Orange County) — California Department of Pesticide Regulation, Anaheim, CA"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "unknown"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "West Coast / Pacific",
+    "id": "item-4288",
+    "title": "Scientific Aid, Pesticide Enforcement Field Sampling (Sacramento) — California Department of Pesticide Regulation, Sacramento, CA",
+    "org": "California Department of Pesticide Regulation · Sacramento, CA",
+    "location": "Sacramento, CA",
+    "deadline": "January 1, 2027",
+    "deadline_date": "2027-01-01",
+    "badge": "Good fit",
+    "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=543128",
+    "metaLine": "Sacramento, CA · career · $18.26 - $21.67 per hour · by Jan 1",
+    "body": "Intermittent aid assisting with produce field sampling and pesticide compliance investigations. Housing not stated. Published pay: $18.26 - $21.67 per hour. Apply by January 1, 2027.",
+    "desc": "Entry-level environmental field sampling.",
+    "pills": [
+      "CA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$18.26 - $21.67 per hour",
+    "url_label": "Scientific Aid, Pesticide Enforcement Field Sampling (Sacramento) — California Department of Pesticide Regulation, Sacramento, CA",
+    "links": [
+      {
+        "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=543128",
+        "label": "🔗 Scientific Aid, Pesticide Enforcement Field Sampling (Sacramento) — California Department of Pesticide Regulation, Sacramento, CA"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "unknown"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "West Coast / Pacific",
+    "id": "item-4289",
+    "title": "Fish and Wildlife Seasonal Aid, Forest Fuels and Restoration — California Department of Fish and Wildlife, Sacramento, CA",
+    "org": "California Department of Fish and Wildlife · Sacramento, CA",
+    "location": "Sacramento, CA",
+    "deadline": "December 23, 2026",
+    "deadline_date": "2026-12-23",
+    "badge": "Good fit",
+    "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=542303",
+    "metaLine": "Sacramento, CA · career · by Dec 23",
+    "body": "Strenuous intermittent field work: fuels thinning, fuel breaks, controlled burns, invasive removal and native planting. Housing not stated. Pay/stipend not published on the posting. Apply by December 23, 2026.",
+    "desc": "Hands-on restoration experience; closes tomorrow.",
+    "pills": [
+      "CA",
+      "career"
+    ],
+    "employer_type": "government",
+    "url_label": "Fish and Wildlife Seasonal Aid, Forest Fuels and Restoration — California Department of Fish and Wildlife, Sacramento, CA",
+    "links": [
+      {
+        "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=542303",
+        "label": "🔗 Fish and Wildlife Seasonal Aid, Forest Fuels and Restoration — California Department of Fish and Wildlife, Sacramento, CA"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "unknown"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "West Coast / Pacific",
+    "id": "item-4290",
+    "title": "Nutria Eradication Technician (Fish and Wildlife Technician, 12-month) — California Department of Fish and Wildlife, Los Banos, CA",
+    "org": "California Department of Fish and Wildlife · Los Banos, CA",
+    "location": "Los Banos, CA",
+    "deadline": "December 28, 2026",
+    "deadline_date": "2026-12-28",
+    "badge": "Good fit",
+    "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=543226",
+    "metaLine": "Los Banos, CA · career · by Dec 28",
+    "body": "Surveys, camera monitoring, habitat suitability assessment and trapping of invasive nutria in Merced County wetlands. Housing not stated. Pay/stipend not published on the posting. Apply by December 28, 2026.",
+    "desc": "Matches her trapping, camera-trap and suitability analysis skills almost exactly.",
+    "pills": [
+      "CA",
+      "career"
+    ],
+    "employer_type": "government",
+    "url_label": "Nutria Eradication Technician (Fish and Wildlife Technician, 12-month) — California Department of Fish and Wildlife, Los Banos, CA",
+    "links": [
+      {
+        "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=543226",
+        "label": "🔗 Nutria Eradication Technician (Fish and Wildlife Technician, 12-month) — California Department of Fish and Wildlife, Los Banos, CA"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "unknown"
+  },
+  {
+    "type": "Internship",
+    "cat": "Internships",
+    "src": "erin_internships.html",
+    "src_label": "Internships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "West Coast / Pacific",
+    "id": "item-4291",
+    "title": "Environmental Services Intern, Natural Resources (Monterey District) — California State Parks, Monterey, CA",
+    "org": "California State Parks · Monterey, CA",
+    "location": "Monterey, CA",
+    "deadline": "December 29, 2026",
+    "deadline_date": "2026-12-29",
+    "badge": "Good fit",
+    "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=542877",
+    "metaLine": "Monterey, CA · internship · $18.17 - $27.24 per hour · by Dec 29",
+    "body": "Intermittent paid natural resources intern positions in the Monterey District. Housing is not available. Published pay: $18.17 - $27.24 per hour. Apply by December 29, 2026.",
+    "desc": "Paid natural-resource field work in State Parks; confirm class eligibility for graduates.",
+    "pills": [
+      "CA",
+      "internship"
+    ],
+    "employer_type": "government",
+    "pay": "$18.17 - $27.24 per hour",
+    "url_label": "Environmental Services Intern, Natural Resources (Monterey District) — California State Parks, Monterey, CA",
+    "links": [
+      {
+        "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=542877",
+        "label": "🔗 Environmental Services Intern, Natural Resources (Monterey District) — California State Parks, Monterey, CA"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "unknown"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "West Coast / Pacific",
+    "id": "item-4292",
+    "title": "Forestry Aide, CAL FIRE (Shasta County) — California Department of Forestry and Fire Protection, Redding, CA",
+    "org": "California Department of Forestry and Fire Protection · Redding, CA",
+    "location": "Redding, CA",
+    "deadline": "December 24, 2026",
+    "deadline_date": "2026-12-24",
+    "badge": "Good fit",
+    "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=542720",
+    "metaLine": "Redding, CA · career · $3,744.00 - $4,630.00 per month · by Dec 24",
+    "body": "Temporary full-time forestry aide; non-testing classification open to anyone meeting minimum qualifications. Housing not stated. Published pay: $3,744.00 - $4,630.00 per month. Apply by December 24, 2026.",
+    "desc": "Low-barrier field job in forest resource work.",
+    "pills": [
+      "CA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$3,744.00 - $4,630.00 per month",
+    "url_label": "Forestry Aide, CAL FIRE (Shasta County) — California Department of Forestry and Fire Protection, Redding, CA",
+    "links": [
+      {
+        "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=542720",
+        "label": "🔗 Forestry Aide, CAL FIRE (Shasta County) — California Department of Forestry and Fire Protection, Redding, CA"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "unknown"
+  },
+  {
+    "type": "Internship",
+    "cat": "Internships",
+    "src": "erin_internships.html",
+    "src_label": "Internships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "National / Remote / Multiple",
+    "id": "item-4293",
+    "title": "Let's Go Birding Internship (7 posted sites: Colorado NM, Cuyahoga Valley, DC, Boston, Saipan) — Environment for the Americas with the National Park Service / partners, Fruita, CO",
+    "org": "Environment for the Americas with the National Park Service / partners · Fruita, CO",
+    "location": "Fruita, CO",
+    "deadline": "February 14, 2027",
+    "deadline_date": "2027-02-14",
+    "badge": "Good fit",
+    "url": "https://environmentamericas.org/job/lets-go-birding-internship-colorado-national-monument/",
+    "metaLine": "Fruita, CO · internship · $640 per week as a stipend, plus · by Feb 14",
+    "body": "May 9 to July 30, 2027 internship leading accessible birding and bird-conservation outreach at NPS sites including Colorado National Monument, Cuyahoga Valley, Kenilworth Aquatic Gardens, Oxon Cove, Saugus Iron Works and American Memorial Park. Ages 18-30 (35 for veterans); housing included; the postings print the due date as February 14, 2026, evidently meaning 2027. Published pay: $640 per week as a stipend, plus housing, travel assistance and field supplies. Start: 2027-05-09. Apply by February 14, 2027.",
+    "desc": "Bird conservation fieldwork with NPS and housing, though outreach-centred.",
+    "pills": [
+      "CO",
+      "internship"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$640 per week as a stipend, plus housing, travel assistance and field supplies",
+    "start": "2027-05-09",
+    "url_label": "Let's Go Birding Internship (7 posted sites: Colorado NM, Cuyahoga Valley, DC, Boston, Saipan) — Environment for the Americas with the National Park Service / partners, Fruita, CO",
+    "links": [
+      {
+        "href": "https://environmentamericas.org/job/lets-go-birding-internship-colorado-national-monument/",
+        "label": "🔗 Let's Go Birding Internship (7 posted sites: Colorado NM, Cuyahoga Valley, DC, Boston, Saipan) — Environment for the Americas with the National Park Service / partners, Fruita, CO"
+      }
+    ],
+    "housing_provided": true,
+    "start_date": "2027-05-09",
+    "relocation": "local"
+  },
+  {
+    "type": "Internship",
+    "cat": "Internships",
+    "src": "erin_internships.html",
+    "src_label": "Internships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "West Coast / Pacific",
+    "id": "item-4294",
+    "title": "Community Science Intern, Golden Gate National Parks Conservancy — Environment for the Americas with the National Park Service / partners, San Francisco, CA",
+    "org": "Environment for the Americas with the National Park Service / partners · San Francisco, CA",
+    "location": "San Francisco, CA",
+    "deadline": "January 8, 2027",
+    "deadline_date": "2027-01-08",
+    "badge": "Strong fit",
+    "url": "https://environmentamericas.org/job/community-science-intern-with-golden-gate-national-parks-conservancy-2/",
+    "metaLine": "San Francisco, CA · internship · $800 per week · by Jan 8",
+    "body": "36-week community science internship (volunteer field surveys, Marin Wildlife Watch and BioBlitz programs, fieldwork and data) with the Golden Gate National Parks Conservancy. No age limit is stated; personal vehicle required and housing is not offered in the posting. Published pay: $800 per week. Start: 2027-02-15. Apply by January 8, 2027.",
+    "desc": "Community science monitoring experience with a major park non-profit.",
+    "pills": [
+      "CA",
+      "internship"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$800 per week",
+    "start": "2027-02-15",
+    "url_label": "Community Science Intern, Golden Gate National Parks Conservancy — Environment for the Americas with the National Park Service / partners, San Francisco, CA",
+    "links": [
+      {
+        "href": "https://environmentamericas.org/job/community-science-intern-with-golden-gate-national-parks-conservancy-2/",
+        "label": "🔗 Community Science Intern, Golden Gate National Parks Conservancy — Environment for the Americas with the National Park Service / partners, San Francisco, CA"
+      }
+    ],
+    "housing_provided": false,
+    "start_date": "2027-02-15",
+    "relocation": "lead"
+  },
+  {
+    "type": "Internship",
+    "cat": "Internships",
+    "src": "erin_internships.html",
+    "src_label": "Internships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "West Coast / Pacific",
+    "id": "item-4295",
+    "title": "Conservation Education Intern, Siuslaw National Forest — Environment for the Americas with the National Park Service / partners, Waldport, OR",
+    "org": "Environment for the Americas with the National Park Service / partners · Waldport, OR",
+    "location": "Waldport, OR",
+    "deadline": "February 14, 2027",
+    "deadline_date": "2027-02-14",
+    "badge": "Good fit",
+    "url": "https://environmentamericas.org/job/conservation-education-intern-onsite-siuslaw-national-forest-2/",
+    "metaLine": "Waldport, OR · internship · $650 per week, housing provided, · by Feb 14",
+    "body": "21-week USFS conservation education internship, May 10 to October 1, 2027. Housing is provided. Published pay: $650 per week, housing provided, and round-trip travel assistance. Start: 2027-05-10. Apply by February 14, 2027.",
+    "desc": "Paid coastal national forest season with housing, on the education side of conservation.",
+    "pills": [
+      "OR",
+      "internship"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$650 per week, housing provided, and round-trip travel assistance",
+    "start": "2027-05-10",
+    "url_label": "Conservation Education Intern, Siuslaw National Forest — Environment for the Americas with the National Park Service / partners, Waldport, OR",
+    "links": [
+      {
+        "href": "https://environmentamericas.org/job/conservation-education-intern-onsite-siuslaw-national-forest-2/",
+        "label": "🔗 Conservation Education Intern, Siuslaw National Forest — Environment for the Americas with the National Park Service / partners, Waldport, OR"
+      }
+    ],
+    "housing_provided": true,
+    "start_date": "2027-05-10",
+    "relocation": "housed"
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "West Coast / Pacific",
+    "id": "item-4296",
+    "title": "LTBMU Prescribed Burn Crew Member (AmeriCorps), Great Basin Institute — Great Basin Institute with USFS Lake Tahoe Basin Management Unit, South Lake Tahoe, CA",
+    "org": "Great Basin Institute with USFS Lake Tahoe Basin Management Unit · South Lake Tahoe, CA",
+    "location": "South Lake Tahoe, CA",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://www.paycomonline.net/v4/ats/web.php/portal/A1ADEF5691B02D64E998539442696918/jobs/438666",
+    "metaLine": "South Lake Tahoe, CA · service · Living Allowance $704.00/week wi · rolling",
+    "body": "1700-hour AmeriCorps fuels and prescribed fire crew beginning March 1, 2027. At least 18 with a high school diploma, no upper age limit stated; housing provided. Published pay: Living Allowance $704.00/week with housing fully provided; $24.00/day per diem in the field; Education Award of $7,395.00. Start: 2027-03-01. Deadline: Rolling / open until filled.",
+    "desc": "Full-year restoration and fuels field experience with USFS and free housing.",
+    "pills": [
+      "CA",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "Living Allowance $704.00/week with housing fully provided; $24.00/day per diem in the field; Education Award of $7,395.00",
+    "start": "2027-03-01",
+    "url_label": "LTBMU Prescribed Burn Crew Member (AmeriCorps), Great Basin Institute — Great Basin Institute with USFS Lake Tahoe Basin Management Unit, South Lake Tahoe, CA",
+    "links": [
+      {
+        "href": "https://www.paycomonline.net/v4/ats/web.php/portal/A1ADEF5691B02D64E998539442696918/jobs/438666",
+        "label": "🔗 LTBMU Prescribed Burn Crew Member (AmeriCorps), Great Basin Institute — Great Basin Institute with USFS Lake Tahoe Basin Management Unit, South Lake Tahoe, CA"
+      }
+    ],
+    "housing_provided": true,
+    "start_date": "2027-03-01",
+    "relocation": "housed"
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "West Coast / Pacific",
+    "id": "item-4298",
+    "title": "SCA GIS Field and Data Technician, USACE Willamette Valley Project — Student Conservation Association (SCA), Junction City, OR",
+    "org": "Student Conservation Association (SCA) · Junction City, OR",
+    "location": "Junction City, OR",
+    "deadline": "Rolling / open until filled",
+    "badge": "Top recommendation",
+    "url": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001244181500",
+    "metaLine": "Junction City, OR · service · $700 weekly allowance (includes  · rolling",
+    "body": "Individual placement doing GIS field data collection and data work with ArcGIS Pro and Online. Housing is not provided (covered by the allowance); posting states no upper age limit. Published pay: $700 weekly allowance (includes living expenses, commuting allowance, and housing allowance). Deadline: Rolling / open until filled.",
+    "desc": "A direct GIS technician placement matching her spatial skills.",
+    "pills": [
+      "OR",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$700 weekly allowance (includes living expenses, commuting allowance, and housing allowance)",
+    "url_label": "SCA GIS Field and Data Technician, USACE Willamette Valley Project — Student Conservation Association (SCA), Junction City, OR",
+    "links": [
+      {
+        "href": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001244181500",
+        "label": "🔗 SCA GIS Field and Data Technician, USACE Willamette Valley Project — Student Conservation Association (SCA), Junction City, OR"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "lead"
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Midwest & Great Plains",
+    "id": "item-4299",
+    "title": "SCA Biological Technician, Windom Wetland Management District — Student Conservation Association (SCA), Windom, MN",
+    "org": "Student Conservation Association (SCA) · Windom, MN",
+    "location": "Windom, MN",
+    "deadline": "Rolling / open until filled",
+    "badge": "Top recommendation",
+    "url": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001244131906",
+    "metaLine": "Windom, MN · service · Living allowance $650/week; roun · rolling",
+    "body": "USFWS Wetland Management District biological technician placement. Housing is not provided. Ages 16-30 (35 for veterans). Published pay: Living allowance $650/week; roundtrip travel allowance $1100. Deadline: Rolling / open until filled.",
+    "desc": "Prairie wetland fieldwork with USFWS matches her delineation background.",
+    "pills": [
+      "MN",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "Living allowance $650/week; roundtrip travel allowance $1100",
+    "url_label": "SCA Biological Technician, Windom Wetland Management District — Student Conservation Association (SCA), Windom, MN",
+    "links": [
+      {
+        "href": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001244131906",
+        "label": "🔗 SCA Biological Technician, Windom Wetland Management District — Student Conservation Association (SCA), Windom, MN"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "lead"
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Midwest & Great Plains",
+    "id": "item-4300",
+    "title": "SCA Invasive Species Management, Windom Wetland Management District — Student Conservation Association (SCA), Windom, MN",
+    "org": "Student Conservation Association (SCA) · Windom, MN",
+    "location": "Windom, MN",
+    "deadline": "Rolling / open until filled",
+    "badge": "Strong fit",
+    "url": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001243161206",
+    "metaLine": "Windom, MN · service · Living Allowance $685/week; Relo · rolling",
+    "body": "Herbicide-based invasive plant management on wetland district lands. Housing is not provided. Ages 16-30 (35 for veterans). Published pay: Living Allowance $685/week; Relocation Allowance $1,100. Deadline: Rolling / open until filled.",
+    "desc": "Wetland restoration field season with USFWS.",
+    "pills": [
+      "MN",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "Living Allowance $685/week; Relocation Allowance $1,100",
+    "url_label": "SCA Invasive Species Management, Windom Wetland Management District — Student Conservation Association (SCA), Windom, MN",
+    "links": [
+      {
+        "href": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001243161206",
+        "label": "🔗 SCA Invasive Species Management, Windom Wetland Management District — Student Conservation Association (SCA), Windom, MN"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "lead"
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Midwest & Great Plains",
+    "id": "item-4301",
+    "title": "SCA Invasive Species Management, Morris Wetland Management District — Student Conservation Association (SCA), Morris, MN",
+    "org": "Student Conservation Association (SCA) · Morris, MN",
+    "location": "Morris, MN",
+    "deadline": "Rolling / open until filled",
+    "badge": "Strong fit",
+    "url": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001243160906",
+    "metaLine": "Morris, MN · service · Living Allowance $685/week; Relo · rolling",
+    "body": "Invasive plant management on Morris Wetland Management District lands. Housing is not provided. Ages 16-30 (35 for veterans). Published pay: Living Allowance $685/week; Relocation Allowance $1,100. Deadline: Rolling / open until filled.",
+    "desc": "Wetland restoration work on the federal refuge system.",
+    "pills": [
+      "MN",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "Living Allowance $685/week; Relocation Allowance $1,100",
+    "url_label": "SCA Invasive Species Management, Morris Wetland Management District — Student Conservation Association (SCA), Morris, MN",
+    "links": [
+      {
+        "href": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001243160906",
+        "label": "🔗 SCA Invasive Species Management, Morris Wetland Management District — Student Conservation Association (SCA), Morris, MN"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "lead"
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Midwest & Great Plains",
+    "id": "item-4302",
+    "title": "SCA Invasive Species Management, Detroit Lakes — Student Conservation Association (SCA), Detroit Lakes, MN",
+    "org": "Student Conservation Association (SCA) · Detroit Lakes, MN",
+    "location": "Detroit Lakes, MN",
+    "deadline": "Rolling / open until filled",
+    "badge": "Strong fit",
+    "url": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001243161306",
+    "metaLine": "Detroit Lakes, MN · service · Living Allowance $685/week; Relo · rolling",
+    "body": "Invasive species treatment on USFWS wetland district lands. Housing is not provided. Ages 16-30 (35 for veterans). Published pay: Living Allowance $685/week; Relocation Allowance $1,100. Deadline: Rolling / open until filled.",
+    "desc": "Restoration fieldwork in a wetland-rich region.",
+    "pills": [
+      "MN",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "Living Allowance $685/week; Relocation Allowance $1,100",
+    "url_label": "SCA Invasive Species Management, Detroit Lakes — Student Conservation Association (SCA), Detroit Lakes, MN",
+    "links": [
+      {
+        "href": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001243161306",
+        "label": "🔗 SCA Invasive Species Management, Detroit Lakes — Student Conservation Association (SCA), Detroit Lakes, MN"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "lead"
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "West Coast / Pacific",
+    "id": "item-4303",
+    "title": "SCA Habitat & Restoration, Washington Maritime National Wildlife Refuge Complex — Student Conservation Association (SCA), Sequim, WA",
+    "org": "Student Conservation Association (SCA) · Sequim, WA",
+    "location": "Sequim, WA",
+    "deadline": "Rolling / open until filled",
+    "badge": "Strong fit",
+    "url": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001243892306",
+    "metaLine": "Sequim, WA · service · $500 weekly living allowance; $9 · rolling",
+    "body": "Eight-month habitat restoration placement on a USFWS refuge complex, with on-site housing paid from the monthly allowance. Ages 16-30 (35 for veterans). Published pay: $500 weekly living allowance; $900 monthly housing allowance (8 months); $1,100 travel allowance. Deadline: Rolling / open until filled.",
+    "desc": "Coastal habitat restoration with USFWS.",
+    "pills": [
+      "WA",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$500 weekly living allowance; $900 monthly housing allowance (8 months); $1,100 travel allowance",
+    "url_label": "SCA Habitat & Restoration, Washington Maritime National Wildlife Refuge Complex — Student Conservation Association (SCA), Sequim, WA",
+    "links": [
+      {
+        "href": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001243892306",
+        "label": "🔗 SCA Habitat & Restoration, Washington Maritime National Wildlife Refuge Complex — Student Conservation Association (SCA), Sequim, WA"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "lead"
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Southwest",
+    "id": "item-4304",
+    "title": "SCA Habitat Management Technician, Imperial National Wildlife Refuge — Student Conservation Association (SCA), Yuma, AZ",
+    "org": "Student Conservation Association (SCA) · Yuma, AZ",
+    "location": "Yuma, AZ",
+    "deadline": "Rolling / open until filled",
+    "badge": "Strong fit",
+    "url": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001243029800",
+    "metaLine": "Yuma, AZ · service · $980/week Living Allowance; $650 · rolling",
+    "body": "Habitat management on Lower Colorado River refuge lands including equipment operation. Free bunkhouse housing on refuge. Published pay: $980/week Living Allowance; $650 Travel Allowance; $1500 Duty Travel Reimbursement. Deadline: Rolling / open until filled.",
+    "desc": "Desert river wetland habitat work with free housing and a high allowance.",
+    "pills": [
+      "AZ",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$980/week Living Allowance; $650 Travel Allowance; $1500 Duty Travel Reimbursement",
+    "url_label": "SCA Habitat Management Technician, Imperial National Wildlife Refuge — Student Conservation Association (SCA), Yuma, AZ",
+    "links": [
+      {
+        "href": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001243029800",
+        "label": "🔗 SCA Habitat Management Technician, Imperial National Wildlife Refuge — Student Conservation Association (SCA), Yuma, AZ"
+      }
+    ],
+    "housing_provided": true,
+    "relocation": "housed"
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Midwest & Great Plains",
+    "id": "item-4305",
+    "title": "SCA Endangered Species Conservation Member, Michigan Ecological Services Field Office — Student Conservation Association (SCA), East Lansing, MI",
+    "org": "Student Conservation Association (SCA) · East Lansing, MI",
+    "location": "East Lansing, MI",
+    "deadline": "Rolling / open until filled",
+    "badge": "Top recommendation",
+    "url": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001242764000",
+    "metaLine": "East Lansing, MI · service · Living Allowance $650/week; Relo · rolling",
+    "body": "USFWS Ecological Services placement; asks for some experience with report writing, data analysis, GIS and field research. Housing is not provided. Ages 16-30 (35 for veterans). Published pay: Living Allowance $650/week; Relocation Allowance $1,100. Deadline: Rolling / open until filled.",
+    "desc": "Endangered species work with USFWS using her GIS and field research experience.",
+    "pills": [
+      "MI",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "Living Allowance $650/week; Relocation Allowance $1,100",
+    "url_label": "SCA Endangered Species Conservation Member, Michigan Ecological Services Field Office — Student Conservation Association (SCA), East Lansing, MI",
+    "links": [
+      {
+        "href": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001242764000",
+        "label": "🔗 SCA Endangered Species Conservation Member, Michigan Ecological Services Field Office — Student Conservation Association (SCA), East Lansing, MI"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "lead"
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Northeast",
+    "id": "item-4306",
+    "title": "SCA Fish Hatchery Placement, Craig Brook National Fish Hatchery — Student Conservation Association (SCA), East Orland, ME",
+    "org": "Student Conservation Association (SCA) · East Orland, ME",
+    "location": "East Orland, ME",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001242146900",
+    "metaLine": "East Orland, ME · service · $400 weekly living allowance · rolling",
+    "body": "Atlantic salmon conservation hatchery placement; fisheries or biology coursework expected. Shared on-site housing provided. Ages 16-30 (35 for veterans). Published pay: $400 weekly living allowance. Deadline: Rolling / open until filled.",
+    "desc": "Species-recovery experience with free housing.",
+    "pills": [
+      "ME",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$400 weekly living allowance",
+    "url_label": "SCA Fish Hatchery Placement, Craig Brook National Fish Hatchery — Student Conservation Association (SCA), East Orland, ME",
+    "links": [
+      {
+        "href": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001242146900",
+        "label": "🔗 SCA Fish Hatchery Placement, Craig Brook National Fish Hatchery — Student Conservation Association (SCA), East Orland, ME"
+      }
+    ],
+    "housing_provided": true,
+    "relocation": "local"
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Midwest & Great Plains",
+    "id": "item-4307",
+    "title": "SCA Fisheries Assistant, Oklahoma Fish & Wildlife Conservation Office — Student Conservation Association (SCA), Tishomingo, OK",
+    "org": "Student Conservation Association (SCA) · Tishomingo, OK",
+    "location": "Tishomingo, OK",
+    "deadline": "Rolling / open until filled",
+    "badge": "Strong fit",
+    "url": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001242884106",
+    "metaLine": "Tishomingo, OK · service · Living Allowance $800/week · rolling",
+    "body": "USFWS fish and wildlife conservation office field assistant. No housing provided; no upper age limit stated. Published pay: Living Allowance $800/week. Deadline: Rolling / open until filled.",
+    "desc": "Aquatic field sampling with USFWS.",
+    "pills": [
+      "OK",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "Living Allowance $800/week",
+    "url_label": "SCA Fisheries Assistant, Oklahoma Fish & Wildlife Conservation Office — Student Conservation Association (SCA), Tishomingo, OK",
+    "links": [
+      {
+        "href": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001242884106",
+        "label": "🔗 SCA Fisheries Assistant, Oklahoma Fish & Wildlife Conservation Office — Student Conservation Association (SCA), Tishomingo, OK"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "lead"
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Alaska, Hawaii & Territories",
+    "id": "item-4308",
+    "title": "SCA Alaska Fire Ecology Data and Field Placement — Student Conservation Association (SCA), Fairbanks, AK",
+    "org": "Student Conservation Association (SCA) · Fairbanks, AK",
+    "location": "Fairbanks, AK",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001243650606",
+    "metaLine": "Fairbanks, AK · service · $850/week living allowance; $1,0 · rolling",
+    "body": "Six-month fire ecology data and field placement; coursework or experience in ecology or environmental science expected. No housing provided, but a housing allowance is paid. Published pay: $850/week living allowance; $1,016.67/month housing allowance (6 months). Deadline: Rolling / open until filled.",
+    "desc": "Ecological data work open to environmental science graduates, with a solid allowance.",
+    "pills": [
+      "AK",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$850/week living allowance; $1,016.67/month housing allowance (6 months)",
+    "url_label": "SCA Alaska Fire Ecology Data and Field Placement — Student Conservation Association (SCA), Fairbanks, AK",
+    "links": [
+      {
+        "href": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001243650606",
+        "label": "🔗 SCA Alaska Fire Ecology Data and Field Placement — Student Conservation Association (SCA), Fairbanks, AK"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "lead"
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Alaska, Hawaii & Territories",
+    "id": "item-4309",
+    "title": "SCA Alaska Winter Forest Service Wildlife Placement — Student Conservation Association (SCA), Cordova, AK",
+    "org": "Student Conservation Association (SCA) · Cordova, AK",
+    "location": "Cordova, AK",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001242883706",
+    "metaLine": "Cordova, AK · service · $600/week living allowance; $300 · rolling",
+    "body": "Winter wildlife support on the national forest, housed in a shared USFS bunkhouse or cabin. Ages 18-30 (35 for veterans). Published pay: $600/week living allowance; $300/month housing stipend; $1500 roundtrip travel allowance. Deadline: Rolling / open until filled.",
+    "desc": "Winter wildlife fieldwork with USFS and provided lodging.",
+    "pills": [
+      "AK",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$600/week living allowance; $300/month housing stipend; $1500 roundtrip travel allowance",
+    "url_label": "SCA Alaska Winter Forest Service Wildlife Placement — Student Conservation Association (SCA), Cordova, AK",
+    "links": [
+      {
+        "href": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001242883706",
+        "label": "🔗 SCA Alaska Winter Forest Service Wildlife Placement — Student Conservation Association (SCA), Cordova, AK"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "lead"
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "West Coast / Pacific",
+    "id": "item-4310",
+    "title": "SCA Nurseries Placement, Presidio and Marin Headlands Nurseries — Student Conservation Association (SCA), San Francisco, CA",
+    "org": "Student Conservation Association (SCA) · San Francisco, CA",
+    "location": "San Francisco, CA",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001243650306",
+    "metaLine": "San Francisco, CA · service · $640/week Living Allowance · rolling",
+    "body": "Native plant nursery work supporting restoration in the Golden Gate parklands, including leading volunteers. Member is responsible for housing. Published pay: $640/week Living Allowance. Deadline: Rolling / open until filled.",
+    "desc": "Restoration nursery experience useful for wetland revegetation.",
+    "pills": [
+      "CA",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$640/week Living Allowance",
+    "url_label": "SCA Nurseries Placement, Presidio and Marin Headlands Nurseries — Student Conservation Association (SCA), San Francisco, CA",
+    "links": [
+      {
+        "href": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001243650306",
+        "label": "🔗 SCA Nurseries Placement, Presidio and Marin Headlands Nurseries — Student Conservation Association (SCA), San Francisco, CA"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "lead"
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "West Coast / Pacific",
+    "id": "item-4311",
+    "title": "SCA Army Corps Environmental Compliance Placement — Student Conservation Association (SCA), Pomeroy, WA",
+    "org": "Student Conservation Association (SCA) · Pomeroy, WA",
+    "location": "Pomeroy, WA",
+    "deadline": "Rolling / open until filled",
+    "badge": "Strong fit",
+    "url": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001243883500",
+    "metaLine": "Pomeroy, WA · service · $400 Weekly Living Allowance; $4 · rolling",
+    "body": "Seven-month placement assisting a US Army Corps of Engineers project with environmental compliance monitoring and records. Housing allowance covers an apartment (Pullman area recommended). Published pay: $400 Weekly Living Allowance; $40 Weekly Commuting Allowance; $1200 Monthly Housing Allowance (7 months). Deadline: Rolling / open until filled.",
+    "desc": "Environmental compliance exposure with USACE, relevant to Corps wetland work.",
+    "pills": [
+      "WA",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$400 Weekly Living Allowance; $40 Weekly Commuting Allowance; $1200 Monthly Housing Allowance (7 months)",
+    "url_label": "SCA Army Corps Environmental Compliance Placement — Student Conservation Association (SCA), Pomeroy, WA",
+    "links": [
+      {
+        "href": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001243883500",
+        "label": "🔗 SCA Army Corps Environmental Compliance Placement — Student Conservation Association (SCA), Pomeroy, WA"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "lead"
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Northeast",
+    "id": "item-4312",
+    "title": "SCA Urban Green Tree Care Fellow — Student Conservation Association (SCA), Philadelphia, PA",
+    "org": "Student Conservation Association (SCA) · Philadelphia, PA",
+    "location": "Philadelphia, PA",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001242884006",
+    "metaLine": "Philadelphia, PA · service · $850/week stipend, 40 hours per  · rolling",
+    "body": "Physical urban tree care fellowship. Housing is not provided; no upper age limit stated. Published pay: $850/week stipend, 40 hours per week. Deadline: Rolling / open until filled.",
+    "desc": "Urban forestry restoration experience on the East Coast.",
+    "pills": [
+      "PA",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$850/week stipend, 40 hours per week",
+    "url_label": "SCA Urban Green Tree Care Fellow — Student Conservation Association (SCA), Philadelphia, PA",
+    "links": [
+      {
+        "href": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001242884006",
+        "label": "🔗 SCA Urban Green Tree Care Fellow — Student Conservation Association (SCA), Philadelphia, PA"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "local"
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Southwest",
+    "id": "item-4313",
+    "title": "SCA Padre Island Urban Green Sand Corps Crew Member — Student Conservation Association (SCA), Corpus Christi, TX",
+    "org": "Student Conservation Association (SCA) · Corpus Christi, TX",
+    "location": "Corpus Christi, TX",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001242883806",
+    "metaLine": "Corpus Christi, TX · service · Living allowance $600 per week;  · rolling",
+    "body": "Crew restoring and protecting coastal dune and beach resources at Padre Island. Ages 16-30 (35 for veterans). Published pay: Living allowance $600 per week; $1,100 relocation allowance; meals included. Deadline: Rolling / open until filled.",
+    "desc": "Coastal restoration fieldwork.",
+    "pills": [
+      "TX",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "Living allowance $600 per week; $1,100 relocation allowance; meals included",
+    "url_label": "SCA Padre Island Urban Green Sand Corps Crew Member — Student Conservation Association (SCA), Corpus Christi, TX",
+    "links": [
+      {
+        "href": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001242883806",
+        "label": "🔗 SCA Padre Island Urban Green Sand Corps Crew Member — Student Conservation Association (SCA), Corpus Christi, TX"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "lead"
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Northeast",
+    "id": "item-4314",
+    "title": "New Hampshire Conservation Corps Field Crew Member (SCA) — Student Conservation Association (SCA), Concord, NH",
+    "org": "Student Conservation Association (SCA) · Concord, NH",
+    "location": "Concord, NH",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001243650706",
+    "metaLine": "Concord, NH · service · rolling",
+    "body": "AmeriCorps crew (minimum 1200 hours) from March 29 to October 29, 2027 doing trail and conservation work with chainsaw and first aid training. Minimum age 21, no upper limit stated; housing provided for the term. Pay/stipend not published on the posting. Start: 2027-03-29. Deadline: Rolling / open until filled.",
+    "desc": "Seven-month crew season with certifications and housing.",
+    "pills": [
+      "NH",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "start": "2027-03-29",
+    "url_label": "New Hampshire Conservation Corps Field Crew Member (SCA) — Student Conservation Association (SCA), Concord, NH",
+    "links": [
+      {
+        "href": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001243650706",
+        "label": "🔗 New Hampshire Conservation Corps Field Crew Member (SCA) — Student Conservation Association (SCA), Concord, NH"
+      }
+    ],
+    "housing_provided": true,
+    "start_date": "2027-03-29",
+    "relocation": "local"
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Mountain West",
+    "id": "item-4315",
+    "title": "SCA Canyonlands Backcountry Members — Student Conservation Association (SCA), Moab, UT",
+    "org": "Student Conservation Association (SCA) · Moab, UT",
+    "location": "Moab, UT",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001236639206",
+    "metaLine": "Moab, UT · service · Living allowance $600/week; Roun · rolling",
+    "body": "Backcountry NPS placements with multi-day camping; shared furnished apartment with private bedroom. Ages 16-30 (35 for veterans). Published pay: Living allowance $600/week; Roundtrip Travel Allowance $1100. Deadline: Rolling / open until filled.",
+    "desc": "NPS backcountry resource season with housing.",
+    "pills": [
+      "UT",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "Living allowance $600/week; Roundtrip Travel Allowance $1100",
+    "url_label": "SCA Canyonlands Backcountry Members — Student Conservation Association (SCA), Moab, UT",
+    "links": [
+      {
+        "href": "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001236639206",
+        "label": "🔗 SCA Canyonlands Backcountry Members — Student Conservation Association (SCA), Moab, UT"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "lead"
+  },
+  {
+    "type": "Internship",
+    "cat": "Internships",
+    "src": "erin_internships.html",
+    "src_label": "Internships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Southeast & Appalachia",
+    "id": "item-4316",
+    "title": "Mid Pinellas County Anchor Steward (shorebird season) — Audubon Florida, St. Pete Beach, FL",
+    "org": "Audubon Florida · St. Pete Beach, FL",
+    "location": "St. Pete Beach, FL",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://audubon.wd503.myworkdayjobs.com/Audubon/job/Audubon-Florida---Remote/Mid-Pinellas-County-Anchor-Steward_JR1297",
+    "metaLine": "St. Pete Beach, FL · internship · $19.00 / hour · rolling",
+    "body": "Seasonal shorebird stewardship at St. Pete Beach and Redington Shores, including data collection and volunteer support. A degree in natural resources or similar is preferred. No housing mentioned. Published pay: $19.00 / hour. Deadline: Rolling / open until filled.",
+    "desc": "Matches her degree and builds bird survey experience.",
+    "pills": [
+      "FL",
+      "internship"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$19.00 / hour",
+    "url_label": "Mid Pinellas County Anchor Steward (shorebird season) — Audubon Florida, St. Pete Beach, FL",
+    "links": [
+      {
+        "href": "https://audubon.wd503.myworkdayjobs.com/Audubon/job/Audubon-Florida---Remote/Mid-Pinellas-County-Anchor-Steward_JR1297",
+        "label": "🔗 Mid Pinellas County Anchor Steward (shorebird season) — Audubon Florida, St. Pete Beach, FL"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "local"
+  },
+  {
+    "type": "Internship",
+    "cat": "Internships",
+    "src": "erin_internships.html",
+    "src_label": "Internships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Southeast & Appalachia",
+    "id": "item-4317",
+    "title": "South Pinellas County Anchor Steward (shorebird season) — Audubon Florida, St. Petersburg, FL",
+    "org": "Audubon Florida · St. Petersburg, FL",
+    "location": "St. Petersburg, FL",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://audubon.wd503.myworkdayjobs.com/Audubon/job/Audubon-Florida---Remote/South-Pinellas-County-Anchor-Steward_JR1294",
+    "metaLine": "St. Petersburg, FL · internship · $19.00 / hour · rolling",
+    "body": "Monitors nesting birds and manages volunteer stewardship at Fort De Soto County Park and Shell Key Preserve. A natural resources degree is preferred. No housing mentioned. Published pay: $19.00 / hour. Deadline: Rolling / open until filled.",
+    "desc": "Entry-level coastal bird monitoring.",
+    "pills": [
+      "FL",
+      "internship"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$19.00 / hour",
+    "url_label": "South Pinellas County Anchor Steward (shorebird season) — Audubon Florida, St. Petersburg, FL",
+    "links": [
+      {
+        "href": "https://audubon.wd503.myworkdayjobs.com/Audubon/job/Audubon-Florida---Remote/South-Pinellas-County-Anchor-Steward_JR1294",
+        "label": "🔗 South Pinellas County Anchor Steward (shorebird season) — Audubon Florida, St. Petersburg, FL"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "local"
+  },
+  {
+    "type": "Internship",
+    "cat": "Internships",
+    "src": "erin_internships.html",
+    "src_label": "Internships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Southeast & Appalachia",
+    "id": "item-4318",
+    "title": "Lee County Barrier Island Anchor Steward (shorebird season) — Audubon Florida, Lee County, FL",
+    "org": "Audubon Florida · Lee County, FL",
+    "location": "Lee County, FL",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://audubon.wd503.myworkdayjobs.com/Audubon/job/Audubon-Florida---Corkscrew-Swamp-Sanctuary/Lee-County-Barrier-Island-Anchor-Steward_JR1286",
+    "metaLine": "Lee County, FL · internship · $19.00 / hour · rolling",
+    "body": "Shorebird stewardship based at Cayo Costa State Park, starting in April through the end of nesting season. No housing mentioned in the posting. Published pay: $19.00 / hour. Start: April 2027. Deadline: Rolling / open until filled.",
+    "desc": "Paid coastal bird stewardship season.",
+    "pills": [
+      "FL",
+      "internship"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$19.00 / hour",
+    "start": "April 2027",
+    "url_label": "Lee County Barrier Island Anchor Steward (shorebird season) — Audubon Florida, Lee County, FL",
+    "links": [
+      {
+        "href": "https://audubon.wd503.myworkdayjobs.com/Audubon/job/Audubon-Florida---Corkscrew-Swamp-Sanctuary/Lee-County-Barrier-Island-Anchor-Steward_JR1286",
+        "label": "🔗 Lee County Barrier Island Anchor Steward (shorebird season) — Audubon Florida, Lee County, FL"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "local"
+  },
+  {
+    "type": "Internship",
+    "cat": "Internships",
+    "src": "erin_internships.html",
+    "src_label": "Internships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Southeast & Appalachia",
+    "id": "item-4320",
+    "title": "Working Lands Apprentice — Audubon South Carolina, Charleston, SC",
+    "org": "Audubon South Carolina · Charleston, SC",
+    "location": "Charleston, SC",
+    "deadline": "Rolling / open until filled",
+    "badge": "Strong fit",
+    "url": "https://audubon.wd503.myworkdayjobs.com/Audubon/job/Charleston-SC/Working-Lands-Apprentice_JR1290",
+    "metaLine": "Charleston, SC · internship · $19.00 / hour · rolling",
+    "body": "Joins supervised private-landowner habitat visits, keeps program records and gets supervised field exposure to prescribed fire. No housing mentioned. Published pay: $19.00 / hour. Deadline: Rolling / open until filled.",
+    "desc": "Paid entry door into private-lands habitat conservation.",
+    "pills": [
+      "SC",
+      "internship"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$19.00 / hour",
+    "url_label": "Working Lands Apprentice — Audubon South Carolina, Charleston, SC",
+    "links": [
+      {
+        "href": "https://audubon.wd503.myworkdayjobs.com/Audubon/job/Charleston-SC/Working-Lands-Apprentice_JR1290",
+        "label": "🔗 Working Lands Apprentice — Audubon South Carolina, Charleston, SC"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "local"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southeast & Appalachia",
+    "id": "item-4321",
+    "title": "Late Successional Habitat Ecological Restoration Crew Leader — The Nature Conservancy, Elkins, WV",
+    "org": "The Nature Conservancy · Elkins, WV",
+    "location": "Elkins, WV",
+    "deadline": "January 7, 2027",
+    "deadline_date": "2027-01-07",
+    "badge": "Strong fit",
+    "url": "https://nature.wd108.myworkdayjobs.com/ExternalCareers/job/Elkins-West-Virginia/Late-Successional-Habitat-Ecological-Restoration-Crew-Leader_JR104591",
+    "metaLine": "Elkins, WV · career · by Jan 7",
+    "body": "Temporary April 5 to September 30, 2027 job leading a three-person chainsaw and herbicide restoration crew on the Monongahela National Forest, with mapping and monitoring. Requires a science-related associate's degree and 1 year of related experience or equivalent. No housing mentioned. Pay/stipend not published on the posting. Start: April 5, 2027. Apply by January 7, 2027.",
+    "desc": "Forest restoration crew leadership near Virginia that builds on her AmeriCorps NCCC time.",
+    "pills": [
+      "WV",
+      "career"
+    ],
+    "employer_type": "non-profit",
+    "start": "April 5, 2027",
+    "url_label": "Late Successional Habitat Ecological Restoration Crew Leader — The Nature Conservancy, Elkins, WV",
+    "links": [
+      {
+        "href": "https://nature.wd108.myworkdayjobs.com/ExternalCareers/job/Elkins-West-Virginia/Late-Successional-Habitat-Ecological-Restoration-Crew-Leader_JR104591",
+        "label": "🔗 Late Successional Habitat Ecological Restoration Crew Leader — The Nature Conservancy, Elkins, WV"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "local"
   }
 ]
