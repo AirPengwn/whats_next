@@ -34141,23 +34141,23 @@
     "src_label": "Internships",
     "status": {
       "kind": "s-new",
-      "label": "✨ New — August 3, 2026"
+      "label": "✨ Re-posted — December 22, 2026"
     },
-    "cycle": "next",
+    "cycle": "current",
     "deadline_kind": "fixed",
-    "deadline_date": "2026-10-01",
+    "deadline_date": "2027-02-28",
     "region": "West Coast / Pacific",
     "start": "See posting",
     "id": "item-781",
     "title": "Beaver Habitat Internship — Beaver Works Oregon",
     "org": "Think Wild Central Oregon · Bend, OR",
     "location": "Bend, Oregon",
-    "deadline": "2026-10-01",
+    "deadline": "February 28, 2027",
     "pay": "",
     "stipend": "$1,000 stipend on successful completion (the position is formally unpaid; 280 hours over three 8-hour shifts per week)",
     "benefits": "⚠️ No stipend is published on the posting — confirm whether this is paid before committing",
     "badge": "Good fit",
-    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=110847",
+    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120759",
     "url_label": "TAMU board — Think Wild 110847",
     "links": [
       {
@@ -178117,5 +178117,320 @@
     ],
     "housing_provided": true,
     "relocation": "housed"
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "West Coast / Pacific",
+    "id": "item-4406",
+    "title": "Sierra Nevada Scientists-in-Parks: Forests, Hydrology and Data (3 positions, AmeriCorps) — NPS Sierra Nevada Inventory & Monitoring Network / Conservation Legacy, Three Rivers, CA",
+    "org": "NPS Sierra Nevada Inventory & Monitoring Network / Conservation Legacy · Three Rivers, CA",
+    "location": "Three Rivers, CA",
+    "deadline": "January 17, 2027",
+    "deadline_date": "2027-01-17",
+    "badge": "Strong fit",
+    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=121031",
+    "metaLine": "Three Rivers, CA · service · $675 per week living allowance p · by Jan 17",
+    "body": "Summer 2027 ecology assistants supporting forest, hydrology and data monitoring in Sequoia, Kings Canyon and Yosemite. Housing is provided; Scientists-in-Parks is normally limited to ages 18-30. Published pay: $675 per week living allowance plus $2,817.14 AmeriCorps education award and $450 relocation allowance. Start: May 2027. Apply by January 17, 2027.",
+    "desc": "Ecological monitoring and hydrology with NPS, a direct federal pathway.",
+    "pills": [
+      "CA",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$675 per week living allowance plus $2,817.14 AmeriCorps education award and $450 relocation allowance",
+    "start": "May 2027",
+    "url_label": "Sierra Nevada Scientists-in-Parks: Forests, Hydrology and Data (3 positions, AmeriCorps) — NPS Sierra Nevada Inventory & Monitoring Network / Conservation Legacy, Three Rivers, CA",
+    "links": [
+      {
+        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=121031",
+        "label": "🔗 Sierra Nevada Scientists-in-Parks: Forests, Hydrology and Data (3 positions, AmeriCorps) — NPS Sierra Nevada Inventory & Monitoring Network / Conservation Legacy, Three Rivers, CA"
+      }
+    ],
+    "housing_provided": true,
+    "relocation": "housed"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Alaska, Hawaii & Territories",
+    "id": "item-4407",
+    "title": "Fisheries Technician I, Kitoi Bay Hatchery (16 seasonal positions) — Kodiak Regional Aquaculture Association, Kodiak, AK",
+    "org": "Kodiak Regional Aquaculture Association · Kodiak, AK",
+    "location": "Kodiak, AK",
+    "deadline": "January 31, 2027",
+    "deadline_date": "2027-01-31",
+    "badge": "Good fit",
+    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120960",
+    "metaLine": "Kodiak, AK · career · $17.55 to $22.30 per hour · by Jan 31",
+    "body": "Remote salmon hatchery work on Afognak Island with seasons between February and December 2027. Travel reimbursement up to $750; no-cost transient housing is mentioned. Published pay: $17.55 to $22.30 per hour. Start: February 2027. Apply by January 31, 2027.",
+    "desc": "Entry-level salmon field job.",
+    "pills": [
+      "AK",
+      "career"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$17.55 to $22.30 per hour",
+    "start": "February 2027",
+    "url_label": "Fisheries Technician I, Kitoi Bay Hatchery (16 seasonal positions) — Kodiak Regional Aquaculture Association, Kodiak, AK",
+    "links": [
+      {
+        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120960",
+        "label": "🔗 Fisheries Technician I, Kitoi Bay Hatchery (16 seasonal positions) — Kodiak Regional Aquaculture Association, Kodiak, AK"
+      }
+    ],
+    "housing_provided": true,
+    "relocation": "housed"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Alaska, Hawaii & Territories",
+    "id": "item-4408",
+    "title": "Stikine River Fish & Wildlife Technician II (salmon stock assessment) — Alaska Department of Fish and Game, Wrangell, AK",
+    "org": "Alaska Department of Fish and Game · Wrangell, AK",
+    "location": "Wrangell, AK",
+    "deadline": "January 15, 2027",
+    "deadline_date": "2027-01-15",
+    "badge": "Good fit",
+    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=121239",
+    "metaLine": "Wrangell, AK · career · $20.21 per hour plus overtime · by Jan 15",
+    "body": "Captures and tags Chinook, sockeye and coho on remote field camps between April and September 2027; high school diploma, driver's license and passport listed, with no residency limit stated. Published pay: $20.21 per hour plus overtime. Start: April 2027. Apply by January 15, 2027.",
+    "desc": "Remote salmon field work.",
+    "pills": [
+      "AK",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$20.21 per hour plus overtime",
+    "start": "April 2027",
+    "url_label": "Stikine River Fish & Wildlife Technician II (salmon stock assessment) — Alaska Department of Fish and Game, Wrangell, AK",
+    "links": [
+      {
+        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=121239",
+        "label": "🔗 Stikine River Fish & Wildlife Technician II (salmon stock assessment) — Alaska Department of Fish and Game, Wrangell, AK"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "unknown"
+  },
+  {
+    "type": "Internship",
+    "cat": "Internships",
+    "src": "erin_internships.html",
+    "src_label": "Internships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "West Coast / Pacific",
+    "id": "item-4410",
+    "title": "Beaver Habitat Internship (Fall) — Think Wild, Bend, OR",
+    "org": "Think Wild · Bend, OR",
+    "location": "Bend, OR",
+    "deadline": "June 6, 2027",
+    "deadline_date": "2027-06-06",
+    "badge": "Good fit",
+    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120760",
+    "metaLine": "Bend, OR · internship · $1,000 stipend (unpaid education · by Jun 6",
+    "body": "Beaver Works beaver and riparian habitat internship, September to November 2027. Housing assistance available on request. Published pay: $1,000 stipend (unpaid educational internship). Start: September 2027. Apply by June 6, 2027.",
+    "desc": "Wildlife conservation non-profit experience; stipend is small.",
+    "pills": [
+      "OR",
+      "internship"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$1,000 stipend (unpaid educational internship)",
+    "start": "September 2027",
+    "url_label": "Beaver Habitat Internship (Fall) — Think Wild, Bend, OR",
+    "links": [
+      {
+        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120760",
+        "label": "🔗 Beaver Habitat Internship (Fall) — Think Wild, Bend, OR"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "unknown"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "West Coast / Pacific",
+    "id": "item-4412",
+    "title": "Oregon Rangeland Monitoring Protocol Technicians (1 lead, 4 crew) — High Desert Partnership, Hines, OR",
+    "org": "High Desert Partnership · Hines, OR",
+    "location": "Hines, OR",
+    "deadline": "Rolling / open until filled",
+    "badge": "Strong fit",
+    "url": "https://ornaturalresourcesjobboard.org/full-time-seasonal/oregon-rangeland-monitoring-protocol-technicians-and-crew-lead/",
+    "metaLine": "Hines, OR · career · $16-$22/hour DOE · rolling",
+    "body": "Seasonal vegetation monitoring tracking habitat restoration progress across rangelands, late May/early June to late September 2027, with camping. Housing available. Published pay: $16-$22/hour DOE. Start: May 2027. Deadline: Rolling / open until filled.",
+    "desc": "Restoration monitoring with a collaborative conservation non-profit.",
+    "pills": [
+      "OR",
+      "career"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$16-$22/hour DOE",
+    "start": "May 2027",
+    "url_label": "Oregon Rangeland Monitoring Protocol Technicians (1 lead, 4 crew) — High Desert Partnership, Hines, OR",
+    "links": [
+      {
+        "href": "https://ornaturalresourcesjobboard.org/full-time-seasonal/oregon-rangeland-monitoring-protocol-technicians-and-crew-lead/",
+        "label": "🔗 Oregon Rangeland Monitoring Protocol Technicians (1 lead, 4 crew) — High Desert Partnership, Hines, OR"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "lead"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "West Coast / Pacific",
+    "id": "item-4413",
+    "title": "Fish and Stream Habitat Technician — High Desert Partnership, John Day, OR",
+    "org": "High Desert Partnership · John Day, OR",
+    "location": "John Day, OR",
+    "deadline": "Rolling / open until filled",
+    "badge": "Strong fit",
+    "url": "https://ornaturalresourcesjobboard.org/full-time-seasonal/fish-and-stream-habitat-technician-2/",
+    "metaLine": "John Day, OR · career · $17-$22/hour DOE · rolling",
+    "body": "Seasonal fish and stream habitat monitoring supporting forest collaborative projects, late May/early June to late September 2027. Forest Service housing provided in John Day. Published pay: $17-$22/hour DOE. Start: May 2027. Deadline: Rolling / open until filled.",
+    "desc": "Watershed and stream fieldwork with housing.",
+    "pills": [
+      "OR",
+      "career"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$17-$22/hour DOE",
+    "start": "May 2027",
+    "url_label": "Fish and Stream Habitat Technician — High Desert Partnership, John Day, OR",
+    "links": [
+      {
+        "href": "https://ornaturalresourcesjobboard.org/full-time-seasonal/fish-and-stream-habitat-technician-2/",
+        "label": "🔗 Fish and Stream Habitat Technician — High Desert Partnership, John Day, OR"
+      }
+    ],
+    "housing_provided": true,
+    "relocation": "housed"
+  },
+  {
+    "type": "Internship",
+    "cat": "Internships",
+    "src": "erin_internships.html",
+    "src_label": "Internships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "West Coast / Pacific",
+    "id": "item-4414",
+    "title": "Vegetation Management Intern — Point Reyes National Seashore Association, Point Reyes Station, CA",
+    "org": "Point Reyes National Seashore Association · Point Reyes Station, CA",
+    "location": "Point Reyes Station, CA",
+    "deadline": "January 3, 2027",
+    "deadline_date": "2027-01-03",
+    "badge": "Strong fit",
+    "url": "https://theapplicantmanager.com/jobs?pos=P4145",
+    "metaLine": "Point Reyes Station, CA · internship · by Jan 3",
+    "body": "Assists with native seed collection, invasive plant treatment, vegetation monitoring and mapping, and possibly water quality and rangeland monitoring. Housing not stated. Pay/stipend not published on the posting. Apply by January 3, 2027.",
+    "desc": "Restoration, GPS/GIS and water-quality tasks with a park partner non-profit.",
+    "pills": [
+      "CA",
+      "internship"
+    ],
+    "employer_type": "non-profit",
+    "url_label": "Vegetation Management Intern — Point Reyes National Seashore Association, Point Reyes Station, CA",
+    "links": [
+      {
+        "href": "https://theapplicantmanager.com/jobs?pos=P4145",
+        "label": "🔗 Vegetation Management Intern — Point Reyes National Seashore Association, Point Reyes Station, CA"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "unknown"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "West Coast / Pacific",
+    "id": "item-4415",
+    "title": "Natural Resources Maintenance Worker I, Extra-Help — Sonoma County Regional Parks, Santa Rosa, CA",
+    "org": "Sonoma County Regional Parks · Santa Rosa, CA",
+    "location": "Santa Rosa, CA",
+    "deadline": "January 22, 2027",
+    "deadline_date": "2027-01-22",
+    "badge": "Strong fit",
+    "url": "https://www.governmentjobs.com/careers/sonoma/jobs/5559517/natural-resources-maintenance-worker-i-extra-help",
+    "metaLine": "Santa Rosa, CA · career · $26.48 - $30.56 Hourly · by Jan 22",
+    "body": "Multiple early-career field positions on the Natural Resources team: habitat restoration, invasive management, ecological monitoring, fuels and process-based restoration. Housing not stated. Published pay: $26.48 - $30.56 Hourly. Apply by January 22, 2027.",
+    "desc": "Entry-level restoration and monitoring.",
+    "pills": [
+      "CA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$26.48 - $30.56 Hourly",
+    "url_label": "Natural Resources Maintenance Worker I, Extra-Help — Sonoma County Regional Parks, Santa Rosa, CA",
+    "links": [
+      {
+        "href": "https://www.governmentjobs.com/careers/sonoma/jobs/5559517/natural-resources-maintenance-worker-i-extra-help",
+        "label": "🔗 Natural Resources Maintenance Worker I, Extra-Help — Sonoma County Regional Parks, Santa Rosa, CA"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "unknown"
   }
 ]
