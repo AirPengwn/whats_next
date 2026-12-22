@@ -1,20 +1,227 @@
-# Weekly opportunity sweep — 2026-12-15
+# Weekly opportunity sweep — 2026-12-22
 
-**Added 12 new** opportunities:
-- Wildlife Management Scientific Aid — California Department of Fish and Wildlife, Fresno, CA — _Strong_ · West Coast / Pacific · deadline: December 23, 2026
-- Fish and Wildlife Scientific Aid (Steelhead Report and Restoration Card Program) — California Department of Fish and Wildlife, Yolo County, CA — _Strong_ · West Coast / Pacific · deadline: December 29, 2026
-- KISC CRB Technician (Coconut Rhinoceros Beetle) — Pacific Cooperative Studies Unit, University of Hawaii (via RCUH), Kapaa, HI — _Good_ · Alaska, Hawaii & Territories · deadline: December 28, 2026
-- PCSU Field Project Technician I (West Hawaii National Historical Parks) — Pacific Cooperative Studies Unit, University of Hawaii (via RCUH), Kailua-Kona, HI — _Good_ · Alaska, Hawaii & Territories · deadline: January 6, 2027
-- KISC Ant Technician — Pacific Cooperative Studies Unit, University of Hawaii (via RCUH), Kapaa, HI — _Good_ · Alaska, Hawaii & Territories · deadline: December 23, 2026
-- Invasive Species Field Associate I (Kauai) — Pacific Cooperative Studies Unit, University of Hawaii (via RCUH), Kapaa, HI — _Good_ · Alaska, Hawaii & Territories · deadline: December 22, 2026
-- PCSU Maui Nui Fuels Mitigation Field Project Assistant — Pacific Cooperative Studies Unit, University of Hawaii (via RCUH), Maui, HI — _Good_ · Alaska, Hawaii & Territories · deadline: January 10, 2027
-- PTA NR Field Technician (Pohakuloa Training Area) — University of Hawaii Office of the Vice President for Research and Innovation (via RCUH), Hawaii Island, HI — _Good_ · Alaska, Hawaii & Territories · deadline: December 24, 2026
-- NNRM Predator Control & Forest Bird Associate II — Pacific Cooperative Studies Unit, University of Hawaii (via RCUH), Puu Waawaa, HI — _Good_ · Alaska, Hawaii & Territories · deadline: January 11, 2027
-- Laboratory Technician (Oceanography) — University of Hawaii at Manoa SOEST, Department of Oceanography (via RCUH), Honolulu, HI — _Good_ · Alaska, Hawaii & Territories · deadline: December 25, 2026
-- Environmental Analyst (entry level) - Nutrient Biogeochemistry, San Francisco Bay — San Francisco Estuary Institute (SFEI), Richmond, CA — _Excellent_ · West Coast / Pacific · deadline: December 21, 2026
-- GIS Support Technician - AmeriCorps (Stewards Individual Placement with NPS National Trails Office) — Conservation Legacy (Stewards Individual Placements) / National Park Service, Seattle, WA — _Strong_ · West Coast / Pacific · deadline: Contact the lead first (no fixed deadline posted)
+**Added 204 new** opportunities:
+- Riparian and Wetland Ecological Monitoring Crew Leads/Botanists/Technicians — University of Montana, Western US (multiple sites) — _Excellent_ · National / Remote / Multiple · deadline: January 11, 2027
+- Pennington Conservation District Manager — Pennington Conservation District (County), Rapid City, SD — _Reach / review_ · Midwest & Great Plains · deadline: March 31, 2027
+- Invasive Species Control and Mapping Technician, Sudbury, Massachusetts — USFWS, Sudbury, MA — _Strong_ · Northeast · deadline: January 15, 2027
+- Ecologist- Recent Grad Student Contractor — USGS Northern Prairie Wildlife Research Center, Jamestown, ND — _Reach / review_ · Midwest & Great Plains · deadline: December 31, 2026
+- Fish and Aquatic Invasive Species Biologist — U.S. Geological Survey Columbia Environmental Research Center, Columbia, MO — _Strong_ · Midwest & Great Plains · deadline: January 15, 2027
+- Summer Wetland Field Technician and Crew Lead Positions to Survey Mountain Wetlands in Wyoming — University of Wyoming, Laramie, WY — _Excellent_ · Mountain West · deadline: February 12, 2027
+- Native Aquatics Technician I (Wildlife Tech I) — Utah Division of Wildlife Resources, Vernal, UT — _Good_ · Mountain West · deadline: March 1, 2027
+- NJ Fish & Wildlife Beach-Nesting Bird Tech (Southern NJ) — New Jersey Fish & Wildlife, New Jersey (southern coast) — _Good_ · Northeast · deadline: January 15, 2027
+- Biological Science Technicians - New Mexico and Montana — Bureau of Reclamation, New Mexico and eastern Montana — _Strong_ · National / Remote / Multiple · deadline: December 28, 2026
+- Raptor Survey Coordinator, Indiana DNR — Indiana Department of Natural Resources, Bloomington, IN — _Good_ · Midwest & Great Plains · deadline: January 5, 2027
+- Fish Culturist — Wyoming Game & Fish Division, Wyoming (multiple sites) — _Good_ · Mountain West · deadline: January 12, 2027
+- Rangeland Field Technician — University of Idaho Rangeland Center, Idaho (statewide) — _Good_ · Mountain West · deadline: January 22, 2027
+- Fish Health Biologist- Fish and Wildlife Scientist III — Vermont Fish and Wildlife Department, Randolph Center, VT — _Reach / review_ · Northeast · deadline: January 8, 2027
+- Call for interest - MS Graduate Assistantship — University of Alaska Fairbanks, Fairbanks, AK — _Strong_ · Alaska, Hawaii & Territories · deadline: January 12, 2027
+- Research Technician — University of Houston-Clear Lake, Houston, TX — _Strong_ · Southwest · deadline: March 1, 2027
+- Amphibian Research Technicians Needed — USGS, Massachusetts (statewide) — _Strong_ · Northeast · deadline: January 5, 2027
+- Lead Hydrologic/Soils Technician - Tahoe National Forest — American Conservation Experience, Truckee, CA — _Excellent_ · West Coast / Pacific · deadline: January 30, 2027
+- Watershed Aide (Vegetation Management) — Marin Municipal Water District (County), Fairfax, CA — _Good_ · West Coast / Pacific · deadline: January 10, 2027
+- Forestry Team Member (Timber) - Tahoe National Forest — American Conservation Experience, Tahoe National Forest, CA — _Good_ · West Coast / Pacific · deadline: January 30, 2027
+- Rooftop Seabird Monitor — Audubon Florida, Santa Rosa County, FL — _Good_ · Southeast & Appalachia · deadline: March 15, 2027
+- Navarre Beach Seabird Monitor — Audubon Florida, Navarre, FL — _Good_ · Southeast & Appalachia · deadline: March 15, 2027
+- Biological Intern, Eastern Massachusetts NWR Complex — USFWS, Sudbury, MA — _Strong_ · Northeast · deadline: January 15, 2027
+- Conservation Field Herpetology Technician — Toledo Zoo, Toledo, OH — _Good_ · Midwest & Great Plains · deadline: January 15, 2027
+- M.S. Graduate Assistantship: Spotted Turtle Wetland Habitat — Coastal Carolina University, Conway, SC — _Excellent_ · Southeast & Appalachia · deadline: January 9, 2027
+- Ag Conservation Technician, Engineering Assistance (Western PA – 100% remote) — Pennsylvania Association of Conservation Districts, Western Pennsylvania (remote-based) — _Strong_ · Northeast · deadline: January 8, 2027
+- Environmental Leadership Fellowship — Virginia Conservation Network, Virginia (remote work allowed) — _Excellent_ · Southeast & Appalachia · deadline: February 10, 2027
+- Seasonal field technician positions with the Brudvig Lab at Michigan State University — Michigan State University, East Lansing, MI — _Strong_ · Midwest & Great Plains · deadline: January 10, 2027
+- Wildlife Rehabilitator — The Wildlife Center of Virginia, Waynesboro, VA — _Good_ · Southeast & Appalachia · deadline: January 18, 2027
+- Field Crew Supervisor — Missouri Department of Conservation, Farmington, MO — _Good_ · Midwest & Great Plains · deadline: December 31, 2026
+- Wildlife Biologist — US Army Corps of Engineers, Pasco, WA — _Strong_ · West Coast / Pacific · deadline: December 29, 2026
+- Northern Spotted Owl Surveyor — Hamer Environmental, Coos Bay, OR — _Good_ · West Coast / Pacific · deadline: January 15, 2027
+- Natural Resources Management Individual Placement — Northwest Youth Corps, Lapwai, ID — _Good_ · Mountain West · deadline: March 1, 2027
+- Biological Technician — USDA-ARS, Burns, OR — _Good_ · West Coast / Pacific · deadline: February 26, 2027
+- Wilderness Intern 52-Weeks — National Park Service, Multiple national parks — _Good_ · National / Remote / Multiple · deadline: January 16, 2027
+- Field Technician/Shorebird Monitor Supervisor — Duxbury Beach Reservation, Duxbury, MA — _Good_ · Northeast · deadline: January 31, 2027
+- 2027 Habitat Conservation Plan Associate — County of Volusia (County), Daytona Beach, FL — _Good_ · Southeast & Appalachia · deadline: January 16, 2027
+- 2027 Sea Turtle Lighting Associate — County of Volusia (County), Daytona Beach, FL — _Good_ · Southeast & Appalachia · deadline: January 16, 2027
+- Fisheries Technician II (Off-grid Salmon Hatchery) - ALASKA — Prince William Sound Aquaculture Corporation, Prince William Sound, AK — _Good_ · Alaska, Hawaii & Territories · deadline: March 1, 2027
+- NCRN Avian Point Count Crew Lead (1) and Technicians (2) — University of Delaware, Harpers Ferry, WV — _Strong_ · Southeast & Appalachia · deadline: May 31, 2027
+- Fisheries Management Intern (free housing provided) — Georgia Department of Natural Resources, Brinson, GA — _Good_ · Southeast & Appalachia · deadline: February 12, 2027
+- Wildlife Technician (Lake Tahoe Basin Management Unit) — Great Basin Institute, South Lake Tahoe, CA — _Strong_ · West Coast / Pacific · deadline: January 31, 2027
+- Wetland Management District Support Members, Prairie Pothole Region — American Conservation Experience, Fergus Falls, MN — _Strong_ · Midwest & Great Plains · deadline: January 3, 2027
+- Engineering/Planning/Surveying Technician II - Delaware Environmental Laboratory — Kent Conservation District (County), Smyrna, DE — _Good_ · Northeast · deadline: December 31, 2026
+- Range Ecology Technician — United States Department of Agriculture - Agricultural Research Service; Eastern Oregon Agricultural Research Center, Burns, OR — _Good_ · West Coast / Pacific · deadline: March 31, 2027
+- Terrestrial Ecological Monitoring Crew Leads — University of Montana- O'Connor Center for the Rocky Mountain West, Montana and Idaho (multiple sites) — _Good_ · Mountain West · deadline: January 19, 2027
+- OPS Fisheries and Wildlife Biologist II; Lake Placid, FL — Florida Fish and Wildlife Conservation Commission, Lake Placid, FL — _Strong_ · Southeast & Appalachia · deadline: January 17, 2027
+- Wildlife Biological Aide III- Deer Program — Delaware Division of Fish & Wildlife, Smyrna, DE — _Good_ · Northeast · deadline: January 8, 2027
+- Game Management Intern — West Virginia Division of Natural Resources, West Virginia (statewide) — _Good_ · Southeast & Appalachia · deadline: January 15, 2027
+- Range Ecologist (MO) — National Audubon Society, Missouri (statewide) — _Strong_ · Midwest & Great Plains · deadline: January 18, 2027
+- Invasive Plant Strike Team Members (Traveling) - Mingo National Wildlife Refuge — American Conservation Experience, Puxico, MO — _Good_ · Midwest & Great Plains · deadline: January 5, 2027
+- Smithsonian Grassland Bird Internship — Smithsonian Migratory Bird Center, Montana (statewide) — _Strong_ · Mountain West · deadline: March 17, 2027
+- Pronghorn Fawning Technician, TX Panhandle — Texas A & M University - Kingsville, Dalhart, TX — _Good_ · Southwest · deadline: January 29, 2027
+- Data Management Specialist 2 - Oregon Alternative Gear Field Coordinator — Pacific States Marine Fisheries Commission, Oregon coast (multiple ports) — _Reach / review_ · West Coast / Pacific · deadline: January 5, 2027
+- Fisheries & Wildlife Biological Scientist III (Waterfowl), T.M. Goodwin WMA — Florida Fish and Wildlife Conservation Commission, Brevard County, FL — _Strong_ · Southeast & Appalachia · deadline: January 17, 2027
+- Avian Field Technician - Appalachian Avian Community Monitoring (Golden-winged Warbler focus) — West Virginia University, Rainelle, WV — _Strong_ · Southeast & Appalachia · deadline: January 31, 2027
+- Fisheries Technician - Lake Powell — Utah State University, Page, AZ — _Good_ · Southwest · deadline: February 5, 2027
+- Seasonal Seabird Technician — Shoals Marine Laboratory, Isles of Shoals, NH — _Good_ · Northeast · deadline: January 31, 2027
+- Summer/Fall 2027 Cyanobacteria Monitoring Internship — Assoc. to Preserve Cape Cod, Dennis, MA — _Excellent_ · Northeast · deadline: March 1, 2027
+- Seabird and Waterbird Technician- Infrastructure Monitoring and Minimization Project — Archipelago Research and Conservation LLC (ARC), Hanapepe, HI — _Good_ · Alaska, Hawaii & Territories · deadline: January 18, 2027
+- Lead Technician - Michigan WTD Harvest Project (MSU Research Technologist II (CT10)) — Michigan State University, East Lansing, MI — _Good_ · Midwest & Great Plains · deadline: January 5, 2027
+- Fisheries and Wildlife Biologist, Native Fish Hatchery and Restoration — Grand Portage Band of Lake Superior Chippewa, Grand Portage, MN — _Strong_ · Midwest & Great Plains · deadline: January 31, 2027
+- Forestry Technician — Feather River Resource Conservation District, Quincy, CA — _Good_ · West Coast / Pacific · deadline: January 18, 2027
+- Stream Monitoring and Aquatic Invasive Species Prevention/Outreach Coordinator — Rock River Coalition, Jefferson, WI — _Strong_ · Midwest & Great Plains · deadline: January 18, 2027
+- AIM Field Technician — Eastern Nevada Landscape Coalition, Elko, NV — _Good_ · Mountain West · deadline: March 1, 2027
+- Seasonal Restoration Technician — Bat Conservation International Inc., Silver City, NM — _Strong_ · Southwest · deadline: January 16, 2027
+- Environmental Scientist — Westwood Professional Services, Fort Worth, TX — _Strong_ · Southwest · deadline: May 1, 2027
+- Hydrologic Technician (Seasonal) — U.S. Fish and Wildlife Service- Sheldon-Hart Mountain National Wildlife Refuge Complex, Plush, OR — _Excellent_ · West Coast / Pacific · deadline: December 28, 2026
+- Biological / Ecology / Remote Sensing Technician — Eastern Oregon Agricultural Research Center, Burns, OR — _Strong_ · West Coast / Pacific · deadline: January 15, 2027
+- Biologist and technician, non-native frog control in Florida — University of Florida, Ruskin, FL — _Good_ · Southeast & Appalachia · deadline: February 1, 2027
+- Habitat Monitoring Technician Member — American Conservation Experience, St George, UT — _Strong_ · Mountain West · deadline: January 16, 2027
+- Seasonal Community Science Technician — John Ball Zoo, Grand Rapids, MI — _Good_ · Midwest & Great Plains · deadline: February 18, 2027
+- Green Stormwater Infrastructure Technician — Clinton River Watershed Council, Rochester Hills, MI — _Strong_ · Midwest & Great Plains · deadline: January 24, 2027
+- Biological Sciences Research Technician: R5 Amphibian Assistant Field Coordinator — Oregon State University, Sonora, CA — _Good_ · West Coast / Pacific · deadline: January 9, 2027
+- Post-baccalaureate Research Fellow (Herpetology) — Archbold Biological Station, Venus, FL — _Strong_ · Southeast & Appalachia · deadline: January 8, 2027
+- Riverine Turtle Seasonal Technician — Clemson University, Western North Carolina — _Excellent_ · Southeast & Appalachia · deadline: January 15, 2027
+- Avian Field Technician, Point Counts in New Mexico and Arizona — Bird Conservancy of the Rockies, New Mexico and Arizona — _Good_ · Southwest · deadline: February 13, 2027
+- Fisheries Science Technician I - Seasonal — Idaho Power, Boise, ID — _Good_ · Mountain West · deadline: December 28, 2026
+- Piping Plover Monitoring: Biological Technician — Piping plover monitoring project (contact Aaron Gregor), Northern Great Plains (multiple sites) — _Good_ · Midwest & Great Plains · deadline: February 15, 2027
+- Natural Resources Tech (Wildlife, Temporary) — Travis County Transportation and Natural Resources (County), Austin, TX — _Strong_ · Southwest · deadline: January 15, 2027
+- Fisheries Technician (Starting Date: between 2/28/2027 and 3/2/2027) — Colorado Parks and Wildlife, Brush, CO — _Good_ · Mountain West · deadline: March 2, 2027
+- Seabird Island Supervisors (7) and Research Assistants (15) — Audubon Seabird Institute, Maine (statewide) — _Good_ · Northeast · deadline: February 12, 2027
+- Shellfish Aquaculture Research Farm Manager — Virginia Institute of Marine Science, Gloucester Point, VA — _Good_ · Southeast & Appalachia · deadline: January 31, 2027
+- Lesser Prairie-Chicken Technician - New Mexico (pre-announcement) — USGS New Mexico Cooperative Fish and Wildlife Research Unit, Milnesand, NM — _Good_ · Southwest · deadline: January 31, 2027
+- Private Lands Forestry Consulting Internship, Pennsylvania — Ruffed Grouse Society, Pennsylvania (statewide) — _Good_ · Northeast · deadline: January 31, 2027
+- Summer Conservationist - The Ridges Sanctuary — Wisconsin Conservation Corps, Baileys Harbor, WI — _Good_ · Midwest & Great Plains · deadline: January 9, 2027
+- Land Steward and Outreach Member — Wisconsin Conservation Corps, La Crosse, WI — _Good_ · Midwest & Great Plains · deadline: January 9, 2027
+- Aquatic Ecology Technician - Voyageurs National Park — Wisconsin Conservation Corps, International Falls, MN — _Strong_ · Midwest & Great Plains · deadline: January 9, 2027
+- Wildlife Biologist (Fisheries) TERM GS09 - National Park Service, Yosemite National Park — Yosemite National Park, El Portal, CA — _Reach / review_ · West Coast / Pacific · deadline: January 4, 2027
+- Vegetation Management Crew Leader — Alaska Center for Conservation Scinece, Anchorage, AK — _Good_ · Alaska, Hawaii & Territories · deadline: January 30, 2027
+- 2027 Sustainable Forestry Interns — NorthWoods Stewardship Center, East Charleston, VT — _Good_ · Northeast · deadline: February 4, 2027
+- Seasonal Wildlife Field Assistant — Nantucket Conservation Foundation, Nantucket, MA — _Strong_ · Northeast · deadline: January 31, 2027
+- Fishery Management Specialist — Azura Consulting LLC, Remote — _Reach / review_ · National / Remote / Multiple · deadline: January 8, 2027
+- Avian Field Technician (Idaho, Montana, & Utah) — Intermountain Bird Observatory (Boise State University), Idaho, Montana and Utah — _Good_ · Mountain West · deadline: March 31, 2027
+- Grassland Bird Community Technician - Montana, Nebraska, South Dakota, & Wyoming — Intermountain Bird Observatory (Boise State University), MT, NE, SD and neighbouring states — _Good_ · Midwest & Great Plains · deadline: February 28, 2027
+- Summer Botany Position at Voyageurs National Park — National Park Service, Kabetogama, MN — _Good_ · Midwest & Great Plains · deadline: January 31, 2027
+- Summer Forestry Technician Positions at Voyageurs National Park — National Park Service, Kabetogama, MN — _Good_ · Midwest & Great Plains · deadline: January 31, 2027
+- PhD and Master's Student Positions in Aquaculture Genetics — Texas A&M University - Corpus Christi, Corpus Christi, TX — _Reach / review_ · Southwest · deadline: February 1, 2027
+- Conservation Project Manager — San Antonio Bay Partnership, Texas mid-coast (Seadrift / Port O'Connor) — _Strong_ · Southwest · deadline: January 31, 2027
+- Pisgah River Rangers Summer Intern — The Pisgah Conservancy, Pisgah Forest, NC — _Strong_ · Southeast & Appalachia · deadline: January 25, 2027
+- Cattail Treatment Research Technician — Minnesota Department of Natural Resources, Fergus Falls, MN — _Excellent_ · Midwest & Great Plains · deadline: January 7, 2027
+- Spring Migration Monitoring Crewmember - Gunsight Mountain HawkWatch — HawkWatch International, Palmer, AK — _Good_ · Alaska, Hawaii & Territories · deadline: January 22, 2027
+- USDA Wildlife Services Wildlife Technician — USDA Wildlife Services, Augusta, GA — _Good_ · Southeast & Appalachia · deadline: December 31, 2026
+- Fisheries Technician 1- Tagging Trailer Assistant — Pacific States Marine Fisheries Commission, Red Bluff, CA — _Good_ · West Coast / Pacific · deadline: December 30, 2026
+- Fishery Biologist 1- Tagging Trailer Operator — Pacific States Marine Fisheries Commission, Red Bluff, CA — _Good_ · West Coast / Pacific · deadline: December 27, 2026
+- Parks & Recreation Environmental Resource Seasonal (600 - 900 hours) — Upper Dublin Township (City), Willow Grove, PA — _Good_ · Northeast · deadline: January 11, 2027
+- Master's Assistantship: Animal Behavior and Welfare at the North Carolina Zoo — North Carolina State University, Raleigh, NC — _Good_ · Southeast & Appalachia · deadline: January 10, 2027
+- Harvest Inspector Trainee - Tahoe National Forest — American Conservation Experience, Nevada City, CA — _Reach / review_ · West Coast / Pacific · deadline: January 30, 2027
+- Gunnison Sage-Grouse Lek Count Coordinator / Wildlife Technician — Colorado Parks and Wildlife, Gunnison, CO — _Good_ · Mountain West · deadline: January 28, 2027
+- Lake Sturgeon Fish Culture Technician — Michigan State University, Onaway, MI — _Good_ · Midwest & Great Plains · deadline: January 11, 2027
+- Native Aquatics Biologist II, Moab Field Station, Utah — Utah Division of Wildlife Resources, Moab, UT — _Good_ · Mountain West · deadline: January 10, 2027
+- Lake Sturgeon Field and Hatchery Seasonal Technician — Michigan State University, Onaway, MI — _Good_ · Midwest & Great Plains · deadline: January 11, 2027
+- Wildlife Biologist 2, Private Lands Program — Georgia Department of Natural Resources, Bainbridge, GA — _Strong_ · Southeast & Appalachia · deadline: December 24, 2026
+- Waterfowl & Wetland Summer Technician — The Barker Ranch, West Richland, WA — _Excellent_ · West Coast / Pacific · deadline: April 1, 2027
+- Owl Field Technician — Owl Research Institute, Charlo, MT — _Good_ · Mountain West · deadline: February 15, 2027
+- NJ Fish & Wildlife Beach-Nesting Bird Tech (Northern NJ) — New Jersey Fish & Wildlife, Monmouth/Ocean counties, NJ — _Good_ · Northeast · deadline: January 15, 2027
+- Amphibian Research Technicians and Field Crew Leader Needed — USGS, Texas (statewide) — _Strong_ · Southwest · deadline: January 5, 2027
+- Lead Botany Technician - Tahoe National Forest — American Conservation Experience, Nevada City, CA — _Good_ · West Coast / Pacific · deadline: January 23, 2027
+- Botany Technician - Tahoe National Forest — American Conservation Experience, Tahoe National Forest, CA — _Good_ · West Coast / Pacific · deadline: January 23, 2027
+- Lead Forestry Technician (Timber) - Tahoe National Forest — American Conservation Experience, Tahoe National Forest, CA — _Good_ · West Coast / Pacific · deadline: January 30, 2027
+- Pensacola Beach Seabird Monitor — Audubon Florida, Pensacola, FL — _Good_ · Southeast & Appalachia · deadline: March 15, 2027
+- Herpetology Telemetry Technician — Toledo Zoo, Toledo, OH region — _Good_ · Midwest & Great Plains · deadline: January 15, 2027
+- Fisheries Technician — Confederated Tribes of Warm Springs, The Dalles, OR — _Good_ · West Coast / Pacific · deadline: December 24, 2026
+- Biological Science Technician - Wildlife — USDA APHIS Wildlife Services, Pittstown, NJ — _Good_ · Northeast · deadline: December 31, 2026
+- Biological Science Technician (seasonal) — U. S. Fish and Wildlife Service, Marquette, MI — _Good_ · Midwest & Great Plains · deadline: December 28, 2026
+- Biological Science Technician (Rangelands) Burns, OR — USDA-Agriculture Research Service at the EOARC, Burns, OR — _Good_ · West Coast / Pacific · deadline: January 22, 2027
+- Fisheries Biological Aide — Idaho Department of Fish and Game, Coeur d'Alene, ID — _Good_ · Mountain West · deadline: February 28, 2027
+- Fisheries Management Technician — Idaho Department of Fish and Game, Coeur d'Alene, ID — _Good_ · Mountain West · deadline: February 28, 2027
+- Wildlife Crew Lead (Lake Tahoe Basin Management Unit) — Great Basin Institute, South Lake Tahoe, CA — _Good_ · West Coast / Pacific · deadline: December 31, 2026
+- Project Coordinator Member - Everglades National Park — American Conservation Experience, Homestead, FL — _Good_ · Southeast & Appalachia · deadline: February 1, 2027
+- Vegetation Management Strike Crew Member, SCC Four Corners (Durango )- AmeriCorps — Southwest Conservation Corps (Conservation Legacy), Durango, CO — _Good_ · Mountain West · deadline: May 31, 2027
+- Watershed Strike Crew Member, SCC Four Corners (Durango)- AmeriCorps — Southwest Conservation Corps (Conservation Legacy), Durango, CO — _Strong_ · Mountain West · deadline: May 31, 2027
+- Terrestrial Ecological Monitoring Technicians — University of Montana- O'Connor Center for the Rocky Mountain West, Montana and Idaho (multiple sites) — _Strong_ · Mountain West · deadline: January 19, 2027
+- Biological Science Member - Pipestone National Monument — American Conservation Experience, Pipestone, MN — _Strong_ · Midwest & Great Plains · deadline: February 1, 2027
+- Pronghorn Fawning Technician, TX Trans-Pecos — Texas A & M University - Kingsville, Alpine, TX — _Good_ · Southwest · deadline: January 29, 2027
+- Alaska Salmon Field Research Technician Positions — Prince William Sound Science Center, Cordova, AK — _Strong_ · Alaska, Hawaii & Territories · deadline: January 31, 2027
+- Fisheries Research Technician(s) — Idaho Department of Fish & Game, Coeur d'Alene, ID — _Good_ · Mountain West · deadline: March 31, 2027
+- Long-Term Conservation Crew Member, SCC Four Corners (Durango) - AmeriCorps — Southwest Conservation Corps (Conservation Legacy), Durango, CO — _Good_ · Mountain West · deadline: May 31, 2027
+- Summer Conservation Crew Member, SCC Four Corners (Durango) - AmeriCorps — Southwest Conservation Corps (Conservation Legacy), Durango, CO — _Good_ · Mountain West · deadline: May 31, 2027
+- Amphibian Field Technician: Wyoming — University of Wyoming, Pinedale, WY — _Good_ · Mountain West · deadline: January 25, 2027
+- Data Management Specialist 2 - California Alternative Gear Field Coordinator — Pacific States Marine Fisheries Commission, Monterey, CA — _Reach / review_ · West Coast / Pacific · deadline: January 5, 2027
+- AIM Crew Lead — Eastern Nevada Landscape Coalition, Elko, NV — _Good_ · Mountain West · deadline: March 1, 2027
+- Avian Point Count Technician (UT, CO, AZ, WY) — University of Delaware, Utah, Colorado, Arizona and Wyoming — _Good_ · Mountain West · deadline: February 15, 2027
+- Biological Sciences Research Technician: R5 Amphibian Crew Lead — Oregon State University, Sonora, CA — _Good_ · West Coast / Pacific · deadline: January 9, 2027
+- Biological Science Research Technician 1: R5 Amphibian — Oregon State University, Sonora, CA — _Strong_ · West Coast / Pacific · deadline: January 9, 2027
+- Avian Field Technician, Point Counts in the Northern Great Plains — Bird Conservancy of the Rockies, Northern Great Plains (multiple states) — _Good_ · Midwest & Great Plains · deadline: February 20, 2027
+- Avian Field Technician, Point counts in the Southern Great Plains — Bird Conservancy of the Rockies, Southern Great Plains (multiple states) — _Good_ · Midwest & Great Plains · deadline: February 13, 2027
+- Natural Resources Tech (Restoration, Temporary) — Travis County Transportation and Natural Resources (County), Austin, TX — _Strong_ · Southwest · deadline: January 15, 2027
+- Conservation Biologist I - Terrestrial Species Biologist — North Carolina Wildlife Resources Commission, Western North Carolina — _Strong_ · Southeast & Appalachia · deadline: January 7, 2027
+- 2027 Utah Conservation Corps Field Crew Member — Utah Conservation Corps, Utah (multiple sites) — _Good_ · Mountain West · deadline: July 15, 2027
+- Moab Field Station Native Aquatics Technician I and II — Utah Division of Wildlife Resources, Moab, UT — _Strong_ · Mountain West · deadline: January 6, 2027
+- Ecological Monitoring Technician (Las Vegas, NV) — Great Basin Institute, Las Vegas, NV — _Strong_ · Mountain West · deadline: January 11, 2027
+- Lead Wildlife Technician - Tahoe National Forest — American Conservation Experience, Foresthill, CA — _Strong_ · West Coast / Pacific · deadline: January 22, 2027
+- Wildlife Technician - Tahoe National Forest — American Conservation Experience, Foresthill, CA — _Strong_ · West Coast / Pacific · deadline: January 22, 2027
+- Natural Resource Monitors — Vernadero Group Incorporated, Texas (multiple sites) — _Strong_ · Southwest · deadline: December 31, 2026
+- Fisheries Technician, spring crew (starts between 4/30/2027 and 5/2/2027) — Colorado Parks and Wildlife, Brush, CO — _Good_ · Mountain West · deadline: March 1, 2027
+- Seasonal Coastal Birds Technician — Maine Audubon, Falmouth, ME — _Strong_ · Northeast · deadline: January 11, 2027
+- Natural Resource Internships — Rocky Mountain Youth Corps, Steamboat Springs, CO — _Strong_ · Mountain West · deadline: January 5, 2027
+- Lands Project Coordinator — Prickly Pear Land Trust, Helena, MT — _Strong_ · Mountain West · deadline: January 22, 2027
+- Stewardship Technician — Friends of Nevada Wilderness, Las Vegas, NV — _Good_ · Mountain West · deadline: January 15, 2027
+- Working Lands Coordinator — Cumberland River Compact, Nashville, TN — _Strong_ · Southeast & Appalachia · deadline: January 5, 2027
+- Ecological Monitoring Crew Lead — JMT Wilderness Conservancy, Sierra Nevada, CA — _Good_ · West Coast / Pacific · deadline: January 29, 2027
+- Seasonal Restoration Project Coordinator — Wildlands Restoration Volunteers, Fort Collins, CO — _Strong_ · Mountain West · deadline: January 5, 2027
+- Hydrogeologist 1 — HydroSolutions Inc., Billings, MT — _Reach / review_ · Mountain West · deadline: January 5, 2027
+- Conservation Technician — Pope Soil and Water Conservation District, Glenwood, MN — _Strong_ · Midwest & Great Plains · deadline: February 11, 2027
+- Bosque Field Technician — Tryfacta, Albuquerque, NM — _Strong_ · Southwest · deadline: January 8, 2027
+- Fisheries Technician III: Crustacean — Swinomish Indian Tribal Community, La Conner, WA — _Good_ · West Coast / Pacific · deadline: January 4, 2027
+- Seasonal Field Steward — JMT Wilderness Conservancy, Mammoth Lakes, CA — _Good_ · West Coast / Pacific · deadline: January 2, 2027
+- Stewardship Associate — Land Trust of Virginia, Middleburg, VA — _Excellent_ · Southeast & Appalachia · deadline: February 1, 2027
+- River Songbird Technician — University of Montana Bird Ecology Lab (UMBEL), Missoula, MT — _Good_ · Mountain West · deadline: January 1, 2027
+- Environmental Technician Summer Intern — Wildlands Engineering, Charleston, SC — _Excellent_ · Southeast & Appalachia · deadline: January 23, 2027
+- Mountain Area Field Biologist Intern — North Carolina Office of State Human Resources, Asheville, NC — _Strong_ · Southeast & Appalachia · deadline: January 29, 2027
+- Water Resources Field Technician — City of Boulder Open Space and Mountain Parks, Boulder, CO — _Good_ · Mountain West · deadline: December 29, 2026
+- Nursery and Lab Support Intern — The American Chestnut Foundation, Meadowview, VA — _Good_ · Southeast & Appalachia · deadline: January 18, 2027
+- Tree Conservation Intern — The American Chestnut Foundation, Meadowview, VA — _Strong_ · Southeast & Appalachia · deadline: January 18, 2027
+- Research Technician — Pepperwood Foundation, Santa Rosa, CA — _Strong_ · West Coast / Pacific · deadline: January 30, 2027
+- Watershed Technician — Alameda County Resource Conservation District, Livermore, CA — _Excellent_ · West Coast / Pacific · deadline: December 31, 2026
+- Stewardship Coordinator & Restoration Technician — Mid Sound Salmon, Greater Seattle Area, WA — _Strong_ · West Coast / Pacific · deadline: January 10, 2027
+- Full-Time Field Biologist/Ecologist — Hawthorne Valley Farmscape Ecology Program, Ghent, NY — _Strong_ · Northeast · deadline: January 15, 2027
+- Conservation Technician — Marathon County Conservation, Planning, and Zoning, Wausau, WI — _Strong_ · Midwest & Great Plains · deadline: January 11, 2027
+- Assistant Stormwater Technician — River Conservation Corps, Canon City, CO — _Good_ · Mountain West · deadline: January 8, 2027
+- Rangeland Monitoring Crew Lead and Technician — DJ&A, LLC, Reno, NV — _Strong_ · Mountain West · deadline: December 31, 2026
+- Part Time Ecological Restoration Technician — Kinloch Farm, The Plains, VA — _Strong_ · Southeast & Appalachia · deadline: January 31, 2027
+- Soil Health Coordinator — Crow Wing Soil and Water Conservation Distrit, Brainerd, MN — _Good_ · Midwest & Great Plains · deadline: December 30, 2026
+- Seasonal Invasive Species Technician — Little River Band of Ottawa Indians, Manistee, MI — _Good_ · Midwest & Great Plains · deadline: January 4, 2027
+- Natural Resource Specialist II - Farm Planner — Foster Creek Conservation District, Waterville, WA — _Good_ · West Coast / Pacific · deadline: December 31, 2026
+- Full-Time Plant/Wetland Ecologist — Sol Ecology, Inc., Petaluma, CA — _Strong_ · West Coast / Pacific · deadline: December 30, 2026
+- Stewardship Associate — Bainbridge Island Land Trust, Bainbridge Island, WA — _Strong_ · West Coast / Pacific · deadline: January 15, 2027
+- Conservation Intern — Betty Ford Alpine Gardens, Vail, CO — _Good_ · Mountain West · deadline: January 18, 2027
+- Biological Science Technicians (Habitat): Oregon Islands National Wildlife Refuge — U.S Fish and Wildlife Service, Bandon, OR — _Strong_ · West Coast / Pacific · deadline: December 30, 2026
+- M.S. Graduate Research Assistantship, Aquatic Invasive Species (Yellow Floating Heart) — Oklahoma State University, Ferguson College of Agriculture, Environmental Science, Stillwater, OK — _Excellent_ · Midwest & Great Plains · deadline: December 31, 2026
+- Seasonal Coastal Birds Biologist — Maine Audubon, Falmouth, ME — _Strong_ · Northeast · deadline: January 11, 2027
+- Natural Resource Specialist — Mancos Conservation District, Mancos, CO — _Strong_ · Mountain West · deadline: January 5, 2027
+- Ecological Monitoring Technician — JMT Wilderness Conservancy, Sierra Nevada, CA — _Strong_ · West Coast / Pacific · deadline: January 29, 2027
+- Environmental Scientist (JC-542978) — California State Water Resources Control Board, Redding, CA — _Excellent_ · West Coast / Pacific · deadline: January 6, 2027
+- Field Biologist and GIS Mapping Intern — North Carolina Office of State Human Resources, Raleigh, NC — _Strong_ · Southeast & Appalachia · deadline: January 29, 2027
+- AmeriCorps Crew Leader - Spring/Summer Trails + Saw — Appalachian Conservation Corps, Mt Crawford, VA — _Good_ · Southeast & Appalachia · deadline: January 22, 2027
+- Seasonal Open Space Technician — Midpeninsula Regional Open Space District, La Honda, Cupertino, & Campbell, CA — _Good_ · West Coast / Pacific · deadline: January 10, 2027
+- Environmental Scientist (JC-541813) — California State Water Resources Control Board, Sacramento, CA — _Good_ · West Coast / Pacific · deadline: February 12, 2027
+- Environmental Scientist (JC-542661) — California State Water Resources Control Board, Sacramento, CA — _Good_ · West Coast / Pacific · deadline: December 27, 2026
+- Environmental Scientist (JC-542754) — California State Water Resources Control Board, Sacramento, CA — _Strong_ · West Coast / Pacific · deadline: December 30, 2026
+- Biological Science Technician (Habitat): Oregon Coast NWR Complex (1 position, North Coast) — U.S Fish and Wildlife, Cloverdale, OR — _Strong_ · West Coast / Pacific · deadline: December 30, 2026
+- Biological Science Technicians (Invasive Species): Oregon Coast NWRs Invasive Plant Control Technicians (2 Positions) — U.S Fish and Wildlife Service, Oregon Coast, OR — _Strong_ · West Coast / Pacific · deadline: December 30, 2026
+- Forestry Resource Assistant — Berkeley Forest, Georgetown, CA — _Good_ · West Coast / Pacific · deadline: December 29, 2026
+- Natural Resource Monitors (Presidio, far west Texas) — Vernadero Group Incorporated, Presidio, TX — _Strong_ · Southwest · deadline: December 31, 2026
 
-**Updated 0** (deadline / status / description changed).
+**⚠ Review these (reach / weak fit — your call whether to keep):**
+- Pennington Conservation District Manager — Pennington Conservation District (County), Rapid City, SD — _Reach / review_ · Midwest & Great Plains · deadline: March 31, 2027
+- Ecologist- Recent Grad Student Contractor — USGS Northern Prairie Wildlife Research Center, Jamestown, ND — _Reach / review_ · Midwest & Great Plains · deadline: December 31, 2026
+- Fish Health Biologist- Fish and Wildlife Scientist III — Vermont Fish and Wildlife Department, Randolph Center, VT — _Reach / review_ · Northeast · deadline: January 8, 2027
+- Data Management Specialist 2 - Oregon Alternative Gear Field Coordinator — Pacific States Marine Fisheries Commission, Oregon coast (multiple ports) — _Reach / review_ · West Coast / Pacific · deadline: January 5, 2027
+- Wildlife Biologist (Fisheries) TERM GS09 - National Park Service, Yosemite National Park — Yosemite National Park, El Portal, CA — _Reach / review_ · West Coast / Pacific · deadline: January 4, 2027
+- Fishery Management Specialist — Azura Consulting LLC, Remote — _Reach / review_ · National / Remote / Multiple · deadline: January 8, 2027
+- PhD and Master's Student Positions in Aquaculture Genetics — Texas A&M University - Corpus Christi, Corpus Christi, TX — _Reach / review_ · Southwest · deadline: February 1, 2027
+- Harvest Inspector Trainee - Tahoe National Forest — American Conservation Experience, Nevada City, CA — _Reach / review_ · West Coast / Pacific · deadline: January 30, 2027
+- Data Management Specialist 2 - California Alternative Gear Field Coordinator — Pacific States Marine Fisheries Commission, Monterey, CA — _Reach / review_ · West Coast / Pacific · deadline: January 5, 2027
+- Hydrogeologist 1 — HydroSolutions Inc., Billings, MT — _Reach / review_ · Mountain West · deadline: January 5, 2027
 
-**Total opportunities:** 3847  ·  next-cycle: 802  ·  expired (one-time, no future cycle): 1508
+**Updated 3** (deadline / status / description changed):
+- EPA Clean Air Data & Compliance Fellowship — _Good_ · Northeast · deadline: February 12, 2027
+- Funded MS — Biology assistantship, advisor-first (wildlife capable) — _Reach / review_ · Midwest & Great Plains · deadline: February 15, 2027
+- Field Crew Member (AmeriCorps) — habitat restoration and natural-resource management crews, 2027 season (Conservation Corps Minnesota & Iowa) — _Good_ · Midwest & Great Plains · deadline: December 31, 2026
+
+**Total opportunities:** 4051  ·  next-cycle: 828  ·  expired (one-time, no future cycle): 1634
 Triage: passed-but-recurring → `cycle:"next"`; one-time/discontinued → `expired:true`. Passed/expired are hidden on the site by default (toggle to show); never deleted, never moved to the personal Archive. Fit tiers: _Excellent_ / _Strong_ / _Good_ / _Reach / review_ (set via each entry's badge). The Browse pages render from this data automatically — no HTML edits. Nothing is live until this PR is merged.
