@@ -5,8 +5,8 @@
    ═══════════════════════════════════════════════════════════ */
 
 /* build-stamped version + build (build.js patches these lines each release) */
-var WN_VERSION = '6.51';
-var WN_BUILD   = '20261222-4251-135f8231';
+var WN_VERSION = '6.52';
+var WN_BUILD   = '20261222-4276-bb8bfd34';
 
 /* ── 1. Sync hook ──────────────────────────────────────────
    Patches window.fetch to timestamp every successful JSONbin

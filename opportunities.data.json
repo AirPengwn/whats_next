@@ -175063,5 +175063,935 @@
     ],
     "housing_provided": false,
     "relocation": "local"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Ontario",
+    "id": "item-4322",
+    "title": "Assistant, Conservation Biologist, Southwestern Ontario — Nature Conservancy of Canada",
+    "org": "Nature Conservancy of Canada · London / Southwestern Ontario, Ontario",
+    "location": "London / Southwestern Ontario, Ontario",
+    "deadline": "January 7, 2027",
+    "deadline_date": "2027-01-07",
+    "badge": "Strong fit",
+    "url": "https://ecoworks.eco.ca/jobs/883839592-assistant-conservation-biologist",
+    "metaLine": "🇨🇦 London / Southwestern Ontario, Ontario · career · $56,761–$63,860 CAD per year · by Jan 7",
+    "body": "Full-time permanent stewardship role: vegetation and wildlife inventory, invasive species control with herbicides and power tools, and land management records on NCC properties. Asks for Ecological Land Classification knowledge and independent fieldwork experience. No housing stated. Published pay: $56,761–$63,860 CAD per year. Apply by January 7, 2027.",
+    "desc": "Land-trust field biology that uses her wildlife survey, wetland and GIS skills.",
+    "pills": [
+      "Ontario",
+      "career"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$56,761–$63,860 CAD per year",
+    "country": "CA",
+    "url_label": "Assistant, Conservation Biologist, Southwestern Ontario — Nature Conservancy of Canada",
+    "links": [
+      {
+        "href": "https://ecoworks.eco.ca/jobs/883839592-assistant-conservation-biologist",
+        "label": "🔗 Assistant, Conservation Biologist, Southwestern Ontario — Nature Conservancy of Canada"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Atlantic Canada",
+    "id": "item-4323",
+    "title": "Conservation Programs Specialist (NB/NS) — Ducks Unlimited Canada",
+    "org": "Ducks Unlimited Canada · Fredericton, New Brunswick (or Amherst, Nova Scotia)",
+    "location": "Fredericton, New Brunswick (or Amherst, Nova Scotia)",
+    "deadline": "January 8, 2027",
+    "deadline_date": "2027-01-08",
+    "badge": "Strong fit",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a0a9df3d-3238-473a-bfb4-5fa6c5890c09&ccId=19000101_000001&jobId=9202047988493_34&lang=en_CA",
+    "metaLine": "🇨🇦 Fredericton, New Brunswick (or Amherst, Nova Scotia) · career · $54,300–$68,800 CAD per year · by Jan 8",
+    "body": "Full-time permanent role delivering wetland and habitat restoration: habitat assessments, restoration design, field surveys, permits and construction supervision. Requires an environmental science, biology or ecology degree and at least 2 years of relevant experience; wetland delineation and ArcGIS Pro are assets. No housing stated. Published pay: $54,300–$68,800 CAD per year. Apply by January 8, 2027.",
+    "desc": "Wetland delineation and GIS are named assets, though the 2-year experience minimum is a stretch.",
+    "pills": [
+      "Nova Scotia)",
+      "career"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$54,300–$68,800 CAD per year",
+    "country": "CA",
+    "url_label": "Conservation Programs Specialist (NB/NS) — Ducks Unlimited Canada",
+    "links": [
+      {
+        "href": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a0a9df3d-3238-473a-bfb4-5fa6c5890c09&ccId=19000101_000001&jobId=9202047988493_34&lang=en_CA",
+        "label": "🔗 Conservation Programs Specialist (NB/NS) — Ducks Unlimited Canada"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "British Columbia",
+    "id": "item-4324",
+    "title": "Habitat Restoration Coordinator — Habitat Acquisition Trust",
+    "org": "Habitat Acquisition Trust · Victoria, British Columbia",
+    "location": "Victoria, British Columbia",
+    "deadline": "January 3, 2027",
+    "deadline_date": "2027-01-03",
+    "badge": "Strong fit",
+    "url": "https://www.goodwork.ca/jobs/ecological-restoration-and-stewardship-coordinator-jobs-77081",
+    "metaLine": "🇨🇦 Victoria, British Columbia · career · $29–$37.36 CAD per hour · by Jan 3",
+    "body": "Full-time permanent land-trust role running on-the-ground restoration and stewardship on protected lands on southern Vancouver Island, with field crew and volunteer coordination. Posting requires legal entitlement to work in Canada and a BC Class 5 licence. No housing stated. Published pay: $29–$37.36 CAD per hour. Start: 2027-01-11. Apply by January 3, 2027.",
+    "desc": "Ecological restoration with a land trust, using field and GIS mapping skills.",
+    "pills": [
+      "British Columbia",
+      "career"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$29–$37.36 CAD per hour",
+    "start": "2027-01-11",
+    "country": "CA",
+    "url_label": "Habitat Restoration Coordinator — Habitat Acquisition Trust",
+    "links": [
+      {
+        "href": "https://www.goodwork.ca/jobs/ecological-restoration-and-stewardship-coordinator-jobs-77081",
+        "label": "🔗 Habitat Restoration Coordinator — Habitat Acquisition Trust"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Prairies (AB/SK/MB)",
+    "id": "item-4325",
+    "title": "Watershed Stewardship Assistant (2–3 positions) — Oldman Watershed Council",
+    "org": "Oldman Watershed Council · Lethbridge, Alberta",
+    "location": "Lethbridge, Alberta",
+    "deadline": "January 12, 2027",
+    "deadline_date": "2027-01-12",
+    "badge": "Top recommendation",
+    "url": "https://www.goodwork.ca/jobs/ecological-restoration-ecology-biology-and-natural-resource-management-jobs-77134",
+    "metaLine": "🇨🇦 Lethbridge, Alberta · career · $23–$25 CAD per hour · by Jan 12",
+    "body": "Term from March 16, 2027 to March 31, 2028: stream sampling with CABIN protocols (training provided), bioengineering and beaver dam analog restoration, and outreach. Posting states a preference for ages 25–30 for insurance and grant reasons (grant-funded youth roles in Canada can require citizenship or PR, so ask). No housing stated. Published pay: $23–$25 CAD per hour. Start: 2027-03-16. Apply by January 12, 2027.",
+    "desc": "Watershed monitoring and restoration fieldwork suited to an early-career environmental science graduate.",
+    "pills": [
+      "Alberta",
+      "career"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$23–$25 CAD per hour",
+    "start": "2027-03-16",
+    "country": "CA",
+    "url_label": "Watershed Stewardship Assistant (2–3 positions) — Oldman Watershed Council",
+    "links": [
+      {
+        "href": "https://www.goodwork.ca/jobs/ecological-restoration-ecology-biology-and-natural-resource-management-jobs-77134",
+        "label": "🔗 Watershed Stewardship Assistant (2–3 positions) — Oldman Watershed Council"
+      }
+    ]
+  },
+  {
+    "type": "Internship",
+    "cat": "Internships",
+    "src": "erin_internships.html",
+    "src_label": "Internships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Ontario",
+    "id": "item-4326",
+    "title": "Conservation and Communications Technician (12-week contract) — Mississippi Madawaska Land Trust",
+    "org": "Mississippi Madawaska Land Trust · Carleton Place, Ontario",
+    "location": "Carleton Place, Ontario",
+    "deadline": "January 3, 2027",
+    "deadline_date": "2027-01-03",
+    "badge": "Good fit",
+    "url": "https://www.goodwork.ca/jobs/conservation-and-stewardship-non-profit-communications-and-community-engagement-jobs-77133",
+    "metaLine": "🇨🇦 Carleton Place, Ontario · internship · $22.00 CAD per hour · by Jan 3",
+    "body": "Short full-time contract (to March 31, 2027, possibly extended) mixing property monitoring, data collection and trail work with communications. Applicants must be under 30; funded partly by Nature Canada Work to Grow, which prioritizes under-represented youth. No housing stated. Published pay: $22.00 CAD per hour. Start: 2027-01-11. Apply by January 3, 2027.",
+    "desc": "A short land-trust foothold, though communications is a large share of the work.",
+    "pills": [
+      "Ontario",
+      "internship"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$22.00 CAD per hour",
+    "start": "2027-01-11",
+    "country": "CA",
+    "url_label": "Conservation and Communications Technician (12-week contract) — Mississippi Madawaska Land Trust",
+    "links": [
+      {
+        "href": "https://www.goodwork.ca/jobs/conservation-and-stewardship-non-profit-communications-and-community-engagement-jobs-77133",
+        "label": "🔗 Conservation and Communications Technician (12-week contract) — Mississippi Madawaska Land Trust"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "British Columbia",
+    "id": "item-4327",
+    "title": "Fisheries & Wildlife Biologist — Adams Lake Indian Band",
+    "org": "Adams Lake Indian Band · Chase, British Columbia",
+    "location": "Chase, British Columbia",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://www.goodwork.ca/jobs/fisheries-wildlife-biologist-jobs-77093",
+    "metaLine": "🇨🇦 Chase, British Columbia · career · $65,000–$90,000 CAD per year · rolling",
+    "body": "Leads fisheries, wildlife monitoring, habitat restoration and referral review for the band Natural Resources Department. Bachelor’s required; 3+ years preferred but less is considered; preference may go to band members and Indigenous applicants, and applicants must be legally entitled to work in Canada. No housing stated. Published pay: $65,000–$90,000 CAD per year. Deadline: Rolling / open until filled.",
+    "desc": "Fish and wildlife habitat work; a stretch given the preferred experience.",
+    "pills": [
+      "British Columbia",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$65,000–$90,000 CAD per year",
+    "country": "CA",
+    "url_label": "Fisheries & Wildlife Biologist — Adams Lake Indian Band",
+    "links": [
+      {
+        "href": "https://www.goodwork.ca/jobs/fisheries-wildlife-biologist-jobs-77093",
+        "label": "🔗 Fisheries & Wildlife Biologist — Adams Lake Indian Band"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "British Columbia",
+    "id": "item-4328",
+    "title": "Wildlife Biologist — Chu Cho Environmental",
+    "org": "Chu Cho Environmental · Prince George, British Columbia",
+    "location": "Prince George, British Columbia",
+    "deadline": "Rolling / open until filled",
+    "badge": "Strong fit",
+    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50841510",
+    "metaLine": "🇨🇦 Prince George, British Columbia · career · $38.00–$45.00 CAD per hour · rolling",
+    "body": "Full-time permanent role with a Tsay Keh Dene Nation-owned consultancy on wildlife studies in northern BC. Accepts a BSc in wildlife biology or ecology backed by relevant experience in data management, analysis and technical writing, with Biologist-in-Training eligibility. Posted November 30, 2026. No housing stated. Published pay: $38.00–$45.00 CAD per hour. Deadline: Rolling / open until filled.",
+    "desc": "Wildlife monitoring fieldwork that draws on her camera-trap and trapping experience.",
+    "pills": [
+      "British Columbia",
+      "career"
+    ],
+    "employer_type": "private",
+    "pay": "$38.00–$45.00 CAD per hour",
+    "country": "CA",
+    "url_label": "Wildlife Biologist — Chu Cho Environmental",
+    "links": [
+      {
+        "href": "https://www.jobbank.gc.ca/jobsearch/jobposting/50841510",
+        "label": "🔗 Wildlife Biologist — Chu Cho Environmental"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "British Columbia",
+    "id": "item-4329",
+    "title": "Aquatic Biologist (entry to senior bands) — Triton Environmental Consultants",
+    "org": "Triton Environmental Consultants · Kamloops, British Columbia",
+    "location": "Kamloops, British Columbia",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://jobs.dayforcehcm.com/en-CA/tec/CANDIDATEPORTAL/jobs/322",
+    "metaLine": "🇨🇦 Kamloops, British Columbia · career · Entry-level band $23–$30 CAD per · rolling",
+    "body": "Consulting role on aquatic and fisheries field programs; BSc in biology or environmental science and a minimum of 2 years relevant experience. Triton is now part of Stantec. No housing stated. Published pay: Entry-level band $23–$30 CAD per hour. Deadline: Rolling / open until filled.",
+    "desc": "Water and fisheries fieldwork, with a published entry-level band.",
+    "pills": [
+      "British Columbia",
+      "career"
+    ],
+    "employer_type": "private",
+    "pay": "Entry-level band $23–$30 CAD per hour",
+    "country": "CA",
+    "url_label": "Aquatic Biologist (entry to senior bands) — Triton Environmental Consultants",
+    "links": [
+      {
+        "href": "https://jobs.dayforcehcm.com/en-CA/tec/CANDIDATEPORTAL/jobs/322",
+        "label": "🔗 Aquatic Biologist (entry to senior bands) — Triton Environmental Consultants"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "British Columbia",
+    "id": "item-4330",
+    "title": "Environmental Monitor — Triton Environmental Consultants",
+    "org": "Triton Environmental Consultants · Kamloops, British Columbia",
+    "location": "Kamloops, British Columbia",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://ecoworks.eco.ca/jobs/891632090-environmental-monitor",
+    "metaLine": "🇨🇦 Kamloops, British Columbia · career · $30–$47 CAD per hour · rolling",
+    "body": "Field-based construction environmental monitoring with shift rotations and camp or hotel stays. A degree or certificate in biology or environmental science is listed as an asset; a Canadian-acceptable driver’s licence is required. Published pay: $30–$47 CAD per hour. Deadline: Rolling / open until filled.",
+    "desc": "Accessible field monitoring entry point in consulting.",
+    "pills": [
+      "British Columbia",
+      "career"
+    ],
+    "employer_type": "private",
+    "pay": "$30–$47 CAD per hour",
+    "country": "CA",
+    "url_label": "Environmental Monitor — Triton Environmental Consultants",
+    "links": [
+      {
+        "href": "https://ecoworks.eco.ca/jobs/891632090-environmental-monitor",
+        "label": "🔗 Environmental Monitor — Triton Environmental Consultants"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "British Columbia",
+    "id": "item-4331",
+    "title": "Consulting Associate, Ecologist — ERM",
+    "org": "ERM · Vancouver, British Columbia",
+    "location": "Vancouver, British Columbia",
+    "deadline": "Rolling / open until filled",
+    "badge": "Reach",
+    "url": "https://ecoworks.eco.ca/jobs/882545095-consulting-associate-ecologist",
+    "metaLine": "🇨🇦 Vancouver, British Columbia · career · $64,800–$81,800 CAD per year · rolling",
+    "body": "Early-career terrestrial ecology fieldwork across Canada; BSc required, recent graduate or 1+ years. Posting states the position is NOT eligible for immigration sponsorship (ask whether a CUSMA permit is acceptable). No housing stated. Published pay: $64,800–$81,800 CAD per year. Deadline: Rolling / open until filled.",
+    "desc": "True early-career ecology field role.",
+    "pills": [
+      "British Columbia",
+      "career"
+    ],
+    "employer_type": "private",
+    "pay": "$64,800–$81,800 CAD per year",
+    "country": "CA",
+    "url_label": "Consulting Associate, Ecologist — ERM",
+    "links": [
+      {
+        "href": "https://ecoworks.eco.ca/jobs/882545095-consulting-associate-ecologist",
+        "label": "🔗 Consulting Associate, Ecologist — ERM"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Ontario",
+    "id": "item-4332",
+    "title": "Entry Level Environmental Engineer/Scientist/Geologist — Jacobs",
+    "org": "Jacobs · Toronto, Ontario",
+    "location": "Toronto, Ontario",
+    "deadline": "Rolling / open until filled",
+    "badge": "Strong fit",
+    "url": "https://ecoworks.eco.ca/jobs/876510660-entry-level-environmental-engineer-scientist-geologist",
+    "metaLine": "🇨🇦 Toronto, Ontario · career · $58,656–$86,000 CAD per year · rolling",
+    "body": "Hybrid consulting role with field work; accepts a bachelor’s in environmental science, 0–3 years experience. Requires a G driver’s licence and legal authorization to work in Canada. No housing stated. Published pay: $58,656–$86,000 CAD per year. Deadline: Rolling / open until filled.",
+    "desc": "Environmental science BS with no experience is explicitly in range.",
+    "pills": [
+      "Ontario",
+      "career"
+    ],
+    "employer_type": "private",
+    "pay": "$58,656–$86,000 CAD per year",
+    "country": "CA",
+    "url_label": "Entry Level Environmental Engineer/Scientist/Geologist — Jacobs",
+    "links": [
+      {
+        "href": "https://ecoworks.eco.ca/jobs/876510660-entry-level-environmental-engineer-scientist-geologist",
+        "label": "🔗 Entry Level Environmental Engineer/Scientist/Geologist — Jacobs"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Atlantic Canada",
+    "id": "item-4333",
+    "title": "Environmental Scientist — AECOM",
+    "org": "AECOM · Halifax, Nova Scotia",
+    "location": "Halifax, Nova Scotia",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://ecoworks.eco.ca/jobs/858735981-environmental-scientist",
+    "metaLine": "🇨🇦 Halifax, Nova Scotia · career · $55,000–$70,000 CAD per year · rolling",
+    "body": "Field and office environmental consulting; bachelor’s in a science discipline plus 2 years experience (equivalency considered). No housing stated. Published pay: $55,000–$70,000 CAD per year. Deadline: Rolling / open until filled.",
+    "desc": "Consulting field scientist role; the 2-year minimum is a stretch.",
+    "pills": [
+      "Nova Scotia",
+      "career"
+    ],
+    "employer_type": "private",
+    "pay": "$55,000–$70,000 CAD per year",
+    "country": "CA",
+    "url_label": "Environmental Scientist — AECOM",
+    "links": [
+      {
+        "href": "https://ecoworks.eco.ca/jobs/858735981-environmental-scientist",
+        "label": "🔗 Environmental Scientist — AECOM"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Prairies (AB/SK/MB)",
+    "id": "item-4334",
+    "title": "Vegetation Ecologist (Junior) — Associated Environmental Consultants",
+    "org": "Associated Environmental Consultants · Calgary, Alberta",
+    "location": "Calgary, Alberta",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://ecoworks.eco.ca/jobs/872278106-vegetation-ecologist-junior",
+    "metaLine": "🇨🇦 Calgary, Alberta · career · rolling",
+    "body": "Applied ecology consulting role; BSc in ecology, biology or environmental science and 2–5 years of relevant experience (equivalents considered); P.Biol eligibility preferred. No housing stated. Pay/stipend not published on the posting. Deadline: Rolling / open until filled.",
+    "desc": "Vegetation and wetland ecology path; experience minimum is a stretch.",
+    "pills": [
+      "Alberta",
+      "career"
+    ],
+    "employer_type": "private",
+    "country": "CA",
+    "url_label": "Vegetation Ecologist (Junior) — Associated Environmental Consultants",
+    "links": [
+      {
+        "href": "https://ecoworks.eco.ca/jobs/872278106-vegetation-ecologist-junior",
+        "label": "🔗 Vegetation Ecologist (Junior) — Associated Environmental Consultants"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Prairies (AB/SK/MB)",
+    "id": "item-4335",
+    "title": "Early Professional, Vegetation and Wetlands Ecologist — WSP",
+    "org": "WSP · Saskatoon, Saskatchewan",
+    "location": "Saskatoon, Saskatchewan",
+    "deadline": "Rolling / open until filled",
+    "badge": "Top recommendation",
+    "url": "https://ecoworks.eco.ca/jobs/880032323-early-professional-vegetation-and-wetlands-ecologist",
+    "metaLine": "🇨🇦 Saskatoon, Saskatchewan · career · $56,500–$75,900 CAD per year (AB · rolling",
+    "body": "Early-career vegetation and wetland ecology with field surveys and land reclamation; diploma or degree in environmental or soil science or similar. Needs a Class 5 driver’s licence. No housing stated. Published pay: $56,500–$75,900 CAD per year (AB/SK band). Deadline: Rolling / open until filled.",
+    "desc": "Direct match for her wetland delineation skills at early-career level.",
+    "pills": [
+      "Saskatchewan",
+      "career"
+    ],
+    "employer_type": "private",
+    "pay": "$56,500–$75,900 CAD per year (AB/SK band)",
+    "country": "CA",
+    "url_label": "Early Professional, Vegetation and Wetlands Ecologist — WSP",
+    "links": [
+      {
+        "href": "https://ecoworks.eco.ca/jobs/880032323-early-professional-vegetation-and-wetlands-ecologist",
+        "label": "🔗 Early Professional, Vegetation and Wetlands Ecologist — WSP"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Prairies (AB/SK/MB)",
+    "id": "item-4336",
+    "title": "Assistant Technician, Environmental — WSP",
+    "org": "WSP · Winnipeg, Manitoba",
+    "location": "Winnipeg, Manitoba",
+    "deadline": "Rolling / open until filled",
+    "badge": "Strong fit",
+    "url": "https://ecoworks.eco.ca/jobs/888018966-assistant-technician-environmental",
+    "metaLine": "🇨🇦 Winnipeg, Manitoba · career · $45,600–$63,600 CAD per year (MB · rolling",
+    "body": "Field sampling and monitoring support; diploma or bachelor’s in environmental technology, science or engineering. No housing stated. Published pay: $45,600–$63,600 CAD per year (MB/ON band). Deadline: Rolling / open until filled.",
+    "desc": "Entry-level environmental field support open to a BS holder.",
+    "pills": [
+      "Manitoba",
+      "career"
+    ],
+    "employer_type": "private",
+    "pay": "$45,600–$63,600 CAD per year (MB/ON band)",
+    "country": "CA",
+    "url_label": "Assistant Technician, Environmental — WSP",
+    "links": [
+      {
+        "href": "https://ecoworks.eco.ca/jobs/888018966-assistant-technician-environmental",
+        "label": "🔗 Assistant Technician, Environmental — WSP"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Prairies (AB/SK/MB)",
+    "id": "item-4337",
+    "title": "Early Professional, Hydrologist — WSP",
+    "org": "WSP · Calgary, Alberta",
+    "location": "Calgary, Alberta",
+    "deadline": "Rolling / open until filled",
+    "badge": "Strong fit",
+    "url": "https://ecoworks.eco.ca/jobs/893055698-early-professional-hydrologist",
+    "metaLine": "🇨🇦 Calgary, Alberta · career · $35.10–$46.50 CAD per hour (AB b · rolling",
+    "body": "Early-career water resources work including field data collection; accepts a bachelor’s in environmental sciences or geography with a water resources focus. Listing on ECOworks expires about January 2. No housing stated. Published pay: $35.10–$46.50 CAD per hour (AB band). Deadline: Rolling / open until filled.",
+    "desc": "Water and watershed focus, if her coursework supports the hydrology emphasis.",
+    "pills": [
+      "Alberta",
+      "career"
+    ],
+    "employer_type": "private",
+    "pay": "$35.10–$46.50 CAD per hour (AB band)",
+    "country": "CA",
+    "url_label": "Early Professional, Hydrologist — WSP",
+    "links": [
+      {
+        "href": "https://ecoworks.eco.ca/jobs/893055698-early-professional-hydrologist",
+        "label": "🔗 Early Professional, Hydrologist — WSP"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Prairies (AB/SK/MB)",
+    "id": "item-4338",
+    "title": "Junior Environmental Scientist / Technician — AJM Environmental",
+    "org": "AJM Environmental · Calgary, Alberta",
+    "location": "Calgary, Alberta",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://ecoworks.eco.ca/jobs/880088188-junior-environmental-scientist-technician",
+    "metaLine": "🇨🇦 Calgary, Alberta · career · rolling",
+    "body": "Field-crew role with extended remote rotations, starting casual or contract with possible permanence. Requires BSc or diploma, eligibility for P.Biol or P.Ag, a Class 5 licence and 3 years of auto insurance history. No housing stated. Pay/stipend not published on the posting. Deadline: Rolling / open until filled.",
+    "desc": "Junior biophysical field role for an environmental science graduate.",
+    "pills": [
+      "Alberta",
+      "career"
+    ],
+    "employer_type": "private",
+    "country": "CA",
+    "url_label": "Junior Environmental Scientist / Technician — AJM Environmental",
+    "links": [
+      {
+        "href": "https://ecoworks.eco.ca/jobs/880088188-junior-environmental-scientist-technician",
+        "label": "🔗 Junior Environmental Scientist / Technician — AJM Environmental"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Prairies (AB/SK/MB)",
+    "id": "item-4339",
+    "title": "Environmental Field Technician — Connexa Group",
+    "org": "Connexa Group · Edmonton, Alberta",
+    "location": "Edmonton, Alberta",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://ecoworks.eco.ca/jobs/881843073-environmental-field-technician",
+    "metaLine": "🇨🇦 Edmonton, Alberta · career · rolling",
+    "body": "Field environmental work with remote rotations; diploma or degree in environmental science, biology or wildlife management and 1–3 years experience. No housing stated. Pay/stipend not published on the posting. Deadline: Rolling / open until filled.",
+    "desc": "Wildlife and environmental field technician role at 1–3 years.",
+    "pills": [
+      "Alberta",
+      "career"
+    ],
+    "employer_type": "private",
+    "country": "CA",
+    "url_label": "Environmental Field Technician — Connexa Group",
+    "links": [
+      {
+        "href": "https://ecoworks.eco.ca/jobs/881843073-environmental-field-technician",
+        "label": "🔗 Environmental Field Technician — Connexa Group"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Prairies (AB/SK/MB)",
+    "id": "item-4340",
+    "title": "Environmental Professional — FLINT Corp.",
+    "org": "FLINT Corp. · Saskatoon, Saskatchewan",
+    "location": "Saskatoon, Saskatchewan",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://ecoworks.eco.ca/jobs/883839593-environmental-professional",
+    "metaLine": "🇨🇦 Saskatoon, Saskatchewan · career · rolling",
+    "body": "Environmental consulting fieldwork and site investigations; diploma or degree in environmental science, 1–5 years experience, and eligibility for a professional designation. No housing stated. Pay/stipend not published on the posting. Deadline: Rolling / open until filled.",
+    "desc": "Consulting field role open from 1 year of experience.",
+    "pills": [
+      "Saskatchewan",
+      "career"
+    ],
+    "employer_type": "private",
+    "country": "CA",
+    "url_label": "Environmental Professional — FLINT Corp.",
+    "links": [
+      {
+        "href": "https://ecoworks.eco.ca/jobs/883839593-environmental-professional",
+        "label": "🔗 Environmental Professional — FLINT Corp."
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Ontario",
+    "id": "item-4341",
+    "title": "Environmental Technician (Geoscience) — RWDI",
+    "org": "RWDI · London, Ontario",
+    "location": "London, Ontario",
+    "deadline": "Rolling / open until filled",
+    "badge": "Strong fit",
+    "url": "https://ecoworks.eco.ca/jobs/852249863-environmental-technician",
+    "metaLine": "🇨🇦 London, Ontario · career · $55,000–$65,000 CAD per year · rolling",
+    "body": "Permanent field programs for site assessment, compliance monitoring and hydrogeological testing; post-secondary in environmental science, 0–2 years. Needs a driver’s licence and vehicle. No housing stated. Published pay: $55,000–$65,000 CAD per year. Deadline: Rolling / open until filled.",
+    "desc": "Entry-level sampling work close to her sediment and water experience.",
+    "pills": [
+      "Ontario",
+      "career"
+    ],
+    "employer_type": "private",
+    "pay": "$55,000–$65,000 CAD per year",
+    "country": "CA",
+    "url_label": "Environmental Technician (Geoscience) — RWDI",
+    "links": [
+      {
+        "href": "https://ecoworks.eco.ca/jobs/852249863-environmental-technician",
+        "label": "🔗 Environmental Technician (Geoscience) — RWDI"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Ontario",
+    "id": "item-4342",
+    "title": "Environmental Technician — exp",
+    "org": "exp · Brampton, Ontario",
+    "location": "Brampton, Ontario",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://ecoworks.eco.ca/jobs/866326633-environmental-technician",
+    "metaLine": "🇨🇦 Brampton, Ontario · career · $50,407–$58,613 CAD per year · rolling",
+    "body": "Soil and groundwater sampling and remediation oversight; diploma or natural sciences degree and 2+ years experience. No housing stated. Published pay: $50,407–$58,613 CAD per year. Deadline: Rolling / open until filled.",
+    "desc": "Contaminant sampling work; experience minimum is a stretch.",
+    "pills": [
+      "Ontario",
+      "career"
+    ],
+    "employer_type": "private",
+    "pay": "$50,407–$58,613 CAD per year",
+    "country": "CA",
+    "url_label": "Environmental Technician — exp",
+    "links": [
+      {
+        "href": "https://ecoworks.eco.ca/jobs/866326633-environmental-technician",
+        "label": "🔗 Environmental Technician — exp"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Ontario",
+    "id": "item-4343",
+    "title": "Environmental Technician — Alamos Gold",
+    "org": "Alamos Gold · Dubreuilville, Ontario",
+    "location": "Dubreuilville, Ontario",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://ecoworks.eco.ca/jobs/515514822-environmental-technician",
+    "metaLine": "🇨🇦 Dubreuilville, Ontario · career · $62,250–$112,150 CAD per year · rolling",
+    "body": "Mine environmental monitoring: surface water, groundwater and air sampling, streamflow measurement and data management; post-secondary in environmental or related field and a Canadian driver’s licence. Remote mine site with flights from several cities. Published pay: $62,250–$112,150 CAD per year. Deadline: Rolling / open until filled.",
+    "desc": "Water-quality sampling and data work matching her trace-metal background.",
+    "pills": [
+      "Ontario",
+      "career"
+    ],
+    "employer_type": "private",
+    "pay": "$62,250–$112,150 CAD per year",
+    "country": "CA",
+    "url_label": "Environmental Technician — Alamos Gold",
+    "links": [
+      {
+        "href": "https://ecoworks.eco.ca/jobs/515514822-environmental-technician",
+        "label": "🔗 Environmental Technician — Alamos Gold"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Ontario",
+    "id": "item-4344",
+    "title": "Environmental Scientist / Technologist — ECOH (Environmental Consulting and Occupational Health)",
+    "org": "ECOH (Environmental Consulting and Occupational Health) · Ottawa, Ontario",
+    "location": "Ottawa, Ontario",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://ecoworks.eco.ca/jobs/849084693-environmental-scientist-haz",
+    "metaLine": "🇨🇦 Ottawa, Ontario · career · $50,000–$60,000 CAD per year · rolling",
+    "body": "Field site investigations, data collection and analysis, largely hazardous materials related; environmental science degree, 1–3 years preferred. French is an asset. No housing stated. Published pay: $50,000–$60,000 CAD per year. Deadline: Rolling / open until filled.",
+    "desc": "Entry-accessible environmental field and data role.",
+    "pills": [
+      "Ontario",
+      "career"
+    ],
+    "employer_type": "private",
+    "pay": "$50,000–$60,000 CAD per year",
+    "country": "CA",
+    "url_label": "Environmental Scientist / Technologist — ECOH (Environmental Consulting and Occupational Health)",
+    "links": [
+      {
+        "href": "https://ecoworks.eco.ca/jobs/849084693-environmental-scientist-haz",
+        "label": "🔗 Environmental Scientist / Technologist — ECOH (Environmental Consulting and Occupational Health)"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Prairies (AB/SK/MB)",
+    "id": "item-4345",
+    "title": "Environmental Specialist, Stack Testing — Onterris",
+    "org": "Onterris · Edmonton, Alberta",
+    "location": "Edmonton, Alberta",
+    "deadline": "Rolling / open until filled",
+    "badge": "Reach",
+    "url": "https://ecoworks.eco.ca/jobs/497334967-environmental-specialist-stack",
+    "metaLine": "🇨🇦 Edmonton, Alberta · career · $24–$26 CAD per hour · rolling",
+    "body": "Air emissions field testing with up to 75% travel; no experience necessary, high school diploma or equivalent minimum. No housing stated. Published pay: $24–$26 CAD per hour. Deadline: Rolling / open until filled.",
+    "desc": "Easy entry into consulting field work, though air-focused.",
+    "pills": [
+      "Alberta",
+      "career"
+    ],
+    "employer_type": "private",
+    "pay": "$24–$26 CAD per hour",
+    "country": "CA",
+    "url_label": "Environmental Specialist, Stack Testing — Onterris",
+    "links": [
+      {
+        "href": "https://ecoworks.eco.ca/jobs/497334967-environmental-specialist-stack",
+        "label": "🔗 Environmental Specialist, Stack Testing — Onterris"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Ontario",
+    "id": "item-4346",
+    "title": "Technician, Environmental (Tree Planting), contract to end of 2027 — Toronto and Region Conservation Authority",
+    "org": "Toronto and Region Conservation Authority · Woodbridge, Ontario",
+    "location": "Woodbridge, Ontario",
+    "deadline": "January 5, 2027",
+    "deadline_date": "2027-01-05",
+    "badge": "Good fit",
+    "url": "https://ecoworks.eco.ca/jobs/891632092-technician-environmental-tree-planting",
+    "metaLine": "🇨🇦 Woodbridge, Ontario · career · $39.50–$45.78 CAD per hour · by Jan 5",
+    "body": "Restoration field role delivering tree planting and natural cover projects; degree in environmental science, biology or ecology, G2 licence and 2+ years restoration, forestry or nursery experience. No housing stated. Published pay: $39.50–$45.78 CAD per hour. Apply by January 5, 2027.",
+    "desc": "Hands-on ecological restoration with a conservation authority; experience minimum is a stretch.",
+    "pills": [
+      "Ontario",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$39.50–$45.78 CAD per hour",
+    "country": "CA",
+    "url_label": "Technician, Environmental (Tree Planting), contract to end of 2027 — Toronto and Region Conservation Authority",
+    "links": [
+      {
+        "href": "https://ecoworks.eco.ca/jobs/891632092-technician-environmental-tree-planting",
+        "label": "🔗 Technician, Environmental (Tree Planting), contract to end of 2027 — Toronto and Region Conservation Authority"
+      }
+    ]
   }
 ]
