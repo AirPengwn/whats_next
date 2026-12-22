@@ -165858,11 +165858,11 @@
     "location": "Asheville, NC",
     "deadline": "January 29, 2027",
     "deadline_date": "2027-01-29",
-    "badge": "Strong fit",
+    "badge": "Reach",
     "url": "https://www.conservationjobboard.com/job-listing-mountain-area-field-biologist-intern-asheville-north-carolina/9646171408",
     "metaLine": "Asheville, NC · internship · $15/hr · by Jan 29",
-    "body": "Agency Office of State Human Resources Division Temporary Solutions Job Classification Title Summer Intern (S) About Us To provide a solid Human Resource management foundation, responsible oversight, and creative solutions through a collaborative approach with all stakeholders to maximize the… (Listing via Conservation Job Board, listed through 2027-01-29.). Published pay: $15/hr. Apply by January 29, 2027.",
-    "desc": "State field-biology internship in the mountains near her university; she should confirm graduates are eligible.",
+    "body": "Agency Office of State Human Resources Division Temporary Solutions Job Classification Title Summer Intern (S) About Us To provide a solid Human Resource management foundation, responsible oversight, and creative solutions through a collaborative approach with all stakeholders to maximize the… (Listing via Conservation Job Board, listed through 2027-01-29.). Published pay: $15/hr. Apply by January 29, 2027. Note: North Carolina state summer internships are generally limited to NC residents who are continuing their enrollment, so confirm eligibility before spending time on this one.",
+    "desc": "State field-biology internship close to her interests, but it may be limited to enrolled NC students, so she should confirm eligibility first.",
     "pills": [
       "NC",
       "internship"
@@ -166797,11 +166797,11 @@
     "location": "Raleigh, NC",
     "deadline": "January 29, 2027",
     "deadline_date": "2027-01-29",
-    "badge": "Strong fit",
+    "badge": "Reach",
     "url": "https://www.conservationjobboard.com/job-listing-field-biologist-and-gis-mapping-intern-raleigh-north-carolina/7917448729",
     "metaLine": "Raleigh, NC · internship · $15/hr · by Jan 29",
-    "body": "Agency Office of State Human Resources Division Temporary Solutions Job Classification Title Summer Intern (S) About Us To provide a solid Human Resource management foundation, responsible oversight, and creative solutions through a collaborative approach with all stakeholders to maximize the… (Listing via Conservation Job Board, listed through 2027-01-29.). Published pay: $15/hr. Apply by January 29, 2027.",
-    "desc": "State internship pairing field biology with GIS mapping; she should confirm graduates are eligible.",
+    "body": "Agency Office of State Human Resources Division Temporary Solutions Job Classification Title Summer Intern (S) About Us To provide a solid Human Resource management foundation, responsible oversight, and creative solutions through a collaborative approach with all stakeholders to maximize the… (Listing via Conservation Job Board, listed through 2027-01-29.). Published pay: $15/hr. Apply by January 29, 2027. Note: North Carolina state summer internships are generally limited to NC residents who are continuing their enrollment, so confirm eligibility before spending time on this one.",
+    "desc": "State field-biology internship close to her interests, but it may be limited to enrolled NC students, so she should confirm eligibility first.",
     "pills": [
       "NC",
       "internship"
@@ -177337,6 +177337,238 @@
       }
     ],
     "housing_provided": true,
+    "relocation": "local"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Southeast & Appalachia",
+    "id": "item-4385",
+    "title": "Preserve Steward — West Virginia Land Trust, Elkins or Lewisburg, WV",
+    "org": "West Virginia Land Trust · Elkins or Lewisburg, WV",
+    "location": "Elkins or Lewisburg, WV",
+    "deadline": "Rolling / open until filled",
+    "badge": "Strong fit",
+    "url": "https://www.wvlandtrust.org/about-us/careers/#preserve-steward",
+    "metaLine": "Elkins or Lewisburg, WV · career · $45,000–$53,000 · rolling",
+    "body": "Hands-on care of small to medium preserves including boundaries, trails, signage and habitat, and main contact for neighbors, volunteers and partner agencies. Priority date was December 18, 2026; applications accepted until filled. Education and experience requirements were not readable; housing is not mentioned. Published pay: $45,000–$53,000. Deadline: Rolling / open until filled.",
+    "desc": "Preserve habitat stewardship in Appalachia, familiar ground after WCU.",
+    "pills": [
+      "WV",
+      "career"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$45,000–$53,000",
+    "url_label": "Preserve Steward — West Virginia Land Trust, Elkins or Lewisburg, WV",
+    "links": [
+      {
+        "href": "https://www.wvlandtrust.org/about-us/careers/#preserve-steward",
+        "label": "🔗 Preserve Steward — West Virginia Land Trust, Elkins or Lewisburg, WV"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "local"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "West Coast / Pacific",
+    "id": "item-4386",
+    "title": "R5 Amphibian Field Coordinator (Faculty Research Assistant) — Oregon State University, Institute for Natural Resources (USFS Sierra Nevada Amphibian Monitoring), Sonora, CA",
+    "org": "Oregon State University, Institute for Natural Resources (USFS Sierra Nevada Amphibian Monitoring) · Sonora, CA",
+    "location": "Sonora, CA",
+    "deadline": "December 30, 2026",
+    "deadline_date": "2026-12-30",
+    "badge": "Good fit",
+    "url": "https://oregonstate.wd501.myworkdayjobs.com/OSU_Careers_Site/job/California/Faculty-Research-Assistant--R5-Amphibian-Field-Coordinator_JR0001991",
+    "metaLine": "Sonora, CA · career · by Dec 30",
+    "body": "9-12 month position helping run an 8-person backcountry amphibian monitoring crew, data QA and logistics; requires a bachelor's plus at least 1 year of relevant experience. Field-season housing is provided near Sonora when not camping. Pay/stipend not published on the posting. Start: February 2027. Apply by December 30, 2026.",
+    "desc": "Field coordination and GIS data management in sensitive-species monitoring.",
+    "pills": [
+      "CA",
+      "career"
+    ],
+    "employer_type": "university",
+    "start": "February 2027",
+    "url_label": "R5 Amphibian Field Coordinator (Faculty Research Assistant) — Oregon State University, Institute for Natural Resources (USFS Sierra Nevada Amphibian Monitoring), Sonora, CA",
+    "links": [
+      {
+        "href": "https://oregonstate.wd501.myworkdayjobs.com/OSU_Careers_Site/job/California/Faculty-Research-Assistant--R5-Amphibian-Field-Coordinator_JR0001991",
+        "label": "🔗 R5 Amphibian Field Coordinator (Faculty Research Assistant) — Oregon State University, Institute for Natural Resources (USFS Sierra Nevada Amphibian Monitoring), Sonora, CA"
+      }
+    ],
+    "housing_provided": true,
+    "relocation": "housed"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "West Coast / Pacific",
+    "id": "item-4387",
+    "title": "2027 Nest Searching Field Technicians — Klamath Bird Observatory, Redding, CA",
+    "org": "Klamath Bird Observatory · Redding, CA",
+    "location": "Redding, CA",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://klamathbird.org/about-kbo/careers-and-opportunities/2027-nest-searching-field-technicians/",
+    "metaLine": "Redding, CA · career · $20.89 per hour · rolling",
+    "body": "Seasonal technicians locate and monitor bird nests at Whiskeytown National Recreation Area, February-June or March-July 2027; requires bird ID and one season of avian or related field method experience. Park housing may be available through April, then camping. Published pay: $20.89 per hour. Start: February 2027. Deadline: Rolling / open until filled.",
+    "desc": "Wildlife monitoring with a conservation non-profit.",
+    "pills": [
+      "CA",
+      "career"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$20.89 per hour",
+    "start": "February 2027",
+    "url_label": "2027 Nest Searching Field Technicians — Klamath Bird Observatory, Redding, CA",
+    "links": [
+      {
+        "href": "https://klamathbird.org/about-kbo/careers-and-opportunities/2027-nest-searching-field-technicians/",
+        "label": "🔗 2027 Nest Searching Field Technicians — Klamath Bird Observatory, Redding, CA"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "lead"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southeast & Appalachia",
+    "id": "item-4389",
+    "title": "Seasonal Naturalist, Urban Wildlife Management Program — City of Alexandria Department of Recreation, Parks and Cultural Activities, Alexandria, VA",
+    "org": "City of Alexandria Department of Recreation, Parks and Cultural Activities · Alexandria, VA",
+    "location": "Alexandria, VA",
+    "deadline": "January 5, 2027",
+    "deadline_date": "2027-01-05",
+    "badge": "Strong fit",
+    "url": "https://www.conservationjobboard.com/job-listing-seasonal-naturalist-alexandria-virginia/3253494981",
+    "metaLine": "Alexandria, VA · career · $24.68 per hour · by Jan 5",
+    "body": "Helps develop and coordinate the city's urban wildlife management program; non-benefit seasonal role capped at 1,500 hours a year with flexible hours. Current students and recent graduates welcomed. No housing mentioned. Published pay: $24.68 per hour. Apply by January 5, 2027.",
+    "desc": "Well-paid Virginia wildlife management entry role.",
+    "pills": [
+      "VA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$24.68 per hour",
+    "url_label": "Seasonal Naturalist, Urban Wildlife Management Program — City of Alexandria Department of Recreation, Parks and Cultural Activities, Alexandria, VA",
+    "links": [
+      {
+        "href": "https://www.conservationjobboard.com/job-listing-seasonal-naturalist-alexandria-virginia/3253494981",
+        "label": "🔗 Seasonal Naturalist, Urban Wildlife Management Program — City of Alexandria Department of Recreation, Parks and Cultural Activities, Alexandria, VA"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "local"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southeast & Appalachia",
+    "id": "item-4390",
+    "title": "Fisheries Technician (American shad habitat use and movement) — Clemson University, Farmer and Bower Labs, Manning, SC",
+    "org": "Clemson University, Farmer and Bower Labs · Manning, SC",
+    "location": "Manning, SC",
+    "deadline": "January 4, 2027",
+    "deadline_date": "2027-01-04",
+    "badge": "Strong fit",
+    "url": "https://www.conservationjobboard.com/job-listing-fisheries-technician-position---clemson-university-clemson-south-carolina/4268764914",
+    "metaLine": "Manning, SC · career · $20 per hour · by Jan 4",
+    "body": "Spring field research in the Santee-Cooper Basin: acoustic tagging, boat electrofishing and telemetry, starting February 1, 2027. A biology or natural resources bachelor's is preferred. Field housing provided. Published pay: $20 per hour. Start: February 1, 2027. Apply by January 4, 2027.",
+    "desc": "Housed, well-paid aquatic research season that is strong grad-school preparation.",
+    "pills": [
+      "SC",
+      "career"
+    ],
+    "employer_type": "university",
+    "pay": "$20 per hour",
+    "start": "February 1, 2027",
+    "url_label": "Fisheries Technician (American shad habitat use and movement) — Clemson University, Farmer and Bower Labs, Manning, SC",
+    "links": [
+      {
+        "href": "https://www.conservationjobboard.com/job-listing-fisheries-technician-position---clemson-university-clemson-south-carolina/4268764914",
+        "label": "🔗 Fisheries Technician (American shad habitat use and movement) — Clemson University, Farmer and Bower Labs, Manning, SC"
+      }
+    ],
+    "housing_provided": true,
+    "relocation": "local"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 22, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Southeast & Appalachia",
+    "id": "item-4391",
+    "title": "Annual Monitoring Lead — West Virginia Land Trust, West Virginia (remote with monthly in-person meetings)",
+    "org": "West Virginia Land Trust · West Virginia (remote with monthly in-person meetings)",
+    "location": "West Virginia (remote with monthly in-person meetings)",
+    "deadline": "Rolling / open until filled",
+    "badge": "Reach",
+    "url": "https://www.wvlandtrust.org/about-us/careers/#annual-monitoring-lead",
+    "metaLine": "West Virginia (remote with monthly in-person meetings) · career · $53,000–$64,000 · rolling",
+    "body": "Leads annual monitoring of conservation easements and fee properties under Land Trust Alliance standards and handles reserved-rights requests. Priority date was December 18, 2026; accepted until filled. Experience requirements were not readable, so check before applying; housing is not mentioned. Published pay: $53,000–$64,000. Deadline: Rolling / open until filled.",
+    "desc": "Monitoring and GIS-style recordkeeping fit her field background.",
+    "pills": [
+      "career"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$53,000–$64,000",
+    "url_label": "Annual Monitoring Lead — West Virginia Land Trust, West Virginia (remote with monthly in-person meetings)",
+    "links": [
+      {
+        "href": "https://www.wvlandtrust.org/about-us/careers/#annual-monitoring-lead",
+        "label": "🔗 Annual Monitoring Lead — West Virginia Land Trust, West Virginia (remote with monthly in-person meetings)"
+      }
+    ],
+    "housing_provided": false,
     "relocation": "local"
   }
 ]
