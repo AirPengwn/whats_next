@@ -20390,11 +20390,11 @@
     "src_label": "Career Positions",
     "status": {
       "kind": "s-new",
-      "label": "✨ New — July 27, 2026"
+      "label": "✨ Re-posted — December 29, 2026"
     },
     "title": "Environmental Scientist 1/2/3 — Water Permits Division",
     "org": "Louisiana Department of Environmental Quality (LDEQ)",
-    "deadline": "Contact first — no posted deadline",
+    "deadline": "January 5, 2027",
     "start": "See posting",
     "body": "Position in the Water Permits Division protecting water quality and public health by issuing LPDES discharge permits under EPA-delegated authority. Involves setting permit limits, monitoring requirements and compliance review.",
     "desc": "The Water Permits Division is where a lot of successful water-quality careers begin. You would be setting discharge limits and monitoring requirements under EPA-delegated authority — learning, from the regulator's side, how the Clean Water Act actually gets applied to a river. That knowledge is exactly what makes someone valuable later in consulting or at a watershed organisation. Apply to this alongside the Office of Environmental Assessment posting; they are the same agency and the same entry ladder.",
@@ -20408,8 +20408,8 @@
     ],
     "metaLine": "Contact first · LPDES discharge permitting under EPA authority · Baton Rouge, Louisiana",
     "cycle": "current",
-    "deadline_kind": "contact-first",
-    "deadline_date": "",
+    "deadline_kind": "fixed",
+    "deadline_date": "2027-01-05",
     "region": "Southeast & Appalachia",
     "links": [
       {
@@ -20417,13 +20417,14 @@
         "label": "🔗 Environmental Scientist 1/2/3 — Water Permits Division — Louisiana Department of Environmental Qu"
       }
     ],
-    "url": "https://www.governmentjobs.com/careers/louisiana/jobs/5408866/environmental-scientist-1-2-3",
+    "url": "https://www.governmentjobs.com/careers/louisiana/jobs/5587533",
     "location": "Baton Rouge, Louisiana",
-    "pay": "Not published — confirm with the employer",
+    "pay": "$3,181.00 - $5,724.00 monthly",
     "stipend": "",
     "benefits": "Confirm benefits with the employer",
     "id": "item-459",
-    "relocation": "local"
+    "relocation": "local",
+    "url2": "https://www.governmentjobs.com/careers/louisiana/jobs/5408866/environmental-scientist-1-2-3"
   },
   {
     "type": "Career Position",
@@ -170047,13 +170048,13 @@
       "label": "✨ New — December 22, 2026"
     },
     "cycle": "current",
-    "deadline_kind": "rolling",
+    "deadline_kind": "fixed",
     "region": "Southeast & Appalachia",
     "id": "item-4187",
     "title": "Environmental Inspector-In-Training — West Virginia Department of Environmental Protection, Logan County, WV",
     "org": "West Virginia Department of Environmental Protection · Logan County, WV",
     "location": "Logan County, WV",
-    "deadline": "Rolling / open until filled",
+    "deadline": "January 4, 2027",
     "badge": "Strong fit",
     "url": "https://www.governmentjobs.com/careers/wv/jobs/5580738/environmental-inspector-in-training",
     "metaLine": "Logan County, WV · career · $39,461.00 - $68,582.00 Annually · rolling",
@@ -170073,7 +170074,8 @@
       }
     ],
     "housing_provided": false,
-    "relocation": "local"
+    "relocation": "local",
+    "deadline_date": "2027-01-04"
   },
   {
     "type": "Career Position",
@@ -180884,44 +180886,6 @@
     },
     "cycle": "current",
     "deadline_kind": "fixed",
-    "region": "West Coast / Pacific",
-    "id": "item-4485",
-    "title": "Assistant District Wildlife Biologist - Fish & Wildlife Biologist 2 - Permanent - 2026-10382 — Washington Department of Fish & Wildlife, Walla Walla, WA",
-    "org": "Washington Department of Fish & Wildlife · Walla Walla, WA",
-    "location": "Walla Walla, WA",
-    "deadline": "January 3, 2027",
-    "deadline_date": "2027-01-03",
-    "badge": "Good fit",
-    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=121335",
-    "metaLine": "Walla Walla, WA · career · $4,746 to $6,384 per month · by Jan 3",
-    "body": "Title- Assistant District Wildlife Biologist Classification- Fish & Wildlife Biologist 2 Job Status- Full-Time / Permanent WDFW Program- Wildlife Program Southeast Region 1 – District 3 – Counties Served- Asotin, Columbia, Garfield, and Walla Walla Duty Station- Walla Walla, Washington – Walla Walla County Please Note- This position is eligible for an additional 15% pay differential when the incu. Published pay: $4,746 to $6,384 per month. Start: after 1/16/2027. Apply by January 3, 2027.",
-    "desc": "Permanent district biologist job; closes Jan 3 and wants some experience beyond the degree.",
-    "pills": [
-      "WA",
-      "career"
-    ],
-    "employer_type": "government",
-    "pay": "$4,746 to $6,384 per month",
-    "start": "after 1/16/2027",
-    "url_label": "Assistant District Wildlife Biologist - Fish & Wildlife Biologist 2 - Permanent - 2026-10382 — Washington Department of Fish & Wildlife, Walla Walla, WA",
-    "links": [
-      {
-        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=121335",
-        "label": "🔗 Assistant District Wildlife Biologist - Fish & Wildlife Biologist 2 - Permanent - 2026-10382 — Washington Department of Fish & Wildlife, Walla Walla, WA"
-      }
-    ]
-  },
-  {
-    "type": "Career Position",
-    "cat": "Career Positions",
-    "src": "erin_jobs.html",
-    "src_label": "Career Positions",
-    "status": {
-      "kind": "s-new",
-      "label": "✨ New — December 29, 2026"
-    },
-    "cycle": "current",
-    "deadline_kind": "fixed",
     "region": "Southeast & Appalachia",
     "id": "item-4486",
     "title": "SAWS Seasonal Crew Member (Summer/Fall) — Southern Appalachian Wilderness Stewards, Asheville, NC and Johnson City, TN",
@@ -180946,44 +180910,6 @@
       {
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=121345",
         "label": "🔗 SAWS Seasonal Crew Member (Summer/Fall) — Southern Appalachian Wilderness Stewards, Asheville, NC and Johnson City, TN"
-      }
-    ]
-  },
-  {
-    "type": "Service / Corps",
-    "cat": "Service & Fellowships",
-    "src": "erin_service.html",
-    "src_label": "Service & Fellowships",
-    "status": {
-      "kind": "s-new",
-      "label": "✨ New — December 29, 2026"
-    },
-    "cycle": "current",
-    "deadline_kind": "fixed",
-    "region": "Southwest",
-    "id": "item-4487",
-    "title": "Refuge Support Specialist — Conservation Legacy, Winnie, TX",
-    "org": "Conservation Legacy · Winnie, TX",
-    "location": "Winnie, TX",
-    "deadline": "January 31, 2027",
-    "deadline_date": "2027-01-31",
-    "badge": "Strong fit",
-    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=121348",
-    "metaLine": "Winnie, TX · service · $16 per hour · by Jan 31",
-    "body": "Position Title : Refuge Support Specialist (2 Openings) Conservation Legacy Program : Conservation Corps New Mexico Site Location: U.S. Fish and Wildlife – Jocelyn Nungaray National Wildlife Refuge 1035 W. Buccaneer Drive Winnie, TX, 77514 RESUME AND COVER LETTER REQUIRED FOR CONSIDERATION First review of applications will take place by 1/18/27. Position open until filled; candidates can check https://corpsnm. Published pay: $16 per hour. Start: after 3/22/2027. Apply by January 31, 2027.",
-    "desc": "Works on a USFWS coastal refuge with free housing; ages 18 to 30, which she meets.",
-    "pills": [
-      "TX",
-      "service"
-    ],
-    "employer_type": "non-profit",
-    "pay": "$16 per hour",
-    "start": "after 3/22/2027",
-    "url_label": "Refuge Support Specialist — Conservation Legacy, Winnie, TX",
-    "links": [
-      {
-        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=121348",
-        "label": "🔗 Refuge Support Specialist — Conservation Legacy, Winnie, TX"
       }
     ]
   },
@@ -181602,43 +181528,6 @@
     "cycle": "current",
     "deadline_kind": "fixed",
     "region": "Southeast & Appalachia",
-    "id": "item-4504",
-    "title": "Urban Forestry Crew: Crew Member — Southeast Conservation Corps, Chattanooga, TN",
-    "org": "Southeast Conservation Corps · Chattanooga, TN",
-    "location": "Chattanooga, TN",
-    "deadline": "February 15, 2027",
-    "deadline_date": "2027-02-15",
-    "badge": "Good fit",
-    "url": "https://www.conservationjobboard.com/job-listing-urban-forestry-crew-crew-member-chattanooga-tennessee/6931496499",
-    "metaLine": "Chattanooga, TN · service · $480/week · by Feb 15",
-    "body": "Conservation Legacy Program: Southeast Conservation Corps Site Location: Based out of the SECC office in Chattanooga, TN; and serving within various Chattanooga public spaces. Terms of Service: Start Date: 03/01/2027 End Date: 06/11/2027 AmeriCorps Slot Classification: 450 Hours Purpose: Southeast… (Listing via Conservation Job Board, listed through 2027-02-15.). Published pay: $480/week. Apply by February 15, 2027.",
-    "desc": "Urban forestry crew season in Chattanooga; ages 18 to 30.",
-    "pills": [
-      "TN",
-      "service"
-    ],
-    "employer_type": "non-profit",
-    "pay": "$480/week",
-    "url_label": "Urban Forestry Crew: Crew Member — Southeast Conservation Corps, Chattanooga, TN",
-    "links": [
-      {
-        "href": "https://www.conservationjobboard.com/job-listing-urban-forestry-crew-crew-member-chattanooga-tennessee/6931496499",
-        "label": "🔗 Urban Forestry Crew: Crew Member — Southeast Conservation Corps, Chattanooga, TN"
-      }
-    ]
-  },
-  {
-    "type": "Service / Corps",
-    "cat": "Service & Fellowships",
-    "src": "erin_service.html",
-    "src_label": "Service & Fellowships",
-    "status": {
-      "kind": "s-new",
-      "label": "✨ New — December 29, 2026"
-    },
-    "cycle": "current",
-    "deadline_kind": "fixed",
-    "region": "Southeast & Appalachia",
     "id": "item-4505",
     "title": "Forest Stewards Guild - Forestry Crew Leader — Forest Stewards Guild, Beckley, WV",
     "org": "Forest Stewards Guild · Beckley, WV",
@@ -181713,43 +181602,6 @@
     "cycle": "current",
     "deadline_kind": "fixed",
     "region": "Mountain West",
-    "id": "item-4507",
-    "title": "Natural Resources Management Individual — Nez Perce National Historical Park, Lapwai, ID",
-    "org": "Nez Perce National Historical Park · Lapwai, ID",
-    "location": "Lapwai, ID",
-    "deadline": "March 1, 2027",
-    "deadline_date": "2027-03-01",
-    "badge": "Strong fit",
-    "url": "https://www.conservationjobboard.com/job-listing-natural-resources-management-individual-lapwai-idaho/6729520769",
-    "metaLine": "Lapwai, ID · service · $10,240 for the term · by Mar 1",
-    "body": "Position Summary: Nez Perce National Historical Park is recruiting up to two Natural Resources Management Individual Placements beginning early May 2027 through September 2027, dates are negotiable depending on availability. The individual placements will support Natural Resource program work… (Listing via Conservation Job Board, listed through 2027-03-01.). Published pay: $10,240 for the term. Apply by March 1, 2027.",
-    "desc": "Natural-resource fieldwork at a national park site; ages 18 to 30, which she meets.",
-    "pills": [
-      "ID",
-      "service"
-    ],
-    "employer_type": "non-profit",
-    "pay": "$10,240 for the term",
-    "url_label": "Natural Resources Management Individual — Nez Perce National Historical Park, Lapwai, ID",
-    "links": [
-      {
-        "href": "https://www.conservationjobboard.com/job-listing-natural-resources-management-individual-lapwai-idaho/6729520769",
-        "label": "🔗 Natural Resources Management Individual — Nez Perce National Historical Park, Lapwai, ID"
-      }
-    ]
-  },
-  {
-    "type": "Service / Corps",
-    "cat": "Service & Fellowships",
-    "src": "erin_service.html",
-    "src_label": "Service & Fellowships",
-    "status": {
-      "kind": "s-new",
-      "label": "✨ New — December 29, 2026"
-    },
-    "cycle": "current",
-    "deadline_kind": "fixed",
-    "region": "Mountain West",
     "id": "item-4508",
     "title": "River Science Education Coordinator — River Conservation Corps, Canon City, CO",
     "org": "River Conservation Corps · Canon City, CO",
@@ -181772,6 +181624,2309 @@
       {
         "href": "https://www.conservationjobboard.com/job-listing-education-coordinator-canon-city-colorado/7248150774",
         "label": "🔗 River Science Education Coordinator — River Conservation Corps, Canon City, CO"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Northeast",
+    "id": "item-4509",
+    "title": "Aquatic Biologist 1 (Clean Water Program, limited term) — Pennsylvania Department of Environmental Protection, Luzerne County, PA",
+    "org": "Pennsylvania Department of Environmental Protection · Luzerne County, PA",
+    "location": "Luzerne County, PA",
+    "deadline": "January 11, 2027",
+    "deadline_date": "2027-01-11",
+    "badge": "Reach",
+    "url": "https://www.governmentjobs.com/careers/pabureau/jobs/5590079/aquatic-biologist-1",
+    "metaLine": "Luzerne County, PA · career · $27.10 per hour · by Jan 11",
+    "body": "Collects and analyses biological data and investigates water quality for the Pennsylvania DEP Northeast Regional Office. Takes a bachelor's in biological, natural or environmental science or natural resource management, including or supplemented by specified coursework. Published pay: $27.10 per hour. Apply by January 11, 2027.",
+    "desc": "Biological water-quality work that takes an environmental science bachelor's, but Pennsylvania civil service usually requires state residency, so she should check first.",
+    "pills": [
+      "PA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$27.10 per hour",
+    "url_label": "Aquatic Biologist 1 (Clean Water Program, limited term) — Pennsylvania Department of Environmental Protection, Luzerne County, PA",
+    "links": [
+      {
+        "href": "https://www.governmentjobs.com/careers/pabureau/jobs/5590079/aquatic-biologist-1",
+        "label": "🔗 Aquatic Biologist 1 (Clean Water Program, limited term) — Pennsylvania Department of Environmental Protection, Luzerne County, PA"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Northeast",
+    "id": "item-4510",
+    "title": "Environmental Trainee (Clean Water Program) — Pennsylvania Department of Environmental Protection, Luzerne County, PA",
+    "org": "Pennsylvania Department of Environmental Protection · Luzerne County, PA",
+    "location": "Luzerne County, PA",
+    "deadline": "January 11, 2027",
+    "deadline_date": "2027-01-11",
+    "badge": "Reach",
+    "url": "https://www.governmentjobs.com/careers/pabureau/jobs/5589841/environmental-trainee",
+    "metaLine": "Luzerne County, PA · career · $46,827 - $70,592 per year · by Jan 11",
+    "body": "Permanent trainee post in the Pennsylvania DEP Clean Water Program, Northeast Regional Office. A bachelor's in environmental science, biology, ecology, geology or a closely related field meets the minimum requirement. Published pay: $46,827 - $70,592 per year. Apply by January 11, 2027.",
+    "desc": "Clean-water trainee job where an environmental science bachelor's is enough; Pennsylvania civil service usually requires state residency, so she should check first.",
+    "pills": [
+      "PA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$46,827 - $70,592 per year",
+    "url_label": "Environmental Trainee (Clean Water Program) — Pennsylvania Department of Environmental Protection, Luzerne County, PA",
+    "links": [
+      {
+        "href": "https://www.governmentjobs.com/careers/pabureau/jobs/5589841/environmental-trainee",
+        "label": "🔗 Environmental Trainee (Clean Water Program) — Pennsylvania Department of Environmental Protection, Luzerne County, PA"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Northeast",
+    "id": "item-4511",
+    "title": "Air Quality Specialist Trainee (Environmental Trainee) — Pennsylvania Department of Environmental Protection, Berks County, PA",
+    "org": "Pennsylvania Department of Environmental Protection · Berks County, PA",
+    "location": "Berks County, PA",
+    "deadline": "January 10, 2027",
+    "deadline_date": "2027-01-10",
+    "badge": "Reach",
+    "url": "https://www.governmentjobs.com/careers/pabureau/jobs/5587521/air-quality-specialist-trainee-environmental-trainee",
+    "metaLine": "Berks County, PA · career · $46,827 - $70,592 per year · by Jan 10",
+    "body": "Hands-on trainee post in the Pennsylvania DEP Air Quality Program, Southeast Regional Office; several positions may be filled. A bachelor's in environmental science or a closely related field meets the minimum requirement. Published pay: $46,827 - $70,592 per year. Apply by January 10, 2027.",
+    "desc": "Air-quality trainee job where an environmental science bachelor's is enough; Pennsylvania civil service usually requires state residency.",
+    "pills": [
+      "PA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$46,827 - $70,592 per year",
+    "url_label": "Air Quality Specialist Trainee (Environmental Trainee) — Pennsylvania Department of Environmental Protection, Berks County, PA",
+    "links": [
+      {
+        "href": "https://www.governmentjobs.com/careers/pabureau/jobs/5587521/air-quality-specialist-trainee-environmental-trainee",
+        "label": "🔗 Air Quality Specialist Trainee (Environmental Trainee) — Pennsylvania Department of Environmental Protection, Berks County, PA"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Northeast",
+    "id": "item-4512",
+    "title": "Sanitarian Trainee, Safe Drinking Water (Environmental Trainee) — Pennsylvania Department of Environmental Protection, Dauphin County, PA",
+    "org": "Pennsylvania Department of Environmental Protection · Dauphin County, PA",
+    "location": "Dauphin County, PA",
+    "deadline": "January 6, 2027",
+    "deadline_date": "2027-01-06",
+    "badge": "Reach",
+    "url": "https://www.governmentjobs.com/careers/pabureau/jobs/5585257/sanitarian-trainee-environmental-trainee",
+    "metaLine": "Dauphin County, PA · career · $46,827 - $70,592 per year · by Jan 6",
+    "body": "Trainee post helping protect drinking-water supplies with the Pennsylvania DEP Safe Drinking Water Program, South-central Regional Office. A bachelor's in environmental science or a closely related field meets the minimum requirement. Published pay: $46,827 - $70,592 per year. Apply by January 6, 2027.",
+    "desc": "Drinking-water trainee job where an environmental science bachelor's is enough; Pennsylvania civil service usually requires state residency.",
+    "pills": [
+      "PA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$46,827 - $70,592 per year",
+    "url_label": "Sanitarian Trainee, Safe Drinking Water (Environmental Trainee) — Pennsylvania Department of Environmental Protection, Dauphin County, PA",
+    "links": [
+      {
+        "href": "https://www.governmentjobs.com/careers/pabureau/jobs/5585257/sanitarian-trainee-environmental-trainee",
+        "label": "🔗 Sanitarian Trainee, Safe Drinking Water (Environmental Trainee) — Pennsylvania Department of Environmental Protection, Dauphin County, PA"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Mountain West",
+    "id": "item-4513",
+    "title": "Black-footed Ferret and Prairie Dog Technician — Wyoming Game and Fish Department, Lander, WY",
+    "org": "Wyoming Game and Fish Department · Lander, WY",
+    "location": "Lander, WY",
+    "deadline": "Rolling / open until filled",
+    "badge": "Strong fit",
+    "url": "https://www.governmentjobs.com/careers/wyoming/jobs/5590678/black-footed-ferret-and-prairie-dog-technician-2026-03019",
+    "metaLine": "Lander, WY · career · $21.37 per hour · rolling",
+    "body": "One technician to help establish and maintain black-footed ferret populations in Wyoming. Asks for wildlife or habitat experience or two years of college coursework in wildlife management or a closely related field; preference goes to applicants vaccinated against Covid-19 because ferrets are susceptible. Published pay: $21.37 per hour. Deadline: Rolling / open until filled.",
+    "desc": "Black-footed ferret and prairie dog fieldwork, close to her small-mammal experience.",
+    "pills": [
+      "WY",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$21.37 per hour",
+    "url_label": "Black-footed Ferret and Prairie Dog Technician — Wyoming Game and Fish Department, Lander, WY",
+    "links": [
+      {
+        "href": "https://www.governmentjobs.com/careers/wyoming/jobs/5590678/black-footed-ferret-and-prairie-dog-technician-2026-03019",
+        "label": "🔗 Black-footed Ferret and Prairie Dog Technician — Wyoming Game and Fish Department, Lander, WY"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Mountain West",
+    "id": "item-4514",
+    "title": "Access Yes Technician (2 positions) — Wyoming Game and Fish Department, Wyoming (statewide)",
+    "org": "Wyoming Game and Fish Department · Wyoming (statewide)",
+    "location": "Wyoming (statewide)",
+    "deadline": "February 1, 2027",
+    "deadline_date": "2027-02-01",
+    "badge": "Good fit",
+    "url": "https://www.governmentjobs.com/careers/wyoming/jobs/5582226/access-yes-technician-2026-02964",
+    "metaLine": "Wyoming (statewide) · career · $19.67 per hour · by Feb 1",
+    "body": "Two technicians supporting the Wildlife Division's Access Yes public hunting and fishing access programme. Preference may be given to applicants with a bachelor's in wildlife management, range management, biology or a related field. Published pay: $19.67 per hour. Apply by February 1, 2027.",
+    "desc": "Seasonal wildlife-access job that prefers a biology or wildlife bachelor's.",
+    "pills": [
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$19.67 per hour",
+    "url_label": "Access Yes Technician (2 positions) — Wyoming Game and Fish Department, Wyoming (statewide)",
+    "links": [
+      {
+        "href": "https://www.governmentjobs.com/careers/wyoming/jobs/5582226/access-yes-technician-2026-02964",
+        "label": "🔗 Access Yes Technician (2 positions) — Wyoming Game and Fish Department, Wyoming (statewide)"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "West Coast / Pacific",
+    "id": "item-4515",
+    "title": "Fish Traps and Spawning Ground Surveyor (Scientific Technician 2, permanent) — Washington Department of Fish and Wildlife, Cathlamet, WA",
+    "org": "Washington Department of Fish and Wildlife · Cathlamet, WA",
+    "location": "Cathlamet, WA",
+    "deadline": "January 3, 2027",
+    "deadline_date": "2027-01-03",
+    "badge": "Strong fit",
+    "url": "https://www.governmentjobs.com/careers/washington/jobs/5590409/fish-traps-and-spawning-ground-surveyor-scientific-technician-2-permanent-2",
+    "metaLine": "Cathlamet, WA · career · $3,653 - $4,866 per month · by Jan 3",
+    "body": "Full-time permanent Washington Department of Fish and Wildlife post in the Fish Program, based at Cathlamet, running fish traps and surveying spawning grounds. Published pay: $3,653 - $4,866 per month. Apply by January 3, 2027.",
+    "desc": "Permanent fish-trapping and spawning-survey job with Washington's wildlife agency; closes Jan 3.",
+    "pills": [
+      "WA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$3,653 - $4,866 per month",
+    "url_label": "Fish Traps and Spawning Ground Surveyor (Scientific Technician 2, permanent) — Washington Department of Fish and Wildlife, Cathlamet, WA",
+    "links": [
+      {
+        "href": "https://www.governmentjobs.com/careers/washington/jobs/5590409/fish-traps-and-spawning-ground-surveyor-scientific-technician-2-permanent-2",
+        "label": "🔗 Fish Traps and Spawning Ground Surveyor (Scientific Technician 2, permanent) — Washington Department of Fish and Wildlife, Cathlamet, WA"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "West Coast / Pacific",
+    "id": "item-4516",
+    "title": "Fish Hatchery Specialist 2 In-Training, Marblemount Hatchery (permanent) — Washington Department of Fish and Wildlife, Marblemount, WA",
+    "org": "Washington Department of Fish and Wildlife · Marblemount, WA",
+    "location": "Marblemount, WA",
+    "deadline": "December 31, 2026",
+    "deadline_date": "2026-12-31",
+    "badge": "Good fit",
+    "url": "https://www.governmentjobs.com/careers/washington/jobs/5590787/fish-hatchery-specialist-2-in-training-marblemount-hatchery-permanent-202",
+    "metaLine": "Marblemount, WA · career · $3,653 - $5,376 per month · by Dec 31",
+    "body": "Full-time permanent hatchery training post with the Washington Department of Fish and Wildlife. College coursework toward a fisheries or biology degree counts toward the in-training options. Published pay: $3,653 - $5,376 per month. Apply by December 31, 2026.",
+    "desc": "Permanent hatchery training position that counts college coursework; closes Dec 31.",
+    "pills": [
+      "WA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$3,653 - $5,376 per month",
+    "url_label": "Fish Hatchery Specialist 2 In-Training, Marblemount Hatchery (permanent) — Washington Department of Fish and Wildlife, Marblemount, WA",
+    "links": [
+      {
+        "href": "https://www.governmentjobs.com/careers/washington/jobs/5590787/fish-hatchery-specialist-2-in-training-marblemount-hatchery-permanent-202",
+        "label": "🔗 Fish Hatchery Specialist 2 In-Training, Marblemount Hatchery (permanent) — Washington Department of Fish and Wildlife, Marblemount, WA"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Mountain West",
+    "id": "item-4517",
+    "title": "Seasonal Park Employee, Vega State Park — Colorado Parks and Wildlife, Collbran, CO",
+    "org": "Colorado Parks and Wildlife · Collbran, CO",
+    "location": "Collbran, CO",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://www.governmentjobs.com/careers/colorado/jobs/5585102/temporary-seasonal-employee-vega-state-park-temporary-housing-available",
+    "metaLine": "Collbran, CO · career · $19.50 per hour · rolling",
+    "body": "Temporary Colorado Parks and Wildlife season from May through September or October, up to nine months. Open to residents and non-residents; preference may be given to people with a natural-resources degree. The posting title says temporary housing is available. Published pay: $19.50 per hour. Deadline: Rolling / open until filled.",
+    "desc": "State park season open to non-residents that favours natural-resources graduates.",
+    "pills": [
+      "CO",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$19.50 per hour",
+    "url_label": "Seasonal Park Employee, Vega State Park — Colorado Parks and Wildlife, Collbran, CO",
+    "links": [
+      {
+        "href": "https://www.governmentjobs.com/careers/colorado/jobs/5585102/temporary-seasonal-employee-vega-state-park-temporary-housing-available",
+        "label": "🔗 Seasonal Park Employee, Vega State Park — Colorado Parks and Wildlife, Collbran, CO"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Alaska, Hawaii & Territories",
+    "id": "item-4518",
+    "title": "Biological Science Technician (Wildlife) (Temporary) (GS-7) — National Park Service, Hawaii National Park HI",
+    "org": "National Park Service · Hawaii National Park, HI",
+    "location": "Hawaii National Park, HI",
+    "deadline": "January 6, 2027",
+    "deadline_date": "2027-01-06",
+    "badge": "Strong fit",
+    "url": "https://www.usajobs.gov:443/job/897774900",
+    "metaLine": "Hawaii National Park, HI · career · $25.24–$32.82 PH · by Jan 6",
+    "body": "Biological Science Technicians perform field and technical work to monitor, manage, and protect natural resources, including plants, wildlife, aquatic resources, and their habitats. This is a temporary position expected to last 1-year but may be extended up to a maximum of two years based on agency needs and potential funding. Cost of Living Allowance (COLA) rate of 2.91% is authorized. Published pay: $25.24–$32.82 PH. Apply by January 6, 2027.",
+    "desc": "Temporary NPS wildlife fieldwork at Hawaii Volcanoes; asks for GS-7 level field experience",
+    "pills": [
+      "HI",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$25.24–$32.82 PH",
+    "url_label": "Biological Science Technician (Wildlife) (Temporary) (GS-7) — National Park Service, Hawaii National Park HI",
+    "links": [
+      {
+        "href": "https://www.usajobs.gov:443/job/897774900",
+        "label": "🔗 Biological Science Technician (Wildlife) (Temporary) (GS-7) — National Park Service, Hawaii National Park HI"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southeast & Appalachia",
+    "id": "item-4519",
+    "title": "Biological Science Technician (GS-6-9) — USDA ARS, Booneville AR",
+    "org": "Agricultural Research Service · Booneville, AR",
+    "location": "Booneville, AR",
+    "deadline": "January 4, 2027",
+    "deadline_date": "2027-01-04",
+    "badge": "Good fit",
+    "url": "https://www.usajobs.gov:443/job/897848300",
+    "metaLine": "Booneville, AR · career · $45,409–$80,243 per year · by Jan 4",
+    "body": "The incumbent is a Biological Science Technician at the Dale Bumpers Small Farm Research Center in Booneville, AR. In this position, you will independently support and conduct biological science research by planning and performing experiments, collecting and analyzing samples and data, operating specialized scientific equipment, documenting research findings, and maintaining laboratory operations and safety. Published pay: $45,409–$80,243 per year. Apply by January 4, 2027.",
+    "desc": "Entry-grade USDA technician job open to the public",
+    "pills": [
+      "AR",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$45,409–$80,243 per year",
+    "url_label": "Biological Science Technician (GS-6-9) — USDA ARS, Booneville AR",
+    "links": [
+      {
+        "href": "https://www.usajobs.gov:443/job/897848300",
+        "label": "🔗 Biological Science Technician (GS-6-9) — USDA ARS, Booneville AR"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Midwest & Great Plains",
+    "id": "item-4520",
+    "title": "Biologist (GS-5-7) — USFWS, Spearfish SD",
+    "org": "U.S. Fish and Wildlife Service · Spearfish, SD",
+    "location": "Spearfish, SD",
+    "deadline": "January 7, 2027",
+    "deadline_date": "2027-01-07",
+    "badge": "Top recommendation",
+    "url": "https://www.usajobs.gov:443/job/897950300",
+    "metaLine": "Spearfish, SD · career · $40,736–$80,243 per year · by Jan 7",
+    "body": "This position is a Biologist, GS-5/7, full performance level GS-9, working in Spearfish, South Dakota for the U.S. Fish and Wildlife Service. As the Biologist, you will perform a variety of conventional biological, wildlife and habitat projects and investigations. Published pay: $40,736–$80,243 per year. Apply by January 7, 2027.",
+    "desc": "GS-5/7 USFWS biologist job open to the public; a bachelor's qualifies at GS-5 and her honours record can support GS-7",
+    "pills": [
+      "SD",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$40,736–$80,243 per year",
+    "url_label": "Biologist (GS-5-7) — USFWS, Spearfish SD",
+    "links": [
+      {
+        "href": "https://www.usajobs.gov:443/job/897950300",
+        "label": "🔗 Biologist (GS-5-7) — USFWS, Spearfish SD"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "National / Remote / Multiple",
+    "id": "item-4521",
+    "title": "Wildlife Biologist (GS-7) — Animal and Plant Health Inspection Service, multiple locations",
+    "org": "Animal and Plant Health Inspection Service · Multiple locations",
+    "location": "Multiple locations",
+    "deadline": "December 31, 2026",
+    "deadline_date": "2026-12-31",
+    "badge": "Good fit",
+    "url": "https://www.usajobs.gov:443/job/897766200",
+    "metaLine": "Multiple locations · career · $50,460–$66,261 per year · by Dec 31",
+    "body": "The incumbent of this position serves as a Wildlife Biologist within the USDA, APHIS, WS and performs assignments involving project and program delivery, management, and administration with minimal supervision. Published pay: $50,460–$66,261 per year. Apply by December 31, 2026.",
+    "desc": "GS-7 APHIS wildlife biologist job open to the public; closes Dec 31",
+    "pills": [
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$50,460–$66,261 per year",
+    "url_label": "Wildlife Biologist (GS-7) — Animal and Plant Health Inspection Service, multiple locations",
+    "links": [
+      {
+        "href": "https://www.usajobs.gov:443/job/897766200",
+        "label": "🔗 Wildlife Biologist (GS-7) — Animal and Plant Health Inspection Service, multiple locations"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Midwest & Great Plains",
+    "id": "item-4522",
+    "title": "Fish Biologist (GS-5-9) — USFWS, Yankton SD",
+    "org": "U.S. Fish and Wildlife Service · Yankton, SD",
+    "location": "Yankton, SD",
+    "deadline": "January 12, 2027",
+    "deadline_date": "2027-01-12",
+    "badge": "Top recommendation",
+    "url": "https://www.usajobs.gov:443/job/897757300",
+    "metaLine": "Yankton, SD · career · $40,736–$80,243 per year · by Jan 12",
+    "body": "USFWS Region 6 fish biologist post at Gavins Point National Fish Hatchery, advertised at GS-5 through GS-9. Published pay: $40,736–$80,243 per year. Apply by January 12, 2027.",
+    "desc": "USFWS fish biologist job starting at GS-5 where a bachelor's with the right coursework qualifies",
+    "pills": [
+      "SD",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$40,736–$80,243 per year",
+    "url_label": "Fish Biologist (GS-5-9) — USFWS, Yankton SD",
+    "links": [
+      {
+        "href": "https://www.usajobs.gov:443/job/897757300",
+        "label": "🔗 Fish Biologist (GS-5-9) — USFWS, Yankton SD"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Ontario",
+    "id": "item-4523",
+    "title": "Ontario Programs Biologist (Piping Plover) — Birds Canada, Southern Great Lakes Region, Ontario",
+    "org": "Birds Canada · Southern Great Lakes Region, Ontario",
+    "location": "Southern Great Lakes Region, Ontario",
+    "deadline": "January 18, 2027",
+    "deadline_date": "2027-01-18",
+    "badge": "Good fit",
+    "url": "https://www.goodwork.ca/jobs/bird-conservation-biology-field-work-and-program-manager-jobs-77126",
+    "metaLine": "🇨🇦 Southern Great Lakes Region, Ontario · career · CAD $69,534 starting salary · by Jan 18",
+    "body": "One-year fixed-term hybrid role leading Species at Risk monitoring, nest protection and habitat assessment, with May-August field work. Asks for at least 2 years of field work and 2 years of leading a small team. Closes noon EST January 18; housing not mentioned. Published pay: CAD $69,534 starting salary. Apply by January 18, 2027.",
+    "desc": "Wildlife monitoring and habitat work match her background, but the leadership experience requirement is a reach.",
+    "pills": [
+      "Ontario",
+      "career"
+    ],
+    "employer_type": "non-profit",
+    "pay": "CAD $69,534 starting salary",
+    "country": "CA",
+    "url_label": "Ontario Programs Biologist (Piping Plover) — Birds Canada, Southern Great Lakes Region, Ontario",
+    "links": [
+      {
+        "href": "https://www.goodwork.ca/jobs/bird-conservation-biology-field-work-and-program-manager-jobs-77126",
+        "label": "🔗 Ontario Programs Biologist (Piping Plover) — Birds Canada, Southern Great Lakes Region, Ontario"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "British Columbia",
+    "id": "item-4524",
+    "title": "Education & Conservation Coordinator — BlueAct Marine Society, Gibsons, British Columbia",
+    "org": "BlueAct Marine Society · Gibsons, British Columbia",
+    "location": "Gibsons, British Columbia",
+    "deadline": "January 3, 2027",
+    "deadline_date": "2027-01-03",
+    "badge": "Good fit",
+    "url": "https://www.goodwork.ca/jobs/environmental-education-outdoor-education-science-teaching-77125",
+    "metaLine": "🇨🇦 Gibsons, British Columbia · career · CAD $42,900 - $48,750 ($22-$25 p · by Jan 3",
+    "body": "Combines marine education programs with conservation field work including invasive species monitoring and eelgrass and herring spawn surveys. The posting prints the deadline as January 3, 2026, evidently a typo for 2027; confirm before applying. Start February 1, 2027; housing not mentioned. Published pay: CAD $42,900 - $48,750 ($22-$25 per hour). Start: 2027-02-01. Apply by January 3, 2027.",
+    "desc": "Entry-level conservation fieldwork with a non-profit, though education is a large part of the job.",
+    "pills": [
+      "British Columbia",
+      "career"
+    ],
+    "employer_type": "non-profit",
+    "pay": "CAD $42,900 - $48,750 ($22-$25 per hour)",
+    "start": "2027-02-01",
+    "country": "CA",
+    "url_label": "Education & Conservation Coordinator — BlueAct Marine Society, Gibsons, British Columbia",
+    "links": [
+      {
+        "href": "https://www.goodwork.ca/jobs/environmental-education-outdoor-education-science-teaching-77125",
+        "label": "🔗 Education & Conservation Coordinator — BlueAct Marine Society, Gibsons, British Columbia"
+      }
+    ]
+  },
+  {
+    "type": "Internship",
+    "cat": "Internships",
+    "src": "erin_internships.html",
+    "src_label": "Internships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Ontario",
+    "id": "item-4525",
+    "title": "Tree Planting & Maintenance Assistant (seasonal) — Central Lake Ontario Conservation Authority, Oshawa, Ontario",
+    "org": "Central Lake Ontario Conservation Authority · Oshawa, Ontario",
+    "location": "Oshawa, Ontario",
+    "deadline": "February 5, 2027",
+    "deadline_date": "2027-02-05",
+    "badge": "Good fit",
+    "url": "https://www.goodwork.ca/jobs/tree-planting-forestry-restoration-ecology-and-environmental-science-field-work-jobs-77178",
+    "metaLine": "🇨🇦 Oshawa, Ontario · internship · CAD $19.40 per hour · by Feb 5",
+    "body": "Seasonal restoration crew role planting trees and shrubs, installing deer fencing and managing invasive plants. Accepts university or college education in environmental science or equivalent and requires an Ontario Class G licence. It is listed under student and summer jobs and does not state whether enrolment is required, so confirm; a US citizen would also need separate work authorization. Published pay: CAD $19.40 per hour. Start: Summer 2027. Apply by February 5, 2027.",
+    "desc": "Hands-on ecological restoration fieldwork that fits her degree, subject to eligibility.",
+    "pills": [
+      "Ontario",
+      "internship"
+    ],
+    "employer_type": "government",
+    "pay": "CAD $19.40 per hour",
+    "start": "Summer 2027",
+    "country": "CA",
+    "url_label": "Tree Planting & Maintenance Assistant (seasonal) — Central Lake Ontario Conservation Authority, Oshawa, Ontario",
+    "links": [
+      {
+        "href": "https://www.goodwork.ca/jobs/tree-planting-forestry-restoration-ecology-and-environmental-science-field-work-jobs-77178",
+        "label": "🔗 Tree Planting & Maintenance Assistant (seasonal) — Central Lake Ontario Conservation Authority, Oshawa, Ontario"
+      }
+    ]
+  },
+  {
+    "type": "Internship",
+    "cat": "Internships",
+    "src": "erin_internships.html",
+    "src_label": "Internships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "British Columbia",
+    "id": "item-4526",
+    "title": "Environmental Assistant (seasonal) — Regional District of North Okanagan, Coldstream, British Columbia",
+    "org": "Regional District of North Okanagan · Coldstream, British Columbia",
+    "location": "Coldstream, British Columbia",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://ecoworks.eco.ca/jobs/900059291-environmental-assistant",
+    "metaLine": "🇨🇦 Coldstream, British Columbia · internship · CAD $23.94 per hour · rolling",
+    "body": "Seasonal role responding to the public and doing outdoor environmental and water work. Open to students or recent graduates of natural resource, environmental or water studies programs with a BC Class 5 licence; runs about May 3 to August 27, 2027. No closing date seen in the listing. Published pay: CAD $23.94 per hour. Start: 2027-05-03. Deadline: Rolling / open until filled.",
+    "desc": "Recent graduates are explicitly eligible and it is water-focused.",
+    "pills": [
+      "British Columbia",
+      "internship"
+    ],
+    "employer_type": "government",
+    "pay": "CAD $23.94 per hour",
+    "start": "2027-05-03",
+    "country": "CA",
+    "url_label": "Environmental Assistant (seasonal) — Regional District of North Okanagan, Coldstream, British Columbia",
+    "links": [
+      {
+        "href": "https://ecoworks.eco.ca/jobs/900059291-environmental-assistant",
+        "label": "🔗 Environmental Assistant (seasonal) — Regional District of North Okanagan, Coldstream, British Columbia"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Prairies (AB/SK/MB)",
+    "id": "item-4527",
+    "title": "Junior Field Biologist (seasonal) — Ausenco, Southern Alberta",
+    "org": "Ausenco · Southern Alberta",
+    "location": "Southern Alberta",
+    "deadline": "Rolling / open until filled",
+    "badge": "Strong fit",
+    "url": "https://ecoworks.eco.ca/jobs/898830883-junior-field-biologist",
+    "metaLine": "🇨🇦 Southern Alberta · career · rolling",
+    "body": "Casual seasonal field surveys, mostly outdoors, from March 1 to October 31, 2027, with training in February and at least 40-45 hours per week. Open to co-op students and candidates seeking full-time employment. Housing not mentioned. Pay/stipend not published on the posting. Start: 2027-03-01. Deadline: Rolling / open until filled.",
+    "desc": "A long, entry-level biology field season that builds consulting experience.",
+    "pills": [
+      "Southern Alberta",
+      "career"
+    ],
+    "employer_type": "private",
+    "start": "2027-03-01",
+    "country": "CA",
+    "url_label": "Junior Field Biologist (seasonal) — Ausenco, Southern Alberta",
+    "links": [
+      {
+        "href": "https://ecoworks.eco.ca/jobs/898830883-junior-field-biologist",
+        "label": "🔗 Junior Field Biologist (seasonal) — Ausenco, Southern Alberta"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Prairies (AB/SK/MB)",
+    "id": "item-4528",
+    "title": "Junior Biologist — Tetra Tech, Edmonton or Calgary, Alberta",
+    "org": "Tetra Tech · Edmonton or Calgary, Alberta",
+    "location": "Edmonton or Calgary, Alberta",
+    "deadline": "Rolling / open until filled",
+    "badge": "Strong fit",
+    "url": "https://ecoworks.eco.ca/jobs/900059289-junior-biologist",
+    "metaLine": "🇨🇦 Edmonton or Calgary, Alberta · career · rolling",
+    "body": "Biophysical field surveys (fish, vegetation, wetlands, soils, wildlife), permitting and environmental assessment reporting, starting April or May 2027. Requires a BSc in biology or ecology and registration or eligibility with the Alberta Society of Professional Biologists. Pay/stipend not published on the posting. Start: April-May 2027. Deadline: Rolling / open until filled.",
+    "desc": "Wetland, wildlife and water sampling experience all apply.",
+    "pills": [
+      "Alberta",
+      "career"
+    ],
+    "employer_type": "private",
+    "start": "April-May 2027",
+    "country": "CA",
+    "url_label": "Junior Biologist — Tetra Tech, Edmonton or Calgary, Alberta",
+    "links": [
+      {
+        "href": "https://ecoworks.eco.ca/jobs/900059289-junior-biologist",
+        "label": "🔗 Junior Biologist — Tetra Tech, Edmonton or Calgary, Alberta"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Prairies (AB/SK/MB)",
+    "id": "item-4529",
+    "title": "Junior GIS Analyst — Waterline Resources Inc., Calgary, Alberta",
+    "org": "Waterline Resources Inc. · Calgary, Alberta",
+    "location": "Calgary, Alberta",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://ecoworks.eco.ca/jobs/901450518-junior-gis-analyst",
+    "metaLine": "🇨🇦 Calgary, Alberta · career · From CAD $32.00 per hour · rolling",
+    "body": "Supports field GIS data collection, data management and mapping for a groundwater and environmental consultancy. Asks for a GIS degree or diploma (environmental science is an asset), 1-3 years of geospatial experience, and SQL, Python and QGIS skills. The application asks whether you are legally entitled to work in Canada. Published pay: From CAD $32.00 per hour. Deadline: Rolling / open until filled.",
+    "desc": "Uses her GIS skills in a water-resources setting, though the programming stack is a stretch.",
+    "pills": [
+      "Alberta",
+      "career"
+    ],
+    "employer_type": "private",
+    "pay": "From CAD $32.00 per hour",
+    "country": "CA",
+    "url_label": "Junior GIS Analyst — Waterline Resources Inc., Calgary, Alberta",
+    "links": [
+      {
+        "href": "https://ecoworks.eco.ca/jobs/901450518-junior-gis-analyst",
+        "label": "🔗 Junior GIS Analyst — Waterline Resources Inc., Calgary, Alberta"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "British Columbia",
+    "id": "item-4530",
+    "title": "Environmental Monitor — Triton Environmental Consultants, Vernon, British Columbia",
+    "org": "Triton Environmental Consultants · Vernon, British Columbia",
+    "location": "Vernon, British Columbia",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://ecoworks.eco.ca/jobs/895773770-environmental-monitor",
+    "metaLine": "🇨🇦 Vernon, British Columbia · career · CAD $30 - $47 per hour · rolling",
+    "body": "Field-based monitoring of construction and instream works, including water quality sampling and erosion and sediment control, with shift rotations and camp or hotel stays. No minimum years of experience were found in the listing text. Published pay: CAD $30 - $47 per hour. Deadline: Rolling / open until filled.",
+    "desc": "Water quality field monitoring with a consultancy.",
+    "pills": [
+      "British Columbia",
+      "career"
+    ],
+    "employer_type": "private",
+    "pay": "CAD $30 - $47 per hour",
+    "country": "CA",
+    "url_label": "Environmental Monitor — Triton Environmental Consultants, Vernon, British Columbia",
+    "links": [
+      {
+        "href": "https://ecoworks.eco.ca/jobs/895773770-environmental-monitor",
+        "label": "🔗 Environmental Monitor — Triton Environmental Consultants, Vernon, British Columbia"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Prairies (AB/SK/MB)",
+    "id": "item-4531",
+    "title": "Environmental Data Specialist, Water Quality (Global Water Futures Observatories) — University of Saskatchewan, Saskatoon, Saskatchewan",
+    "org": "University of Saskatchewan · Saskatoon, Saskatchewan",
+    "location": "Saskatoon, Saskatchewan",
+    "deadline": "January 8, 2027",
+    "deadline_date": "2027-01-08",
+    "badge": "Good fit",
+    "url": "https://ecoworks.eco.ca/jobs/905281273-environmental-data-specialist-water-quality-global-water-futures-observatories",
+    "metaLine": "🇨🇦 Saskatoon, Saskatchewan · career · CAD $53,091 - $82,954 per year · by Jan 8",
+    "body": "Two-year term managing environmental monitoring and water quality time-series data with QA/QC. Asks for a related degree (graduate level preferred) or equivalent experience and at least 3 years of education, training or experience. Published pay: CAD $53,091 - $82,954 per year. Apply by January 8, 2027.",
+    "desc": "Water quality and monitoring data background fits, and it sits inside a major water research network.",
+    "pills": [
+      "Saskatchewan",
+      "career"
+    ],
+    "employer_type": "university",
+    "pay": "CAD $53,091 - $82,954 per year",
+    "country": "CA",
+    "url_label": "Environmental Data Specialist, Water Quality (Global Water Futures Observatories) — University of Saskatchewan, Saskatoon, Saskatchewan",
+    "links": [
+      {
+        "href": "https://ecoworks.eco.ca/jobs/905281273-environmental-data-specialist-water-quality-global-water-futures-observatories",
+        "label": "🔗 Environmental Data Specialist, Water Quality (Global Water Futures Observatories) — University of Saskatchewan, Saskatoon, Saskatchewan"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Ontario",
+    "id": "item-4532",
+    "title": "Environmental Field Technician — GRIT Engineering Inc., Stratford, Ontario",
+    "org": "GRIT Engineering Inc. · Stratford, Ontario",
+    "location": "Stratford, Ontario",
+    "deadline": "January 8, 2027",
+    "deadline_date": "2027-01-08",
+    "badge": "Strong fit",
+    "url": "https://ecoworks.eco.ca/jobs/883839594-environmental-field-technician",
+    "metaLine": "🇨🇦 Stratford, Ontario · career · CAD $55,000 - $75,000 per year · by Jan 8",
+    "body": "Field soil and groundwater investigations, site assessments and remediation support. Lists 1 year of GIS and investigation experience as preferred rather than required. Published pay: CAD $55,000 - $75,000 per year. Apply by January 8, 2027.",
+    "desc": "Entry-level sampling work related to her trace-metal contamination capstone.",
+    "pills": [
+      "Ontario",
+      "career"
+    ],
+    "employer_type": "private",
+    "pay": "CAD $55,000 - $75,000 per year",
+    "country": "CA",
+    "url_label": "Environmental Field Technician — GRIT Engineering Inc., Stratford, Ontario",
+    "links": [
+      {
+        "href": "https://ecoworks.eco.ca/jobs/883839594-environmental-field-technician",
+        "label": "🔗 Environmental Field Technician — GRIT Engineering Inc., Stratford, Ontario"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southeast & Appalachia",
+    "id": "item-4533",
+    "title": "Area Forester - James River District — Virginia Department of Forestry, Buckingham, VA",
+    "org": "Virginia Department of Forestry · Buckingham, VA",
+    "location": "Buckingham, VA",
+    "deadline": "December 30, 2026",
+    "deadline_date": "2026-12-30",
+    "badge": "Good fit",
+    "url": "https://www.jobs.virginia.gov/jobs/area-forester-james-river-district-buckingham-virginia-united-states",
+    "metaLine": "Buckingham, VA · career · $45,739.00-$60,000.00 · by Dec 30",
+    "body": "Field-based forester advising private landowners, including riparian buffer establishment, tree planting and forest health. Minimum qualifications are knowledge of tree identification, forest soils and forest measurements rather than a named degree. Published pay: $45,739.00-$60,000.00. Apply by December 30, 2026.",
+    "desc": "Riparian buffer work connects to her watershed interests, though forestry knowledge is expected.",
+    "pills": [
+      "VA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$45,739.00-$60,000.00",
+    "url_label": "Area Forester - James River District — Virginia Department of Forestry, Buckingham, VA",
+    "links": [
+      {
+        "href": "https://www.jobs.virginia.gov/jobs/area-forester-james-river-district-buckingham-virginia-united-states",
+        "label": "🔗 Area Forester - James River District — Virginia Department of Forestry, Buckingham, VA"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southeast & Appalachia",
+    "id": "item-4534",
+    "title": "Environmental Specialist Senior - Public Water — Virginia Department of Health, Culpeper, VA",
+    "org": "Virginia Department of Health · Culpeper, VA",
+    "location": "Culpeper, VA",
+    "deadline": "January 11, 2027",
+    "deadline_date": "2027-01-11",
+    "badge": "Reach",
+    "url": "https://www.jobs.virginia.gov/jobs/environmental-specialist-senior-public-water-culpeper-virginia-united-states-727482a1-d7aa-4f74-b38f-a024917bb013",
+    "metaLine": "Culpeper, VA · career · $53,200.00 - $63,085.00 · by Jan 11",
+    "body": "Drinking water regulatory position in the Office of Drinking Water requiring working knowledge of biology, microbiology, chemistry and math. Duties involve technical analysis, compliance recommendations and report writing. Published pay: $53,200.00 - $63,085.00. Apply by January 11, 2027.",
+    "desc": "A water quality regulatory role her environmental science degree supports.",
+    "pills": [
+      "VA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$53,200.00 - $63,085.00",
+    "url_label": "Environmental Specialist Senior - Public Water — Virginia Department of Health, Culpeper, VA",
+    "links": [
+      {
+        "href": "https://www.jobs.virginia.gov/jobs/environmental-specialist-senior-public-water-culpeper-virginia-united-states-727482a1-d7aa-4f74-b38f-a024917bb013",
+        "label": "🔗 Environmental Specialist Senior - Public Water — Virginia Department of Health, Culpeper, VA"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Southeast & Appalachia",
+    "id": "item-4535",
+    "title": "Environmental Health Specialist I/II — Virginia Department of Health - Piedmont Health District, Buckingham, VA",
+    "org": "Virginia Department of Health - Piedmont Health District · Buckingham, VA",
+    "location": "Buckingham, VA",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://www.jobs.virginia.gov/jobs/environmental-health-specialist-i-ii-buckingham-virginia-united-states",
+    "metaLine": "Buckingham, VA · career · $45,739 - $68,521 · rolling",
+    "body": "Environmental health inspections and permitting in the Piedmont Health District. EHS I requires no specific degree in the listed minimum qualifications; posting does not show a firm closing date on the listing card. Published pay: $45,739 - $68,521. Deadline: Rolling / open until filled.",
+    "desc": "Entry-level field regulatory experience within driving distance of Richmond.",
+    "pills": [
+      "VA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$45,739 - $68,521",
+    "url_label": "Environmental Health Specialist I/II — Virginia Department of Health - Piedmont Health District, Buckingham, VA",
+    "links": [
+      {
+        "href": "https://www.jobs.virginia.gov/jobs/environmental-health-specialist-i-ii-buckingham-virginia-united-states",
+        "label": "🔗 Environmental Health Specialist I/II — Virginia Department of Health - Piedmont Health District, Buckingham, VA"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southeast & Appalachia",
+    "id": "item-4536",
+    "title": "Associate Extension Agent, Agriculture & Natural Resources — Virginia Cooperative Extension (Virginia Tech), King George, VA",
+    "org": "Virginia Cooperative Extension (Virginia Tech) · King George, VA",
+    "location": "King George, VA",
+    "deadline": "January 15, 2027",
+    "deadline_date": "2027-01-15",
+    "badge": "Strong fit",
+    "url": "https://www.jobs.virginia.gov/jobs/associate-extension-agent-agriculture-natural-resources-king-george-caroline-counties-king-george-virginia-united-states",
+    "metaLine": "King George, VA · career · $50,000 - $65,000 · by Jan 15",
+    "body": "Delivers research-based agriculture and natural resources education in King George and Caroline counties. Requires a bachelor's degree in a relevant discipline, with a master's required by the sixth year of employment. Published pay: $50,000 - $65,000. Apply by January 15, 2027.",
+    "desc": "BS-entry natural resources role between Richmond and Fredericksburg that also leads toward a required master's.",
+    "pills": [
+      "VA",
+      "career"
+    ],
+    "employer_type": "university",
+    "pay": "$50,000 - $65,000",
+    "url_label": "Associate Extension Agent, Agriculture & Natural Resources — Virginia Cooperative Extension (Virginia Tech), King George, VA",
+    "links": [
+      {
+        "href": "https://www.jobs.virginia.gov/jobs/associate-extension-agent-agriculture-natural-resources-king-george-caroline-counties-king-george-virginia-united-states",
+        "label": "🔗 Associate Extension Agent, Agriculture & Natural Resources — Virginia Cooperative Extension (Virginia Tech), King George, VA"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southeast & Appalachia",
+    "id": "item-4537",
+    "title": "Biologist 1-3 / Diversity Program (longleaf monitoring) — Louisiana Department of Wildlife and Fisheries, Lafayette, LA",
+    "org": "Louisiana Department of Wildlife and Fisheries · Lafayette, LA",
+    "location": "Lafayette, LA",
+    "deadline": "January 4, 2027",
+    "deadline_date": "2027-01-04",
+    "badge": "Top recommendation",
+    "url": "https://www.governmentjobs.com/careers/louisiana/jobs/5588242",
+    "metaLine": "Lafayette, LA · career · $3,181.00 - $5,724.00 monthly · by Jan 4",
+    "body": "Supports Wildlife Diversity staff on the Kisatchie National Forest longleaf pine flatwoods savanna monitoring and restoration project. Requires a bachelor's degree in biology, environmental science, wildlife, forestry, natural resources or similar. Published pay: $3,181.00 - $5,724.00 monthly. Apply by January 4, 2027.",
+    "desc": "BS-entry ecological restoration monitoring that matches her degree exactly.",
+    "pills": [
+      "LA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$3,181.00 - $5,724.00 monthly",
+    "url_label": "Biologist 1-3 / Diversity Program (longleaf monitoring) — Louisiana Department of Wildlife and Fisheries, Lafayette, LA",
+    "links": [
+      {
+        "href": "https://www.governmentjobs.com/careers/louisiana/jobs/5588242",
+        "label": "🔗 Biologist 1-3 / Diversity Program (longleaf monitoring) — Louisiana Department of Wildlife and Fisheries, Lafayette, LA"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southeast & Appalachia",
+    "id": "item-4539",
+    "title": "Environmental Project Specialist 1/2/3 — Louisiana Department of Environmental Quality, Baton Rouge, LA",
+    "org": "Louisiana Department of Environmental Quality · Baton Rouge, LA",
+    "location": "Baton Rouge, LA",
+    "deadline": "January 6, 2027",
+    "deadline_date": "2027-01-06",
+    "badge": "Good fit",
+    "url": "https://www.governmentjobs.com/careers/louisiana/jobs/5588402",
+    "metaLine": "Baton Rouge, LA · career · $2,597.00 - $4,671.00 monthly · by Jan 6",
+    "body": "Permit support and laboratory accreditation division position at LDEQ. A bachelor's degree meets the minimum qualifications. Published pay: $2,597.00 - $4,671.00 monthly. Apply by January 6, 2027.",
+    "desc": "Straightforward entry into a state environmental agency.",
+    "pills": [
+      "LA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$2,597.00 - $4,671.00 monthly",
+    "url_label": "Environmental Project Specialist 1/2/3 — Louisiana Department of Environmental Quality, Baton Rouge, LA",
+    "links": [
+      {
+        "href": "https://www.governmentjobs.com/careers/louisiana/jobs/5588402",
+        "label": "🔗 Environmental Project Specialist 1/2/3 — Louisiana Department of Environmental Quality, Baton Rouge, LA"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southeast & Appalachia",
+    "id": "item-4540",
+    "title": "Conservation Enforcement Specialist 1-3 — Louisiana Department of Conservation and Energy, Lafayette, LA",
+    "org": "Louisiana Department of Conservation and Energy · Lafayette, LA",
+    "location": "Lafayette, LA",
+    "deadline": "January 9, 2027",
+    "deadline_date": "2027-01-09",
+    "badge": "Good fit",
+    "url": "https://www.governmentjobs.com/careers/louisiana/jobs/5568057",
+    "metaLine": "Lafayette, LA · career · $2,779.00 - $4,999.00 monthly · by Jan 9",
+    "body": "Office of Enforcement inspections position covering pipeline and related oversight. A bachelor's degree in environmental, biological or physical science meets the minimum qualifications. Published pay: $2,779.00 - $4,999.00 monthly. Apply by January 9, 2027.",
+    "desc": "Field inspection role her degree qualifies for, though focused on oil and gas infrastructure.",
+    "pills": [
+      "LA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$2,779.00 - $4,999.00 monthly",
+    "url_label": "Conservation Enforcement Specialist 1-3 — Louisiana Department of Conservation and Energy, Lafayette, LA",
+    "links": [
+      {
+        "href": "https://www.governmentjobs.com/careers/louisiana/jobs/5568057",
+        "label": "🔗 Conservation Enforcement Specialist 1-3 — Louisiana Department of Conservation and Energy, Lafayette, LA"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southeast & Appalachia",
+    "id": "item-4542",
+    "title": "Environmental Specialist III — Florida Department of Environmental Protection, Fort Myers, FL",
+    "org": "Florida Department of Environmental Protection · Fort Myers, FL",
+    "location": "Fort Myers, FL",
+    "deadline": "January 3, 2027",
+    "deadline_date": "2027-01-03",
+    "badge": "Strong fit",
+    "url": "https://jobs.myflorida.com/job/FORT-MYERS-ENVIRONMENTAL-SPECIALIST-III-37010973-FL-33902/1458885900/",
+    "metaLine": "Fort Myers, FL · career · $4,727.70 Mo. / $56,732.40 Yr. · by Jan 3",
+    "body": "DEP South District environmental specialist position. Requires four years of related experience, but a natural or physical science degree may substitute year for year. Published pay: $4,727.70 Mo. / $56,732.40 Yr. Apply by January 3, 2027.",
+    "desc": "Her BS meets the minimum for a regulatory science role.",
+    "pills": [
+      "FL",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$4,727.70 Mo. / $56,732.40 Yr.",
+    "url_label": "Environmental Specialist III — Florida Department of Environmental Protection, Fort Myers, FL",
+    "links": [
+      {
+        "href": "https://jobs.myflorida.com/job/FORT-MYERS-ENVIRONMENTAL-SPECIALIST-III-37010973-FL-33902/1458885900/",
+        "label": "🔗 Environmental Specialist III — Florida Department of Environmental Protection, Fort Myers, FL"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southeast & Appalachia",
+    "id": "item-4543",
+    "title": "Environmental Specialist II (environmental health) — Florida Department of Health - Wakulla County, Crawfordville, FL",
+    "org": "Florida Department of Health - Wakulla County · Crawfordville, FL",
+    "location": "Crawfordville, FL",
+    "deadline": "January 8, 2027",
+    "deadline_date": "2027-01-08",
+    "badge": "Strong fit",
+    "url": "https://jobs.myflorida.com/job/CRAWFORDVILLE-ENVIRONMENTAL-SPECIALIST-II-64080173-FL-32327/1458858100/",
+    "metaLine": "Crawfordville, FL · career · $42,561.48 - $46,000 annually · by Jan 8",
+    "body": "Environmental public health inspections including healthy beaches water monitoring, well water and onsite sewage systems with soil profiles. Requires a Florida driver license. Published pay: $42,561.48 - $46,000 annually. Apply by January 8, 2027.",
+    "desc": "Includes water quality sampling and soils field work.",
+    "pills": [
+      "FL",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$42,561.48 - $46,000 annually",
+    "url_label": "Environmental Specialist II (environmental health) — Florida Department of Health - Wakulla County, Crawfordville, FL",
+    "links": [
+      {
+        "href": "https://jobs.myflorida.com/job/CRAWFORDVILLE-ENVIRONMENTAL-SPECIALIST-II-64080173-FL-32327/1458858100/",
+        "label": "🔗 Environmental Specialist II (environmental health) — Florida Department of Health - Wakulla County, Crawfordville, FL"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southeast & Appalachia",
+    "id": "item-4544",
+    "title": "Regional Trails Specialist (DPR65044333) — North Carolina Division of Parks and Recreation, Raleigh, NC",
+    "org": "North Carolina Division of Parks and Recreation · Raleigh, NC",
+    "location": "Raleigh, NC",
+    "deadline": "January 8, 2027",
+    "deadline_date": "2027-01-08",
+    "badge": "Good fit",
+    "url": "https://nc.wd108.myworkdayjobs.com/en-US/NC_Careers/job/Wake-County-NC/Regional-Trails-Specialist---DPR65044333_JR-131098",
+    "metaLine": "Raleigh, NC · career · $47,703.00 - $70,000.00 · by Jan 8",
+    "body": "State Parks trails program specialist. Requires a bachelor's degree in natural resource management, planning, recreation or related field and two years of related experience, or an equivalent combination. Closes the night before the listed Jan 9 end date. Published pay: $47,703.00 - $70,000.00. Apply by January 8, 2027.",
+    "desc": "Natural resource planning with GIS relevance, a modest stretch on experience.",
+    "pills": [
+      "NC",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$47,703.00 - $70,000.00",
+    "url_label": "Regional Trails Specialist (DPR65044333) — North Carolina Division of Parks and Recreation, Raleigh, NC",
+    "links": [
+      {
+        "href": "https://nc.wd108.myworkdayjobs.com/en-US/NC_Careers/job/Wake-County-NC/Regional-Trails-Specialist---DPR65044333_JR-131098",
+        "label": "🔗 Regional Trails Specialist (DPR65044333) — North Carolina Division of Parks and Recreation, Raleigh, NC"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southeast & Appalachia",
+    "id": "item-4545",
+    "title": "Environmental Protection Specialist (GS-9) — Navy Installations Command, Millington, TN",
+    "org": "Navy Installations Command · Millington, TN",
+    "location": "Millington, TN",
+    "deadline": "January 21, 2027",
+    "deadline_date": "2027-01-21",
+    "badge": "Reach",
+    "url": "https://www.usajobs.gov/job/897502000",
+    "metaLine": "Millington, TN · career · $61,722-$80,243 per year · by Jan 21",
+    "body": "Federal environmental protection specialist position open to the public at GS-9. Published pay: $61,722-$80,243 per year. Apply by January 21, 2027.",
+    "desc": "Federal environmental compliance role; GS-9 needs a master's or one year of specialised experience.",
+    "pills": [
+      "TN",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$61,722-$80,243 per year",
+    "url_label": "Environmental Protection Specialist (GS-9) — Navy Installations Command, Millington, TN",
+    "links": [
+      {
+        "href": "https://www.usajobs.gov/job/897502000",
+        "label": "🔗 Environmental Protection Specialist (GS-9) — Navy Installations Command, Millington, TN"
+      }
+    ]
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Northeast",
+    "id": "item-4546",
+    "title": "Visitor Use Management Assistant (12 Weeks) - AmeriCorps — National Park Service / Scientists in Parks (Conservation Legacy, Stewards Individual Placements), Springfield, MA",
+    "org": "National Park Service / Scientists in Parks (Conservation Legacy, Stewards Individual Placements) · Springfield, MA",
+    "location": "Springfield, MA",
+    "deadline": "January 17, 2027",
+    "deadline_date": "2027-01-17",
+    "badge": "Good fit",
+    "url": "https://conservation-legacy.breezy.hr/p/e35fff2721a0-visitor-use-management-assistant-12-weeks-americorps",
+    "metaLine": "Springfield, MA · service · Living Allowance: $775 per week, · by Jan 17",
+    "body": "Outreach, iNaturalist citizen-science and visual resource inventory support with the Appalachian Mountain Club at New England National Scenic Trail. No housing is described in the posting. The posting shows no upper age limit; applications close Jan 17, 2027 or after 60 complete applications. Published pay: Living Allowance: $775 per week, fixed rate (pre-tax); Relocation Allowance: $450.00. Start: 2027-05-03. Apply by January 17, 2027.",
+    "desc": "Citizen-science and resource-documentation work suits her field-survey background, though much of the role is outreach and social media.",
+    "pills": [
+      "MA",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "Living Allowance: $775 per week, fixed rate (pre-tax); Relocation Allowance: $450.00",
+    "start": "2027-05-03",
+    "url_label": "Visitor Use Management Assistant (12 Weeks) - AmeriCorps — National Park Service / Scientists in Parks (Conservation Legacy, Stewards Individual Placements), Springfield, MA",
+    "links": [
+      {
+        "href": "https://conservation-legacy.breezy.hr/p/e35fff2721a0-visitor-use-management-assistant-12-weeks-americorps",
+        "label": "🔗 Visitor Use Management Assistant (12 Weeks) - AmeriCorps — National Park Service / Scientists in Parks (Conservation Legacy, Stewards Individual Placements), Springfield, MA"
+      }
+    ]
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Mountain West",
+    "id": "item-4547",
+    "title": "Visitor Use Management Assistant (52 Weeks) - AmeriCorps — National Park Service / Scientists in Parks (Conservation Legacy, Stewards Individual Placements), Fort Collins, CO",
+    "org": "National Park Service / Scientists in Parks (Conservation Legacy, Stewards Individual Placements) · Fort Collins, CO",
+    "location": "Fort Collins, CO",
+    "deadline": "January 17, 2027",
+    "deadline_date": "2027-01-17",
+    "badge": "Good fit",
+    "url": "https://conservation-legacy.breezy.hr/p/d9cba7b1540f-visitor-use-management-assistant-52-weeks-americorps",
+    "metaLine": "Fort Collins, CO · service · Living Allowance: $775 per week, · by Jan 17",
+    "body": "Social science research translating visitation data sets into planning guidance at the NPS office in Fort Collins. No housing is described in the posting. The posting shows no upper age limit; applications close Jan 17, 2027 or after 60 complete applications. Published pay: Living Allowance: $775 per week, fixed rate (pre-tax); Relocation Allowance: $450.00. Start: 2027-05-10. Apply by January 17, 2027.",
+    "desc": "A year of NPS data-analysis experience that builds on her analytical skills.",
+    "pills": [
+      "CO",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "Living Allowance: $775 per week, fixed rate (pre-tax); Relocation Allowance: $450.00",
+    "start": "2027-05-10",
+    "url_label": "Visitor Use Management Assistant (52 Weeks) - AmeriCorps — National Park Service / Scientists in Parks (Conservation Legacy, Stewards Individual Placements), Fort Collins, CO",
+    "links": [
+      {
+        "href": "https://conservation-legacy.breezy.hr/p/d9cba7b1540f-visitor-use-management-assistant-52-weeks-americorps",
+        "label": "🔗 Visitor Use Management Assistant (52 Weeks) - AmeriCorps — National Park Service / Scientists in Parks (Conservation Legacy, Stewards Individual Placements), Fort Collins, CO"
+      }
+    ]
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Mountain West",
+    "id": "item-4548",
+    "title": "Visitor Use Management Assistant (52 Weeks) - AmeriCorps — National Park Service / Scientists in Parks (Conservation Legacy, Stewards Individual Placements), Springdale, UT",
+    "org": "National Park Service / Scientists in Parks (Conservation Legacy, Stewards Individual Placements) · Springdale, UT",
+    "location": "Springdale, UT",
+    "deadline": "January 17, 2027",
+    "deadline_date": "2027-01-17",
+    "badge": "Good fit",
+    "url": "https://conservation-legacy.breezy.hr/p/e42621a040dd-visitor-use-management-assistant-52-weeks-americorps",
+    "metaLine": "Springdale, UT · service · Living Allowance: $775 per week, · by Jan 17",
+    "body": "Monitoring and managing visitor-caused resource impacts such as social trails and soil erosion at Zion National Park. Shared park housing with a private room is likely if available. The posting shows no upper age limit; applications close Jan 17, 2027 or after 60 complete applications. Published pay: Living Allowance: $775 per week, fixed rate (pre-tax); Relocation Allowance: $450.00. Start: 2027-05-03. Apply by January 17, 2027.",
+    "desc": "Resource-impact monitoring and a year in a federal park support her USFWS/USDA goals.",
+    "pills": [
+      "UT",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "Living Allowance: $775 per week, fixed rate (pre-tax); Relocation Allowance: $450.00",
+    "start": "2027-05-03",
+    "url_label": "Visitor Use Management Assistant (52 Weeks) - AmeriCorps — National Park Service / Scientists in Parks (Conservation Legacy, Stewards Individual Placements), Springdale, UT",
+    "links": [
+      {
+        "href": "https://conservation-legacy.breezy.hr/p/e42621a040dd-visitor-use-management-assistant-52-weeks-americorps",
+        "label": "🔗 Visitor Use Management Assistant (52 Weeks) - AmeriCorps — National Park Service / Scientists in Parks (Conservation Legacy, Stewards Individual Placements), Springdale, UT"
+      }
+    ]
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "West Coast / Pacific",
+    "id": "item-4549",
+    "title": "Night Skies Assistant (12 Weeks) - AmeriCorps — National Park Service / Scientists in Parks (Conservation Legacy, Stewards Individual Placements), Death Valley, CA",
+    "org": "National Park Service / Scientists in Parks (Conservation Legacy, Stewards Individual Placements) · Death Valley, CA",
+    "location": "Death Valley, CA",
+    "deadline": "January 17, 2027",
+    "deadline_date": "2027-01-17",
+    "badge": "Good fit",
+    "url": "https://conservation-legacy.breezy.hr/p/0d0ad0d09bd3-night-skies-assistant-12-weeks-americorps",
+    "metaLine": "Death Valley, CA · service · Living Allowance: $675 per week, · by Jan 17",
+    "body": "Develops research-based night-sky programs that support natural resource protection goals at Death Valley National Park. Shared dormitory housing with a private bedroom is provided. The posting shows no upper age limit; applications close Jan 17, 2027 or after 60 complete applications. Published pay: Living Allowance: $675 per week, fixed rate (pre-tax); Relocation Allowance: $450.00. Start: 2027-05-16. Apply by January 17, 2027.",
+    "desc": "A natural-resource service placement with NPS, mainly interpretive.",
+    "pills": [
+      "CA",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "Living Allowance: $675 per week, fixed rate (pre-tax); Relocation Allowance: $450.00",
+    "start": "2027-05-16",
+    "url_label": "Night Skies Assistant (12 Weeks) - AmeriCorps — National Park Service / Scientists in Parks (Conservation Legacy, Stewards Individual Placements), Death Valley, CA",
+    "links": [
+      {
+        "href": "https://conservation-legacy.breezy.hr/p/0d0ad0d09bd3-night-skies-assistant-12-weeks-americorps",
+        "label": "🔗 Night Skies Assistant (12 Weeks) - AmeriCorps — National Park Service / Scientists in Parks (Conservation Legacy, Stewards Individual Placements), Death Valley, CA"
+      }
+    ]
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "West Coast / Pacific",
+    "id": "item-4550",
+    "title": "Night Skies Assistant (12 Weeks) - AmeriCorps — National Park Service / Scientists in Parks (Conservation Legacy, Stewards Individual Placements), Twentynine Palms, CA",
+    "org": "National Park Service / Scientists in Parks (Conservation Legacy, Stewards Individual Placements) · Twentynine Palms, CA",
+    "location": "Twentynine Palms, CA",
+    "deadline": "January 17, 2027",
+    "deadline_date": "2027-01-17",
+    "badge": "Good fit",
+    "url": "https://conservation-legacy.breezy.hr/p/6eca730c24c4-night-skies-assistant-12-weeks-americorps",
+    "metaLine": "Twentynine Palms, CA · service · Living Allowance: $675 per week, · by Jan 17",
+    "body": "Night-sky programs plus support for physical science technicians collecting night-sky quality data at Joshua Tree National Park. Dorm-style housing is provided. The posting shows no upper age limit; applications close Jan 17, 2027 or after 60 complete applications. Published pay: Living Allowance: $675 per week, fixed rate (pre-tax); Relocation Allowance: $450.00. Start: 2027-09-13. Apply by January 17, 2027.",
+    "desc": "Includes light-pollution data collection alongside public programs.",
+    "pills": [
+      "CA",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "Living Allowance: $675 per week, fixed rate (pre-tax); Relocation Allowance: $450.00",
+    "start": "2027-09-13",
+    "url_label": "Night Skies Assistant (12 Weeks) - AmeriCorps — National Park Service / Scientists in Parks (Conservation Legacy, Stewards Individual Placements), Twentynine Palms, CA",
+    "links": [
+      {
+        "href": "https://conservation-legacy.breezy.hr/p/6eca730c24c4-night-skies-assistant-12-weeks-americorps",
+        "label": "🔗 Night Skies Assistant (12 Weeks) - AmeriCorps — National Park Service / Scientists in Parks (Conservation Legacy, Stewards Individual Placements), Twentynine Palms, CA"
+      }
+    ]
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southeast & Appalachia",
+    "id": "item-4551",
+    "title": "Night Skies Assistant (12 Weeks) - AmeriCorps — National Park Service / Scientists in Parks (Conservation Legacy, Stewards Individual Placements), Hopkins, SC",
+    "org": "National Park Service / Scientists in Parks (Conservation Legacy, Stewards Individual Placements) · Hopkins, SC",
+    "location": "Hopkins, SC",
+    "deadline": "January 17, 2027",
+    "deadline_date": "2027-01-17",
+    "badge": "Good fit",
+    "url": "https://conservation-legacy.breezy.hr/p/3e2894cf305b-night-skies-assistant-12-weeks-americorps",
+    "metaLine": "Hopkins, SC · service · Living Allowance: $675 per week, · by Jan 17",
+    "body": "Conservation, management, research and interpretation of the night sky at Congaree National Park. Housing is not described in the posting. The posting shows no upper age limit; applications close Jan 17, 2027 or after 60 complete applications. Published pay: Living Allowance: $675 per week, fixed rate (pre-tax); Relocation Allowance: $450.00. Start: 2027-05-02. Apply by January 17, 2027.",
+    "desc": "An NPS placement in a Southeast floodplain wetland park.",
+    "pills": [
+      "SC",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "Living Allowance: $675 per week, fixed rate (pre-tax); Relocation Allowance: $450.00",
+    "start": "2027-05-02",
+    "url_label": "Night Skies Assistant (12 Weeks) - AmeriCorps — National Park Service / Scientists in Parks (Conservation Legacy, Stewards Individual Placements), Hopkins, SC",
+    "links": [
+      {
+        "href": "https://conservation-legacy.breezy.hr/p/3e2894cf305b-night-skies-assistant-12-weeks-americorps",
+        "label": "🔗 Night Skies Assistant (12 Weeks) - AmeriCorps — National Park Service / Scientists in Parks (Conservation Legacy, Stewards Individual Placements), Hopkins, SC"
+      }
+    ]
+  },
+  {
+    "type": "Internship",
+    "cat": "Internships",
+    "src": "erin_internships.html",
+    "src_label": "Internships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Ontario",
+    "id": "item-4553",
+    "title": "Aquatic Monitoring Assistant (seasonal, 4 positions) — Central Lake Ontario Conservation Authority, Oshawa, Ontario",
+    "org": "Central Lake Ontario Conservation Authority · Oshawa, Ontario",
+    "location": "Oshawa, Ontario",
+    "deadline": "February 5, 2027",
+    "deadline_date": "2027-02-05",
+    "badge": "Strong fit",
+    "url": "https://www.goodwork.ca/jobs/aquatic-monitoring-assistant-4-positions-jobs-77101",
+    "metaLine": "🇨🇦 Oshawa, Ontario · internship · CAD $19.40 per hour · by Feb 5",
+    "body": "Stream and coastal wetland monitoring (benthos, fish, electrofishing, turtle surveys) and stream restoration, about 75% field work. Asks for university or college experience in biology or natural resources and an Ontario driver licence. It is listed under student and summer jobs without stating an enrolment requirement, so confirm; a US citizen would also need separate work authorization. Published pay: CAD $19.40 per hour. Start: Summer 2027. Apply by February 5, 2027.",
+    "desc": "Water quality and wetland field methods line up closely with her training.",
+    "pills": [
+      "Ontario",
+      "internship"
+    ],
+    "employer_type": "government",
+    "pay": "CAD $19.40 per hour",
+    "start": "Summer 2027",
+    "country": "CA",
+    "url_label": "Aquatic Monitoring Assistant (seasonal, 4 positions) — Central Lake Ontario Conservation Authority, Oshawa, Ontario",
+    "links": [
+      {
+        "href": "https://www.goodwork.ca/jobs/aquatic-monitoring-assistant-4-positions-jobs-77101",
+        "label": "🔗 Aquatic Monitoring Assistant (seasonal, 4 positions) — Central Lake Ontario Conservation Authority, Oshawa, Ontario"
+      }
+    ]
+  },
+  {
+    "type": "Internship",
+    "cat": "Internships",
+    "src": "erin_internships.html",
+    "src_label": "Internships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Midwest & Great Plains",
+    "id": "item-4555",
+    "title": "Endangered Butterfly Research Technicians (up to 4) — Michigan State University, Haddad Lab, Grand Rapids, MI",
+    "org": "Michigan State University, Haddad Lab · Grand Rapids, MI",
+    "location": "Grand Rapids, MI",
+    "deadline": "February 28, 2027",
+    "deadline_date": "2027-02-28",
+    "badge": "Strong fit",
+    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=121277",
+    "metaLine": "Grand Rapids, MI · internship · Commensurate / Negotiable · by Feb 28",
+    "body": "Summer technicians rearing and monitoring Poweshiek Skipperling, Mitchell's Satyr and Karner Blue butterflies with John Ball Zoo, including some field monitoring and releases. No prior experience required. Housing not mentioned. Published pay: Commensurate / Negotiable. Start: Mid-May 2027. Apply by February 28, 2027.",
+    "desc": "Endangered species recovery experience, including wetland (fen) species.",
+    "pills": [
+      "MI",
+      "internship"
+    ],
+    "employer_type": "university",
+    "pay": "Commensurate / Negotiable",
+    "start": "Mid-May 2027",
+    "url_label": "Endangered Butterfly Research Technicians (up to 4) — Michigan State University, Haddad Lab, Grand Rapids, MI",
+    "links": [
+      {
+        "href": "https://jobs.rwfm.tamu.edu/view-job/?id=121277",
+        "label": "🔗 Endangered Butterfly Research Technicians (up to 4) — Michigan State University, Haddad Lab, Grand Rapids, MI"
+      }
+    ]
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Midwest & Great Plains",
+    "id": "item-4556",
+    "title": "Youth Education Specialist (AmeriCorps), Iowa — Conservation Corps Minnesota & Iowa, Iowa (statewide), IA",
+    "org": "Conservation Corps Minnesota & Iowa · Iowa (statewide), IA",
+    "location": "Iowa (statewide), IA",
+    "deadline": "December 31, 2026",
+    "deadline_date": "2026-12-31",
+    "badge": "Good fit",
+    "url": "https://www.paycomonline.net/v4/ats/web.php/portal/679BBC2A4E83D729D53DBF5A11F9B126/jobs/86730",
+    "metaLine": "Iowa (statewide), IA · service · by Dec 31",
+    "body": "AmeriCorps role leading youth in outdoor skills and environmental career exploration. Age range 18-30 (18-35 for veterans), so she is eligible at 29. Confirm living allowance and housing in the posting. Pay/stipend not published on the posting. Start: January 19, 2027. Apply by December 31, 2026.",
+    "desc": "Fits her AmeriCorps background; deadline is in two days.",
+    "pills": [
+      "IA",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "start": "January 19, 2027",
+    "url_label": "Youth Education Specialist (AmeriCorps), Iowa — Conservation Corps Minnesota & Iowa, Iowa (statewide), IA",
+    "links": [
+      {
+        "href": "https://www.paycomonline.net/v4/ats/web.php/portal/679BBC2A4E83D729D53DBF5A11F9B126/jobs/86730",
+        "label": "🔗 Youth Education Specialist (AmeriCorps), Iowa — Conservation Corps Minnesota & Iowa, Iowa (statewide), IA"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Midwest & Great Plains",
+    "id": "item-4557",
+    "title": "Environmental Project Manager — Iowa Department of Natural Resources, Des Moines, IA",
+    "org": "Iowa Department of Natural Resources · Des Moines, IA",
+    "location": "Des Moines, IA",
+    "deadline": "January 7, 2027",
+    "deadline_date": "2027-01-07",
+    "badge": "Strong fit",
+    "url": "https://www.governmentjobs.com/careers/iowa/jobs/5582349/environmental-project-manager",
+    "metaLine": "Des Moines, IA · career · $54,350 - $81,973 per year · by Jan 7",
+    "body": "Project management and regulatory review helping communities meet drinking water and water quality standards. Requires a bachelor's degree in a natural science (or equivalent experience). No housing. Published pay: $54,350 - $81,973 per year. Apply by January 7, 2027.",
+    "desc": "A BS-qualifying water-quality career job.",
+    "pills": [
+      "IA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$54,350 - $81,973 per year",
+    "url_label": "Environmental Project Manager — Iowa Department of Natural Resources, Des Moines, IA",
+    "links": [
+      {
+        "href": "https://www.governmentjobs.com/careers/iowa/jobs/5582349/environmental-project-manager",
+        "label": "🔗 Environmental Project Manager — Iowa Department of Natural Resources, Des Moines, IA"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Midwest & Great Plains",
+    "id": "item-4558",
+    "title": "Wildlife Technician 1 (3 openings) — Iowa Department of Natural Resources, Keosauqua / Monroe / Spirit Lake, IA",
+    "org": "Iowa Department of Natural Resources · Keosauqua / Monroe / Spirit Lake, IA",
+    "location": "Keosauqua / Monroe / Spirit Lake, IA",
+    "deadline": "January 5, 2027",
+    "deadline_date": "2027-01-05",
+    "badge": "Strong fit",
+    "url": "https://www.governmentjobs.com/careers/iowa/jobs/5588294/wildlife-technician-1",
+    "metaLine": "Keosauqua / Monroe / Spirit Lake, IA · career · $41,933 - $61,381 per year · by Jan 5",
+    "body": "Habitat management on wildlife areas including prairie and wetland restoration and water level management. Requires two years of education and/or experience plus 12 semester hours or 6 months in wildlife biology (check her coursework). No housing mentioned. Published pay: $41,933 - $61,381 per year. Apply by January 5, 2027.",
+    "desc": "Wetland restoration work with a permanent state agency.",
+    "pills": [
+      "IA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$41,933 - $61,381 per year",
+    "url_label": "Wildlife Technician 1 (3 openings) — Iowa Department of Natural Resources, Keosauqua / Monroe / Spirit Lake, IA",
+    "links": [
+      {
+        "href": "https://www.governmentjobs.com/careers/iowa/jobs/5588294/wildlife-technician-1",
+        "label": "🔗 Wildlife Technician 1 (3 openings) — Iowa Department of Natural Resources, Keosauqua / Monroe / Spirit Lake, IA"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Midwest & Great Plains",
+    "id": "item-4559",
+    "title": "Wildlife Technician 2 — Iowa Department of Natural Resources, Chelsea, IA",
+    "org": "Iowa Department of Natural Resources · Chelsea, IA",
+    "location": "Chelsea, IA",
+    "deadline": "January 5, 2027",
+    "deadline_date": "2027-01-05",
+    "badge": "Strong fit",
+    "url": "https://www.governmentjobs.com/careers/iowa/jobs/5588422/wildlife-technician-2",
+    "metaLine": "Chelsea, IA · career · $47,715 - $70,720 per year · by Jan 5",
+    "body": "Habitat project administration and management at the Iowa River Wildlife Unit (Otter Creek). Requires three years of education and/or experience (a BS can count) plus 12 semester hours or 6 months in wildlife biology. No housing mentioned. Published pay: $47,715 - $70,720 per year. Apply by January 5, 2027.",
+    "desc": "Higher-grade habitat job she may qualify for on education.",
+    "pills": [
+      "IA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$47,715 - $70,720 per year",
+    "url_label": "Wildlife Technician 2 — Iowa Department of Natural Resources, Chelsea, IA",
+    "links": [
+      {
+        "href": "https://www.governmentjobs.com/careers/iowa/jobs/5588422/wildlife-technician-2",
+        "label": "🔗 Wildlife Technician 2 — Iowa Department of Natural Resources, Chelsea, IA"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Midwest & Great Plains",
+    "id": "item-4560",
+    "title": "Assistant Naturalist (Seasonal) — Polk County Conservation, Granger, IA",
+    "org": "Polk County Conservation · Granger, IA",
+    "location": "Granger, IA",
+    "deadline": "February 14, 2027",
+    "deadline_date": "2027-02-14",
+    "badge": "Good fit",
+    "url": "https://www.mycountyparks.com/Jobs/BCF980B5-F92D-48E2-A515-60193CFE139D/Assistant-Naturalist-Seasonal",
+    "metaLine": "Granger, IA · career · $17.00 - $18.00 per hour · by Feb 14",
+    "body": "Environmental education and interpretation programming. Posting calls for a bachelor's degree in environmental education, ecology or a related science. Housing not mentioned. Published pay: $17.00 - $18.00 per hour. Apply by February 14, 2027.",
+    "desc": "Degree-level county conservation seasonal.",
+    "pills": [
+      "IA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$17.00 - $18.00 per hour",
+    "url_label": "Assistant Naturalist (Seasonal) — Polk County Conservation, Granger, IA",
+    "links": [
+      {
+        "href": "https://www.mycountyparks.com/Jobs/BCF980B5-F92D-48E2-A515-60193CFE139D/Assistant-Naturalist-Seasonal",
+        "label": "🔗 Assistant Naturalist (Seasonal) — Polk County Conservation, Granger, IA"
+      }
+    ]
+  },
+  {
+    "type": "Internship",
+    "cat": "Internships",
+    "src": "erin_internships.html",
+    "src_label": "Internships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Midwest & Great Plains",
+    "id": "item-4561",
+    "title": "Naturalist Intern — Lyon County Conservation Board, Inwood, IA",
+    "org": "Lyon County Conservation Board · Inwood, IA",
+    "location": "Inwood, IA",
+    "deadline": "March 1, 2027",
+    "deadline_date": "2027-03-01",
+    "badge": "Good fit",
+    "url": "https://www.mycountyparks.com/Jobs/B770C8DC-A5FE-4D7D-8E96-A77F8D4E67B7/Naturalist-Intern",
+    "metaLine": "Inwood, IA · internship · $14 per hour · by Mar 1",
+    "body": "Summer naturalist internship with the county conservation board. No enrolment requirement seen in the excerpted qualifications; check posting. Housing not mentioned. Published pay: $14 per hour. Apply by March 1, 2027.",
+    "desc": "Entry conservation education experience.",
+    "pills": [
+      "IA",
+      "internship"
+    ],
+    "employer_type": "government",
+    "pay": "$14 per hour",
+    "url_label": "Naturalist Intern — Lyon County Conservation Board, Inwood, IA",
+    "links": [
+      {
+        "href": "https://www.mycountyparks.com/Jobs/B770C8DC-A5FE-4D7D-8E96-A77F8D4E67B7/Naturalist-Intern",
+        "label": "🔗 Naturalist Intern — Lyon County Conservation Board, Inwood, IA"
+      }
+    ]
+  },
+  {
+    "type": "Internship",
+    "cat": "Internships",
+    "src": "erin_internships.html",
+    "src_label": "Internships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Midwest & Great Plains",
+    "id": "item-4562",
+    "title": "Summer Internships — Winneshiek County Conservation, Fort Atkinson, IA",
+    "org": "Winneshiek County Conservation · Fort Atkinson, IA",
+    "location": "Fort Atkinson, IA",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://www.mycountyparks.com/Jobs/5A1BED27-32D4-4634-A649-ED205D80554B/Summer-Internships",
+    "metaLine": "Fort Atkinson, IA · internship · $15.00 per hour · rolling",
+    "body": "12-14 week natural resource management and naturalist internships in the Driftless Region; applicants enrolled in or holding a relevant degree preferred. Open until filled. Housing not confirmed. Published pay: $15.00 per hour. Start: April/May 2027. Deadline: Rolling / open until filled.",
+    "desc": "Her completed degree counts toward the preference.",
+    "pills": [
+      "IA",
+      "internship"
+    ],
+    "employer_type": "government",
+    "pay": "$15.00 per hour",
+    "start": "April/May 2027",
+    "url_label": "Summer Internships — Winneshiek County Conservation, Fort Atkinson, IA",
+    "links": [
+      {
+        "href": "https://www.mycountyparks.com/Jobs/5A1BED27-32D4-4634-A649-ED205D80554B/Summer-Internships",
+        "label": "🔗 Summer Internships — Winneshiek County Conservation, Fort Atkinson, IA"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Midwest & Great Plains",
+    "id": "item-4563",
+    "title": "Seasonal Naturalist (Education) — Johnson County Conservation Board, Oxford, IA",
+    "org": "Johnson County Conservation Board · Oxford, IA",
+    "location": "Oxford, IA",
+    "deadline": "March 12, 2027",
+    "deadline_date": "2027-03-12",
+    "badge": "Good fit",
+    "url": "https://www.mycountyparks.com/Jobs/8B7AF223-9546-4B69-A028-E47BCD90BAF1/Seasonal-Naturalist-Education",
+    "metaLine": "Oxford, IA · career · $17.25 per hour · by Mar 12",
+    "body": "About four months of conservation and environmental education programs; accepts enrolment in a related curriculum or an equivalent combination of training and experience. Housing not mentioned. Published pay: $17.25 per hour. Apply by March 12, 2027.",
+    "desc": "Degree satisfies the equivalency.",
+    "pills": [
+      "IA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$17.25 per hour",
+    "url_label": "Seasonal Naturalist (Education) — Johnson County Conservation Board, Oxford, IA",
+    "links": [
+      {
+        "href": "https://www.mycountyparks.com/Jobs/8B7AF223-9546-4B69-A028-E47BCD90BAF1/Seasonal-Naturalist-Education",
+        "label": "🔗 Seasonal Naturalist (Education) — Johnson County Conservation Board, Oxford, IA"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Midwest & Great Plains",
+    "id": "item-4564",
+    "title": "Seasonal Park Worker (Natural Resource Crew) — Johnson County Conservation Board, Oxford, IA",
+    "org": "Johnson County Conservation Board · Oxford, IA",
+    "location": "Oxford, IA",
+    "deadline": "March 12, 2027",
+    "deadline_date": "2027-03-12",
+    "badge": "Good fit",
+    "url": "https://www.mycountyparks.com/Jobs/9922CF58-6843-47B2-93C4-26B960632DC7/Seasonal-Park-Worker-Natural-Resource-Crew",
+    "metaLine": "Oxford, IA · career · $17.25 per hour · by Mar 12",
+    "body": "Invasive species management, tree care and grounds/construction labor; driver's license required. Housing not mentioned. Published pay: $17.25 per hour. Apply by March 12, 2027.",
+    "desc": "Restoration field labor, below degree level.",
+    "pills": [
+      "IA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$17.25 per hour",
+    "url_label": "Seasonal Park Worker (Natural Resource Crew) — Johnson County Conservation Board, Oxford, IA",
+    "links": [
+      {
+        "href": "https://www.mycountyparks.com/Jobs/9922CF58-6843-47B2-93C4-26B960632DC7/Seasonal-Park-Worker-Natural-Resource-Crew",
+        "label": "🔗 Seasonal Park Worker (Natural Resource Crew) — Johnson County Conservation Board, Oxford, IA"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Midwest & Great Plains",
+    "id": "item-4565",
+    "title": "Summer Conservation Aide — Muscatine County Conservation Board, Muscatine County, IA",
+    "org": "Muscatine County Conservation Board · Muscatine County, IA",
+    "location": "Muscatine County, IA",
+    "deadline": "January 30, 2027",
+    "deadline_date": "2027-01-30",
+    "badge": "Good fit",
+    "url": "https://www.mycountyparks.com/Jobs/FA9B456A-5F07-45C1-B5FA-857C74300DEE/Summer-Conservation-Aide",
+    "metaLine": "Muscatine County, IA · career · $15.00 per hour · by Jan 30",
+    "body": "Seasonal conservation and park maintenance aide; BS or coursework in conservation or natural resources preferred. Housing not mentioned. Published pay: $15.00 per hour. Apply by January 30, 2027.",
+    "desc": "Degree matches the stated preference.",
+    "pills": [
+      "IA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$15.00 per hour",
+    "url_label": "Summer Conservation Aide — Muscatine County Conservation Board, Muscatine County, IA",
+    "links": [
+      {
+        "href": "https://www.mycountyparks.com/Jobs/FA9B456A-5F07-45C1-B5FA-857C74300DEE/Summer-Conservation-Aide",
+        "label": "🔗 Summer Conservation Aide — Muscatine County Conservation Board, Muscatine County, IA"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Midwest & Great Plains",
+    "id": "item-4566",
+    "title": "Summer Naturalist 2027 — Benton County Conservation, Vinton, IA",
+    "org": "Benton County Conservation · Vinton, IA",
+    "location": "Vinton, IA",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://www.mycountyparks.com/Jobs/7999235A-8CC5-4B9C-8AF7-D965DB1B64F4/Summer-Naturalist-2027",
+    "metaLine": "Vinton, IA · career · $15.00-$17.00 per hour · rolling",
+    "body": "Multiple 20-32 hour per week naturalist positions for summer 2027; preference to people working toward a natural resources degree. Board lists a 12/07/2027 close date, apparently a typo. Housing not mentioned. Published pay: $15.00-$17.00 per hour. Deadline: Rolling / open until filled.",
+    "desc": "Easy-entry summer role.",
+    "pills": [
+      "IA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$15.00-$17.00 per hour",
+    "url_label": "Summer Naturalist 2027 — Benton County Conservation, Vinton, IA",
+    "links": [
+      {
+        "href": "https://www.mycountyparks.com/Jobs/7999235A-8CC5-4B9C-8AF7-D965DB1B64F4/Summer-Naturalist-2027",
+        "label": "🔗 Summer Naturalist 2027 — Benton County Conservation, Vinton, IA"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Midwest & Great Plains",
+    "id": "item-4567",
+    "title": "Vegetation Management Aide — Story County Conservation, Ames, IA",
+    "org": "Story County Conservation · Ames, IA",
+    "location": "Ames, IA",
+    "deadline": "January 3, 2027",
+    "deadline_date": "2027-01-03",
+    "badge": "Strong fit",
+    "url": "https://www.mycountyparks.com/Jobs/7A4F9AA9-FBE7-4879-827A-4ED42E0D7F0A/Vegetation-Management-Aide",
+    "metaLine": "Ames, IA · career · $17.50/hour · by Jan 3",
+    "body": "Two summer 2027 positions implementing native-vegetation roadside management. Housing not mentioned. Published pay: $17.50/hour. Apply by January 3, 2027.",
+    "desc": "Native vegetation and herbicide field skills.",
+    "pills": [
+      "IA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$17.50/hour",
+    "url_label": "Vegetation Management Aide — Story County Conservation, Ames, IA",
+    "links": [
+      {
+        "href": "https://www.mycountyparks.com/Jobs/7A4F9AA9-FBE7-4879-827A-4ED42E0D7F0A/Vegetation-Management-Aide",
+        "label": "🔗 Vegetation Management Aide — Story County Conservation, Ames, IA"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Midwest & Great Plains",
+    "id": "item-4568",
+    "title": "Summer Naturalist — Story County Conservation, Ames, IA",
+    "org": "Story County Conservation · Ames, IA",
+    "location": "Ames, IA",
+    "deadline": "January 3, 2027",
+    "deadline_date": "2027-01-03",
+    "badge": "Good fit",
+    "url": "https://www.mycountyparks.com/Jobs/2E6C985D-E2EA-4745-B4F9-55A5256C78A8/Summer-Naturalist",
+    "metaLine": "Ames, IA · career · $16.25/hr · by Jan 3",
+    "body": "Two positions in nature interpretation and environmental education; 18+ with driver's license. Housing not mentioned. Published pay: $16.25/hr. Apply by January 3, 2027.",
+    "desc": "Environmental education seasonal.",
+    "pills": [
+      "IA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$16.25/hr",
+    "url_label": "Summer Naturalist — Story County Conservation, Ames, IA",
+    "links": [
+      {
+        "href": "https://www.mycountyparks.com/Jobs/2E6C985D-E2EA-4745-B4F9-55A5256C78A8/Summer-Naturalist",
+        "label": "🔗 Summer Naturalist — Story County Conservation, Ames, IA"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Midwest & Great Plains",
+    "id": "item-4569",
+    "title": "Field Botanist Technician (Plant Community Assessment Program) — Cleveland Metroparks, Cleveland, OH",
+    "org": "Cleveland Metroparks · Cleveland, OH",
+    "location": "Cleveland, OH",
+    "deadline": "Rolling / open until filled",
+    "badge": "Strong fit",
+    "url": "https://www.conservationjobboard.com/job-listing-field-botanist-technician-cleveland-ohio/2790887861",
+    "metaLine": "Cleveland, OH · career · $16.50 per hour · rolling",
+    "body": "Three-person crew sampling permanent vegetation plots in forests and wetlands, May to August/September; open until filled with interviews from January. Familiarity with Ohio flora is listed. Housing may be available. Published pay: $16.50 per hour. Start: May 2027. Deadline: Rolling / open until filled.",
+    "desc": "Wetland and vegetation plot work complements delineation skills.",
+    "pills": [
+      "OH",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$16.50 per hour",
+    "start": "May 2027",
+    "url_label": "Field Botanist Technician (Plant Community Assessment Program) — Cleveland Metroparks, Cleveland, OH",
+    "links": [
+      {
+        "href": "https://www.conservationjobboard.com/job-listing-field-botanist-technician-cleveland-ohio/2790887861",
+        "label": "🔗 Field Botanist Technician (Plant Community Assessment Program) — Cleveland Metroparks, Cleveland, OH"
+      }
+    ]
+  },
+  {
+    "type": "Internship",
+    "cat": "Internships",
+    "src": "erin_internships.html",
+    "src_label": "Internships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Midwest & Great Plains",
+    "id": "item-4570",
+    "title": "Conservation Education Naturalist Intern — International Crane Foundation, Baraboo, WI",
+    "org": "International Crane Foundation · Baraboo, WI",
+    "location": "Baraboo, WI",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://www.conservationjobboard.com/job-listing-conservation-education-naturalist-internship-baraboo-wisconsin/3958767175",
+    "metaLine": "Baraboo, WI · internship · $1,550/month stipend plus housin · rolling",
+    "body": "Guided programs and visitor education about crane and wetland conservation, April to mid-November 2027. Two years of college preferred. Housing provided. Published pay: $1,550/month stipend plus housing. Start: April 2027. Deadline: Rolling / open until filled.",
+    "desc": "Wetland conservation organisation with housing included.",
+    "pills": [
+      "WI",
+      "internship"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$1,550/month stipend plus housing",
+    "start": "April 2027",
+    "url_label": "Conservation Education Naturalist Intern — International Crane Foundation, Baraboo, WI",
+    "links": [
+      {
+        "href": "https://www.conservationjobboard.com/job-listing-conservation-education-naturalist-internship-baraboo-wisconsin/3958767175",
+        "label": "🔗 Conservation Education Naturalist Intern — International Crane Foundation, Baraboo, WI"
+      }
+    ]
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Midwest & Great Plains",
+    "id": "item-4571",
+    "title": "Residential Youth Education Specialist (AmeriCorps) — Conservation Corps Minnesota & Iowa, St. Paul, MN",
+    "org": "Conservation Corps Minnesota & Iowa · St. Paul, MN",
+    "location": "St. Paul, MN",
+    "deadline": "December 31, 2026",
+    "deadline_date": "2026-12-31",
+    "badge": "Good fit",
+    "url": "https://www.paycomonline.net/v4/ats/web.php/portal/679BBC2A4E83D729D53DBF5A11F9B126/jobs/95322",
+    "metaLine": "St. Paul, MN · service · by Dec 31",
+    "body": "AmeriCorps role travelling with youth to Minnesota state parks and leading conservation learning. Age range 19-30, so she is eligible at 29. Confirm living allowance and housing in the posting. Pay/stipend not published on the posting. Start: March 2027. Apply by December 31, 2026.",
+    "desc": "AmeriCorps conservation education; deadline is in two days.",
+    "pills": [
+      "MN",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "start": "March 2027",
+    "url_label": "Residential Youth Education Specialist (AmeriCorps) — Conservation Corps Minnesota & Iowa, St. Paul, MN",
+    "links": [
+      {
+        "href": "https://www.paycomonline.net/v4/ats/web.php/portal/679BBC2A4E83D729D53DBF5A11F9B126/jobs/95322",
+        "label": "🔗 Residential Youth Education Specialist (AmeriCorps) — Conservation Corps Minnesota & Iowa, St. Paul, MN"
+      }
+    ]
+  },
+  {
+    "type": "Internship",
+    "cat": "Internships",
+    "src": "erin_internships.html",
+    "src_label": "Internships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Midwest & Great Plains",
+    "id": "item-4572",
+    "title": "Summer Naturalist Intern — Jones County Conservation, Center Junction, IA",
+    "org": "Jones County Conservation · Center Junction, IA",
+    "location": "Center Junction, IA",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://www.mycountyparks.com/Jobs/4EB617D9-FABD-47EF-B747-F8EE47CD235D/Summer-Naturalist-Intern",
+    "metaLine": "Center Junction, IA · internship · $17 per hour · rolling",
+    "body": "Environmental education at Central Park Nature Center plus prairie seed harvest, invasive removal and trail work; open until filled, 18+. Housing not mentioned. Published pay: $17 per hour. Deadline: Rolling / open until filled.",
+    "desc": "Mix of restoration and outreach.",
+    "pills": [
+      "IA",
+      "internship"
+    ],
+    "employer_type": "government",
+    "pay": "$17 per hour",
+    "url_label": "Summer Naturalist Intern — Jones County Conservation, Center Junction, IA",
+    "links": [
+      {
+        "href": "https://www.mycountyparks.com/Jobs/4EB617D9-FABD-47EF-B747-F8EE47CD235D/Summer-Naturalist-Intern",
+        "label": "🔗 Summer Naturalist Intern — Jones County Conservation, Center Junction, IA"
+      }
+    ]
+  },
+  {
+    "type": "Internship",
+    "cat": "Internships",
+    "src": "erin_internships.html",
+    "src_label": "Internships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Midwest & Great Plains",
+    "id": "item-4573",
+    "title": "Summer Naturalist Intern — Sioux County Conservation, Hawarden, IA",
+    "org": "Sioux County Conservation · Hawarden, IA",
+    "location": "Hawarden, IA",
+    "deadline": "March 31, 2027",
+    "deadline_date": "2027-03-31",
+    "badge": "Good fit",
+    "url": "https://www.mycountyparks.com/Jobs/91ACAB80-7771-491B-8241-97E6BD6D630E/Summer-Naturalist-Intern",
+    "metaLine": "Hawarden, IA · internship · $15/hour plus uniform shirts · by Mar 31",
+    "body": "Assists naturalists with interpretation and environmental education programming; age 16+. Housing not mentioned. Published pay: $15/hour plus uniform shirts. Apply by March 31, 2027.",
+    "desc": "Entry naturalist experience.",
+    "pills": [
+      "IA",
+      "internship"
+    ],
+    "employer_type": "government",
+    "pay": "$15/hour plus uniform shirts",
+    "url_label": "Summer Naturalist Intern — Sioux County Conservation, Hawarden, IA",
+    "links": [
+      {
+        "href": "https://www.mycountyparks.com/Jobs/91ACAB80-7771-491B-8241-97E6BD6D630E/Summer-Naturalist-Intern",
+        "label": "🔗 Summer Naturalist Intern — Sioux County Conservation, Hawarden, IA"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Midwest & Great Plains",
+    "id": "item-4574",
+    "title": "Seasonal Conservation Aide Summer 2027 — Clay County Conservation Board, Clay County, IA",
+    "org": "Clay County Conservation Board · Clay County, IA",
+    "location": "Clay County, IA",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://www.mycountyparks.com/Jobs/5849F454-2316-443E-8FB0-40B9FF13F106/Seasonal-Conservation-Aide-Summer-2027",
+    "metaLine": "Clay County, IA · career · $13.50 - $15.50 per hour · rolling",
+    "body": "Wildlife habitat management, tree and brush removal and land/water management; accepted until filled, students encouraged. Posted October 2026. Housing not mentioned. Published pay: $13.50 - $15.50 per hour. Deadline: Rolling / open until filled.",
+    "desc": "General land management experience.",
+    "pills": [
+      "IA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$13.50 - $15.50 per hour",
+    "url_label": "Seasonal Conservation Aide Summer 2027 — Clay County Conservation Board, Clay County, IA",
+    "links": [
+      {
+        "href": "https://www.mycountyparks.com/Jobs/5849F454-2316-443E-8FB0-40B9FF13F106/Seasonal-Conservation-Aide-Summer-2027",
+        "label": "🔗 Seasonal Conservation Aide Summer 2027 — Clay County Conservation Board, Clay County, IA"
       }
     ]
   }
