@@ -36931,7 +36931,8 @@
       "Open to Dec 27"
     ],
     "start_date": "2026-12-27",
-    "relocation": "lead"
+    "relocation": "lead",
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -84139,7 +84140,7 @@
       "kind": "s-new",
       "label": "✨ New — October 6, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Northeast",
     "id": "item-1932",
@@ -94857,7 +94858,7 @@
       "kind": "s-new",
       "label": "✨ New — October 20, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Southwest",
     "id": "item-2197",
@@ -102094,7 +102095,7 @@
       "kind": "s-new",
       "label": "✨ New — October 27, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Southwest",
     "id": "item-2376",
@@ -114414,7 +114415,8 @@
         "href": "https://www.governmentjobs.com/careers/alaska/jobs/5545434",
         "label": "🔗 Natural Resource Technician 2 - Forest Inventory Crew Member (long-term non-permanent) — Alaska Department of Natural Resources, Division of Forestry & Fire Protection, Fairbanks, AK"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -116219,7 +116221,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120181",
         "label": "🔗 Conservation Program Biologist I (Fisheries Division) — Arkansas Game and Fish Commission, Lonoke AR"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -123223,7 +123226,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120178",
         "label": "🔗 Conservation Program Biologist I - Arkansas Game and Fish Commission (Hope, Arkansas) — Arkansas Game and Fish Commission, Hope, AR"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -123261,7 +123265,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120179",
         "label": "🔗 Conservation Program Biologist I - Arkansas Game and Fish Commission (Hot Springs, Arkansas) — Arkansas Game and Fish Commission, Hot Springs, AR"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -123917,7 +123922,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120242",
         "label": "🔗 Wildlife Technician — Common Murre Restoration Project, multiple"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -124080,7 +124086,7 @@
       "kind": "s-new",
       "label": "✨ New — November 24, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Mountain West",
     "id": "item-2958",
@@ -126800,7 +126806,7 @@
       "kind": "s-new",
       "label": "✨ Re-posted — December 22, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Midwest & Great Plains",
     "id": "item-3030",
@@ -127623,7 +127629,7 @@
       "kind": "s-new",
       "label": "✨ New — November 24, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Mountain West",
     "id": "item-3052",
@@ -129384,7 +129390,8 @@
         "href": "https://ecoworks.eco.ca/jobs/505467080-environmental-scientist",
         "label": "🔗 Environmental Scientist (0-2 yrs) - environmental consulting, New Brunswick — Dillon Consulting Limited, Fredericton, NB"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -129877,7 +129884,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120506",
         "label": "🔗 Prairie Steward & Groundskeeper — The Gundog Club, Damon, TX"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -132123,7 +132131,8 @@
         "href": "https://www.conservationjobboard.com/job-listing-inlandgreat-lakes-fisheries-biologist-odanah-wisconsin/1826941051",
         "label": "🔗 Inland/Great Lakes Fisheries Biologist — Great Lakes Indian Fish & Wildlife Commission (GLIFWC), Odanah, WI"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Internship",
@@ -132171,7 +132180,7 @@
       "kind": "s-new",
       "label": "✨ New — December 1, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Southeast & Appalachia",
     "id": "item-3174",
@@ -132421,7 +132430,8 @@
         "href": "https://www.conservationjobboard.com/job-listing-fish-health-scientist-anchorage-alaska/8481359667",
         "label": "🔗 Fish Health Scientist — Saltwater Inc, Anchorage, AK"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -132506,7 +132516,7 @@
       "kind": "s-new",
       "label": "✨ New — December 1, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Mountain West",
     "id": "item-3185",
@@ -132543,7 +132553,7 @@
       "kind": "s-new",
       "label": "✨ New — December 1, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Midwest & Great Plains",
     "id": "item-3186",
@@ -132580,7 +132590,7 @@
       "kind": "s-new",
       "label": "✨ New — December 1, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Southwest",
     "id": "item-3187",
@@ -132617,7 +132627,7 @@
       "kind": "s-new",
       "label": "✨ New — December 1, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Southwest",
     "id": "item-3188",
@@ -132692,7 +132702,7 @@
       "kind": "s-new",
       "label": "✨ New — December 1, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Mountain West",
     "id": "item-3190",
@@ -136130,7 +136140,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120687",
         "label": "🔗 Soil and Water Specialist — Juneau County Land and Water (County), Mauston, WI"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -136244,7 +136255,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120686",
         "label": "🔗 Research Technician in Forest and Woodland Ecology at University of Nevada — University of Nevada, Reno, Reno, NV"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -136775,7 +136787,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120674",
         "label": "🔗 Avian Nest Searchers – Hubbard Brook Experimental Forest — Cornell Lab of Ornithology, North Woodstock, NH"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -137230,7 +137243,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120675",
         "label": "🔗 Bird Bander – Hubbard Brook Experimental Forest — Cornell Lab of Ornithology, North Woodstock, NH"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -137495,7 +137509,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120591",
         "label": "🔗 Habitat Specialist — Pheasants Forever and Quail Forever, Glen Elder, KS"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -137683,7 +137698,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120620",
         "label": "🔗 Fisheries Technician II - Conservation Properties Field Crew — Confederated Tribes of the Warm Springs Reservation of Oregon, Prairie City, OR"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -137984,7 +138000,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120636",
         "label": "🔗 Natural Resource Coordinator — City of Cleveland (City), Cleveland, OH"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Internship",
@@ -138858,7 +138875,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=109306",
         "label": "🔗 Deer Management Assistance Program (DMAP) Biologist - Northeast Region — National Deer Association, Northeast Arkansas, AR"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -139085,7 +139103,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120594",
         "label": "🔗 Habitat Specialist (Stockton, KS) — Pheasants Forever and Quail Forever, Stockton, KS"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -139693,7 +139712,8 @@
         "href": "https://www.conservationjobboard.com/job-listing-watershed-stewardship-coordinator-paonia-colorado/2330333413",
         "label": "🔗 Watershed Stewardship Coordinator — Western Slope Conservation Center, Paonia, CO"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -139965,7 +139985,7 @@
       "kind": "s-new",
       "label": "✨ New — December 8, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Mountain West",
     "id": "item-3386",
@@ -140662,7 +140682,8 @@
         "href": "https://www.conservationjobboard.com/job-listing-fisheries-technician-iii---field-crew-leader-praire-city-oregon/9514843673",
         "label": "🔗 Fisheries Technician III - Field Crew Leader — Confederated Tribes of the Warm Springs Reservation of Oregon, Prairie City, OR"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Service / Corps",
@@ -140923,7 +140944,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120676",
         "label": "🔗 Lead Bird Bander — Hubbard Brook Experimental Forest"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Internship",
@@ -141261,7 +141283,8 @@
         "href": "https://www.nevadawilderness.org/employment",
         "label": "🔗 Wilderness Trail Crew Member (summer 2027), Nevada — Friends of Nevada Wilderness, Reno, NV"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Internship",
@@ -142985,7 +143008,8 @@
         "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=541553",
         "label": "🔗 Fish and Wildlife Scientific Aid — invasive mussel strategy (JC-541553)"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -143258,7 +143282,8 @@
         "href": "https://www.jobbank.gc.ca/jobsearch/jobposting/50804050",
         "label": "🔗 Water Resources Technologist — Saskatchewan Association of Watersheds Inc., Moose Jaw, SK"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -144196,7 +144221,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120869",
         "label": "🔗 Bendire&#x27;s Thrasher Field Technician — New Mexico State University, Lordsburg, NM"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -144576,7 +144602,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120737",
         "label": "🔗 Geographic Information Specialist II (Texas Natural Diversity Database Manager) — Texas Parks and Wildlife Department, Austin, TX"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -145221,7 +145248,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120728",
         "label": "🔗 Environmental Engineer Field Technician — Iowa DNR, Des Moines, IA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Internship",
@@ -145484,7 +145512,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120887",
         "label": "🔗 Assistant Entomologist — West Virginia Division of Natural Resources, Elkins, WV"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -145521,7 +145550,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120891",
         "label": "🔗 Wildlife Damage Management Technician — USDA APHIS Wildlife Services, multiple"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -145635,7 +145665,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120898",
         "label": "🔗 Native Fish Biologist — New Mexico Department of Wildlife, Santa Fe, NM"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -146053,7 +146084,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120747",
         "label": "🔗 Fisheries Technician 2, Walton Fish Hatchery — GA DNR, Social Circle, GA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -146393,7 +146425,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120755",
         "label": "🔗 Conservation Genetics Research Associate I - Temporary Part Time — San Diego Zoo Wildlife Alliance, Escondido, CA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Service / Corps",
@@ -147499,7 +147532,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120909",
         "label": "🔗 Wildlife Technician - Benefitted — Idaho Department of Fish & Game, Idaho Falls, ID"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -148180,7 +148214,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120818",
         "label": "🔗 Biological Science Technician (Wildlife) *GS-5/6 — USDA APHIS WS, Olar, SC"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -148367,7 +148402,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120817",
         "label": "🔗 Biological Science Technician (Wildlife) *GS-3/4/5 — USDA APHIS WS, multiple"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -148906,7 +148942,8 @@
         "href": "https://www.usajobs.gov/job/896374900",
         "label": "🔗 Agricultural Science Research Technician — Agricultural Research Service, Morris, MN"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -148943,7 +148980,8 @@
         "href": "https://www.usajobs.gov/job/896259400",
         "label": "🔗 Biological Science Technician — Agricultural Research Service, Mandan, ND"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -148992,7 +149030,7 @@
       "kind": "s-new",
       "label": "✨ New — December 15, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Midwest & Great Plains",
     "id": "item-3626",
@@ -149291,7 +149329,7 @@
       "kind": "s-new",
       "label": "✨ New — December 15, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Midwest & Great Plains",
     "id": "item-3634",
@@ -149774,7 +149812,7 @@
       "kind": "s-new",
       "label": "✨ New — December 15, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Mountain West",
     "id": "item-3647",
@@ -149811,7 +149849,7 @@
       "kind": "s-new",
       "label": "✨ New — December 15, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Mountain West",
     "id": "item-3648",
@@ -149848,7 +149886,7 @@
       "kind": "s-new",
       "label": "✨ New — December 15, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Mountain West",
     "id": "item-3649",
@@ -149885,7 +149923,7 @@
       "kind": "s-new",
       "label": "✨ New — December 15, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Mountain West",
     "id": "item-3650",
@@ -149948,7 +149986,8 @@
         "href": "https://www.conservationjobboard.com/job-listing-geospatial-vegetation-data-scientist-davis-california/7628893998",
         "label": "🔗 Geospatial Vegetation Data Scientist — Forest Change Analysis Lab (FOCAL), University of California Davis, Davis, CA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -150355,7 +150394,8 @@
         "href": "https://www.conservationjobboard.com/job-listing-program-coordinator-kalamazoo-michigan/3760187219",
         "label": "🔗 Program Coordinator — Kalamazoo River Watershed Council, Kalamazoo, MI"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -150725,7 +150765,8 @@
         "href": "https://www.conservationjobboard.com/job-listing-environmental-analyst--trainer-and-technical-assistance-provider-remote-massachusetts/9743651048",
         "label": "🔗 Environmental Analyst – Trainer and Technical Assistance Provider — NEIWPCC, Remote, MA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -150762,7 +150803,8 @@
         "href": "https://www.conservationjobboard.com/job-listing-information-officer--land-acquisition-specialist-albany-new-york/7511663849",
         "label": "🔗 Information Officer – Land Acquisition Specialist — NEIWPCC, Albany, NY"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Internship",
@@ -150949,7 +150991,8 @@
         "href": "https://www.conservationjobboard.com/job-listing-natural-resources-program-manager-homer-alaska/3567382687",
         "label": "🔗 Natural Resources Program Manager — Homer Soil and Water Conservation District, Homer, AK"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -151023,7 +151066,8 @@
         "href": "https://www.conservationjobboard.com/job-listing-regional-wildlife-biologist---population-grizzly-bear-idaho-falls-idaho/3521732057",
         "label": "🔗 Regional Wildlife Biologist - Population (Grizzly Bear) — Idaho Department of Fish and Game, Idaho Falls, ID"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -151060,7 +151104,8 @@
         "href": "https://www.conservationjobboard.com/job-listing-forest-stewardship-crew-member-enterprise-oregon/6459907618",
         "label": "🔗 Seasonal Position - Forest Stewardship Crew Member — Wallowa Resources, Enterprise, OR"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -151097,7 +151142,8 @@
         "href": "https://www.conservationjobboard.com/job-listing-seasonal-position---forest-stewardship-crew-lead-enterprise-oregon/4374584706",
         "label": "🔗 Seasonal Position - Forest Stewardship Crew Lead — Wallowa Resources, Enterprise, OR"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Service / Corps",
@@ -156373,7 +156419,8 @@
         "href": "https://www.usajobs.gov:443/job/896633500",
         "label": "🔗 Hydrologic Technician (Seasonal) (GS-7-7) — USFWS, Denver CO"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -156409,7 +156456,8 @@
         "href": "https://www.usajobs.gov:443/job/896634200",
         "label": "🔗 Hydrologic Technician (Seasonal) (GS-5-5) — USFWS, Multiple Locations"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -157045,7 +157093,8 @@
         "href": "https://www.usajobs.gov/job/895786100",
         "label": "🔗 Park Ranger (Natural Resources), GS-5 — U.S. Army Corps of Engineers, Clarkston, WA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -157082,7 +157131,8 @@
         "href": "https://www.usajobs.gov/job/896536800",
         "label": "🔗 Interdisciplinary Environmental Engineer / Physical Scientist, GS-7 to GS-9 (anticipated vacancy flyer) — Commander, Navy Installations Command, Pearl Harbor, HI"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -157119,7 +157169,8 @@
         "href": "https://www.governmentjobs.com/careers/washington/jobs/5579085",
         "label": "🔗 Coastal Recreational Crab Harvest Sampling Technician (Scientific Technician 2) — Washington Department of Fish and Wildlife, Montesano, WA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -157643,7 +157694,8 @@
         "href": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=230360",
         "label": "🔗 Fish and Wildlife Technician 1 (Atlantic Coast Leopard Frog project) — New York State Department of Environmental Conservation, Long Island City, NY"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -157865,7 +157917,8 @@
         "href": "https://www.jobs.virginia.gov/jobs/natural-resource-speacialist-blacksburg-virginia-united-states",
         "label": "🔗 Natural Resource Specialist (fisheries & aquatics field crew) - Virginia Tech / USFS CATT — Virginia Tech (Fish & Wildlife Conservation) with USDA Forest Service Southern Research Station CATT, Blacksburg, VA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -157901,7 +157954,8 @@
         "href": "https://www.jobs.virginia.gov/jobs/natural-resource-speacialist-virginia-united-states",
         "label": "🔗 Natural Resource Specialist (fisheries & aquatics field crew, Tennessee-based) - Virginia Tech / USFS CATT — Virginia Tech (Fish & Wildlife Conservation) with USDA Forest Service Southern Research Station CATT, Tennessee (site per posting), TN"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -158207,7 +158261,7 @@
       "kind": "s-new",
       "label": "✨ New — December 15, 2026"
     },
-    "cycle": "current",
+    "cycle": "next",
     "deadline_kind": "fixed",
     "region": "Midwest & Great Plains",
     "id": "item-3872",
@@ -158535,7 +158589,8 @@
         "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=542077",
         "label": "🔗 Wildlife Management Scientific Aid — California Department of Fish and Wildlife, Fresno, CA"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -158609,7 +158664,8 @@
         "href": "https://hr.rcuh.com/psc/hcmprd_exapp/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&SiteId=1&JobOpeningId=226784&PostingSeq=1",
         "label": "🔗 KISC CRB Technician (Coconut Rhinoceros Beetle) — Pacific Cooperative Studies Unit, University of Hawaii (via RCUH), Kapaa, HI"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -158683,7 +158739,8 @@
         "href": "https://hr.rcuh.com/psc/hcmprd_exapp/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&SiteId=1&JobOpeningId=226748&PostingSeq=1",
         "label": "🔗 KISC Ant Technician — Pacific Cooperative Studies Unit, University of Hawaii (via RCUH), Kapaa, HI"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -158720,7 +158777,8 @@
         "href": "https://hr.rcuh.com/psc/hcmprd_exapp/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&SiteId=1&JobOpeningId=226718&PostingSeq=1",
         "label": "🔗 Invasive Species Field Associate I (Kauai) — Pacific Cooperative Studies Unit, University of Hawaii (via RCUH), Kapaa, HI"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -158794,7 +158852,8 @@
         "href": "https://hr.rcuh.com/psc/hcmprd_exapp/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&SiteId=1&JobOpeningId=226653&PostingSeq=1",
         "label": "🔗 PTA NR Field Technician (Pohakuloa Training Area) — University of Hawaii Office of the Vice President for Research and Innovation (via RCUH), Hawaii Island, HI"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -158868,7 +158927,8 @@
         "href": "https://hr.rcuh.com/psc/hcmprd_exapp/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&SiteId=1&JobOpeningId=226779&PostingSeq=1",
         "label": "🔗 Laboratory Technician (Oceanography) — University of Hawaii at Manoa SOEST, Department of Oceanography (via RCUH), Honolulu, HI"
       }
-    ]
+    ],
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -159270,7 +159330,8 @@
     ],
     "housing_provided": false,
     "start_date": "2027-04-18",
-    "relocation": "local"
+    "relocation": "local",
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -161650,7 +161711,8 @@
     "housing_provided": true,
     "start_date": "2027-05-03",
     "relocation": "housed",
-    "benefits": "Housing provided (per the posting)"
+    "benefits": "Housing provided (per the posting)",
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -162060,7 +162122,8 @@
     ],
     "housing_provided": false,
     "start_date": "2027-04-05",
-    "relocation": "lead"
+    "relocation": "lead",
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -163165,7 +163228,8 @@
     ],
     "housing_provided": false,
     "start_date": "2027-02-08",
-    "relocation": "lead"
+    "relocation": "lead",
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -163494,7 +163558,8 @@
     ],
     "housing_provided": false,
     "start_date": "2027-01-31",
-    "relocation": "local"
+    "relocation": "local",
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -163904,7 +163969,8 @@
     ],
     "housing_provided": false,
     "start_date": "2027-02-08",
-    "relocation": "lead"
+    "relocation": "lead",
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -163986,7 +164052,8 @@
     ],
     "housing_provided": false,
     "start_date": "2027-04-05",
-    "relocation": "lead"
+    "relocation": "lead",
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -166973,7 +167040,8 @@
       }
     ],
     "housing_provided": false,
-    "relocation": "unknown"
+    "relocation": "unknown",
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -167366,7 +167434,8 @@
       }
     ],
     "housing_provided": false,
-    "relocation": "unknown"
+    "relocation": "unknown",
+    "expired": true
   },
   {
     "type": "Service / Corps",
@@ -168981,7 +169050,8 @@
       }
     ],
     "housing_provided": false,
-    "relocation": "unknown"
+    "relocation": "unknown",
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -169020,7 +169090,8 @@
       }
     ],
     "housing_provided": false,
-    "relocation": "unknown"
+    "relocation": "unknown",
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -169099,7 +169170,8 @@
       }
     ],
     "housing_provided": false,
-    "relocation": "unknown"
+    "relocation": "unknown",
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -169178,7 +169250,8 @@
       }
     ],
     "housing_provided": false,
-    "relocation": "unknown"
+    "relocation": "unknown",
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -169217,7 +169290,8 @@
       }
     ],
     "housing_provided": false,
-    "relocation": "unknown"
+    "relocation": "unknown",
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -169256,7 +169330,8 @@
       }
     ],
     "housing_provided": false,
-    "relocation": "unknown"
+    "relocation": "unknown",
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -169295,7 +169370,8 @@
       }
     ],
     "housing_provided": false,
-    "relocation": "unknown"
+    "relocation": "unknown",
+    "expired": true
   },
   {
     "type": "Graduate Program",
@@ -169572,7 +169648,8 @@
       }
     ],
     "housing_provided": false,
-    "relocation": "local"
+    "relocation": "local",
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -169611,7 +169688,8 @@
       }
     ],
     "housing_provided": false,
-    "relocation": "unknown"
+    "relocation": "unknown",
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -169689,7 +169767,8 @@
       }
     ],
     "housing_provided": false,
-    "relocation": "local"
+    "relocation": "local",
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -169883,7 +169962,8 @@
       }
     ],
     "housing_provided": false,
-    "relocation": "unknown"
+    "relocation": "unknown",
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -170343,7 +170423,8 @@
       }
     ],
     "housing_provided": false,
-    "relocation": "local"
+    "relocation": "local",
+    "expired": true
   },
   {
     "type": "Service / Corps",
@@ -170973,7 +171054,8 @@
       }
     ],
     "housing_provided": false,
-    "relocation": "unknown"
+    "relocation": "unknown",
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -171012,7 +171094,8 @@
       }
     ],
     "housing_provided": false,
-    "relocation": "unknown"
+    "relocation": "unknown",
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -171051,7 +171134,8 @@
       }
     ],
     "housing_provided": false,
-    "relocation": "unknown"
+    "relocation": "unknown",
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -171207,7 +171291,8 @@
       }
     ],
     "housing_provided": false,
-    "relocation": "unknown"
+    "relocation": "unknown",
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -171246,7 +171331,8 @@
       }
     ],
     "housing_provided": false,
-    "relocation": "unknown"
+    "relocation": "unknown",
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -171642,7 +171728,8 @@
       }
     ],
     "housing_provided": false,
-    "relocation": "local"
+    "relocation": "local",
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -171759,7 +171846,8 @@
       }
     ],
     "housing_provided": false,
-    "relocation": "local"
+    "relocation": "local",
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -171876,7 +171964,8 @@
       }
     ],
     "housing_provided": false,
-    "relocation": "local"
+    "relocation": "local",
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -172071,7 +172160,8 @@
       }
     ],
     "housing_provided": false,
-    "relocation": "local"
+    "relocation": "local",
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -172382,7 +172472,8 @@
       }
     ],
     "housing_provided": false,
-    "relocation": "local"
+    "relocation": "local",
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -172777,7 +172868,8 @@
       }
     ],
     "housing_provided": false,
-    "relocation": "unknown"
+    "relocation": "unknown",
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -172816,7 +172908,8 @@
       }
     ],
     "housing_provided": false,
-    "relocation": "unknown"
+    "relocation": "unknown",
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -172971,7 +173064,8 @@
       }
     ],
     "housing_provided": false,
-    "relocation": "local"
+    "relocation": "local",
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -173125,7 +173219,8 @@
       }
     ],
     "housing_provided": false,
-    "relocation": "local"
+    "relocation": "local",
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -173164,7 +173259,8 @@
       }
     ],
     "housing_provided": false,
-    "relocation": "local"
+    "relocation": "local",
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -173402,7 +173498,8 @@
       }
     ],
     "housing_provided": false,
-    "relocation": "unknown"
+    "relocation": "unknown",
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -173441,7 +173538,8 @@
       }
     ],
     "housing_provided": false,
-    "relocation": "unknown"
+    "relocation": "unknown",
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -173597,7 +173695,8 @@
       }
     ],
     "housing_provided": false,
-    "relocation": "unknown"
+    "relocation": "unknown",
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -173753,7 +173852,8 @@
       }
     ],
     "housing_provided": false,
-    "relocation": "unknown"
+    "relocation": "unknown",
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -173908,7 +174008,8 @@
       }
     ],
     "housing_provided": false,
-    "relocation": "unknown"
+    "relocation": "unknown",
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -173946,7 +174047,8 @@
       }
     ],
     "housing_provided": false,
-    "relocation": "unknown"
+    "relocation": "unknown",
+    "expired": true
   },
   {
     "type": "Internship",
@@ -174024,7 +174126,8 @@
       }
     ],
     "housing_provided": false,
-    "relocation": "unknown"
+    "relocation": "unknown",
+    "expired": true
   },
   {
     "type": "Internship",
@@ -176632,7 +176735,8 @@
       }
     ],
     "housing_provided": false,
-    "relocation": "local"
+    "relocation": "local",
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -176671,7 +176775,8 @@
       }
     ],
     "housing_provided": false,
-    "relocation": "local"
+    "relocation": "local",
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -177650,7 +177755,8 @@
       }
     ],
     "housing_provided": false,
-    "relocation": "unknown"
+    "relocation": "unknown",
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -177727,7 +177833,8 @@
       }
     ],
     "housing_provided": false,
-    "relocation": "unknown"
+    "relocation": "unknown",
+    "expired": true
   },
   {
     "type": "Career Position",
@@ -177805,7 +177912,8 @@
       }
     ],
     "housing_provided": false,
-    "relocation": "unknown"
+    "relocation": "unknown",
+    "expired": true
   },
   {
     "type": "Service / Corps",
@@ -184090,44 +184198,6 @@
     "cycle": "current",
     "deadline_kind": "fixed",
     "region": "Mountain West",
-    "id": "item-4581",
-    "title": "Watershed Outreach and Restoration Coordinator (River Corps AmeriCorps) — Fountain Creek Watershed District / River Science, Colorado Springs, CO",
-    "org": "Fountain Creek Watershed District / River Science · Colorado Springs, CO",
-    "location": "Colorado Springs, CO",
-    "deadline": "January 8, 2027",
-    "deadline_date": "2027-01-08",
-    "badge": "Strong fit",
-    "url": "https://www.river.science/fcwd",
-    "metaLine": "Colorado Springs, CO · service · $19,000 living allowance; $5,176 · by Jan 8",
-    "body": "AmeriCorps term Mar 8 to Nov 19, 2027 supporting restoration, monitoring, water-quality sampling, outreach and volunteers in the Fountain Creek watershed. Minimum age 18, no upper limit found. No housing noted. Published pay: $19,000 living allowance; $5,176.50 education award. Start: 2027-03-08. Apply by January 8, 2027.",
-    "desc": "Direct match for water quality, ecological restoration and watershed work.",
-    "pills": [
-      "CO",
-      "service"
-    ],
-    "employer_type": "non-profit",
-    "pay": "$19,000 living allowance; $5,176.50 education award",
-    "start": "2027-03-08",
-    "url_label": "Watershed Outreach and Restoration Coordinator (River Corps AmeriCorps) — Fountain Creek Watershed District / River Science, Colorado Springs, CO",
-    "links": [
-      {
-        "href": "https://www.river.science/fcwd",
-        "label": "🔗 Watershed Outreach and Restoration Coordinator (River Corps AmeriCorps) — Fountain Creek Watershed District / River Science, Colorado Springs, CO"
-      }
-    ]
-  },
-  {
-    "type": "Service / Corps",
-    "cat": "Service & Fellowships",
-    "src": "erin_service.html",
-    "src_label": "Service & Fellowships",
-    "status": {
-      "kind": "s-new",
-      "label": "✨ New — December 29, 2026"
-    },
-    "cycle": "current",
-    "deadline_kind": "fixed",
-    "region": "Mountain West",
     "id": "item-4582",
     "title": "Half-Time River Restoration Technician (River Corps AmeriCorps) — River Science / River Science, Cañon City, CO",
     "org": "River Science / River Science · Cañon City, CO",
@@ -184422,31 +184492,32 @@
       "label": "✨ New — December 29, 2026"
     },
     "cycle": "current",
-    "deadline_kind": "contact-first",
+    "deadline_kind": "rolling",
     "region": "Mountain West",
     "id": "item-4590",
     "title": "Avian Field Technician, Wyoming (6 positions) — Bird Conservancy of the Rockies, Fort Collins, CO",
     "org": "Bird Conservancy of the Rockies · Fort Collins, CO",
     "location": "Fort Collins, CO",
-    "deadline": "Contact the lead first (no fixed deadline posted)",
+    "deadline": "Rolling / open until filled",
     "badge": "Strong fit",
     "url": "https://www.birdconservancy.org/wp-content/uploads/2026/12/2027-Avian-Field-Technician-Wyoming.docx",
-    "metaLine": "Fort Collins, CO · career · contact the PI first",
-    "body": "Point-count bird monitoring based in Wyoming. Seasonal 2027 opening on the live employment page; the application document was not opened, so pay, deadline and housing are unconfirmed. Pay/stipend not published on the posting. Start: 2027. Deadline: Contact the lead first (no fixed deadline posted).",
+    "metaLine": "Fort Collins, CO · career · $18.93-$22.28/hr · rolling",
+    "body": "Travels across Wyoming and part of Utah doing morning bird point counts for the Integrated Monitoring in Bird Conservation Regions programme, with habitats from sagebrush to conifer forest. Prior point-count or field experience is desired rather than required; bird identification is stressed in the application. Published pay: $18.93-$22.28 per hour, plus reimbursed project travel and camping/lodging. Start: 2027-05-11 (tentative). Application review begins in January 2027.",
     "desc": "Avian monitoring field season with a respected conservation non-profit.",
     "pills": [
       "CO",
       "career"
     ],
     "employer_type": "non-profit",
-    "start": "2027",
+    "start": "2027-05-11",
     "url_label": "Avian Field Technician, Wyoming (6 positions) — Bird Conservancy of the Rockies, Fort Collins, CO",
     "links": [
       {
         "href": "https://www.birdconservancy.org/wp-content/uploads/2026/12/2027-Avian-Field-Technician-Wyoming.docx",
         "label": "🔗 Avian Field Technician, Wyoming (6 positions) — Bird Conservancy of the Rockies, Fort Collins, CO"
       }
-    ]
+    ],
+    "pay": "$18.93-$22.28 per hour, plus reimbursed project travel and camping/lodging"
   },
   {
     "type": "Career Position",
@@ -184458,103 +184529,32 @@
       "label": "✨ New — December 29, 2026"
     },
     "cycle": "current",
-    "deadline_kind": "contact-first",
+    "deadline_kind": "rolling",
     "region": "Mountain West",
     "id": "item-4591",
     "title": "Avian Field Technician, Colorado (9 positions) — Bird Conservancy of the Rockies, Fort Collins, CO",
     "org": "Bird Conservancy of the Rockies · Fort Collins, CO",
     "location": "Fort Collins, CO",
-    "deadline": "Contact the lead first (no fixed deadline posted)",
+    "deadline": "Rolling / open until filled",
     "badge": "Strong fit",
     "url": "https://www.birdconservancy.org/wp-content/uploads/2026/12/2027-Avian-Field-Technician-Colorado.docx",
-    "metaLine": "Fort Collins, CO · career · contact the PI first",
-    "body": "Bird monitoring field work in Colorado. Seasonal 2027 opening on the live employment page; the application document was not opened, so pay, deadline and housing are unconfirmed. Pay/stipend not published on the posting. Start: 2027. Deadline: Contact the lead first (no fixed deadline posted).",
+    "metaLine": "Fort Collins, CO · career · $18.93-$22.28/hr · rolling",
+    "body": "Travels across Colorado doing morning bird point counts for the Integrated Monitoring in Bird Conservation Regions programme, with habitats from sagebrush to conifer forest. Prior point-count or field experience is desired rather than required; bird identification is stressed in the application. Published pay: $18.93-$22.28 per hour, plus reimbursed project travel and camping/lodging. Start: 2027-05-04 (tentative). Application review begins in January 2027.",
     "desc": "Avian monitoring field season with a respected conservation non-profit.",
     "pills": [
       "CO",
       "career"
     ],
     "employer_type": "non-profit",
-    "start": "2027",
+    "start": "2027-05-04",
     "url_label": "Avian Field Technician, Colorado (9 positions) — Bird Conservancy of the Rockies, Fort Collins, CO",
     "links": [
       {
         "href": "https://www.birdconservancy.org/wp-content/uploads/2026/12/2027-Avian-Field-Technician-Colorado.docx",
         "label": "🔗 Avian Field Technician, Colorado (9 positions) — Bird Conservancy of the Rockies, Fort Collins, CO"
       }
-    ]
-  },
-  {
-    "type": "Career Position",
-    "cat": "Career Positions",
-    "src": "erin_jobs.html",
-    "src_label": "Career Positions",
-    "status": {
-      "kind": "s-new",
-      "label": "✨ New — December 29, 2026"
-    },
-    "cycle": "current",
-    "deadline_kind": "contact-first",
-    "region": "Mountain West",
-    "id": "item-4592",
-    "title": "Southern Great Plains IMBCR Seasonal Crew Lead — Bird Conservancy of the Rockies, Fort Collins, CO",
-    "org": "Bird Conservancy of the Rockies · Fort Collins, CO",
-    "location": "Fort Collins, CO",
-    "deadline": "Contact the lead first (no fixed deadline posted)",
-    "badge": "Reach",
-    "url": "https://www.birdconservancy.org/wp-content/uploads/2026/12/2027-Southern-Plains-IMBCR-Seasonal-Crew-Lead.docx",
-    "metaLine": "Fort Collins, CO · career · contact the PI first",
-    "body": "Leads a bird monitoring crew across CO, KS, NE and OK; crew-lead experience requirements should be checked. Seasonal 2027 opening on the live employment page; the application document was not opened, so pay, deadline and housing are unconfirmed. Pay/stipend not published on the posting. Start: 2027. Deadline: Contact the lead first (no fixed deadline posted).",
-    "desc": "Avian monitoring field season with a respected conservation non-profit.",
-    "pills": [
-      "CO",
-      "career"
     ],
-    "employer_type": "non-profit",
-    "start": "2027",
-    "url_label": "Southern Great Plains IMBCR Seasonal Crew Lead — Bird Conservancy of the Rockies, Fort Collins, CO",
-    "links": [
-      {
-        "href": "https://www.birdconservancy.org/wp-content/uploads/2026/12/2027-Southern-Plains-IMBCR-Seasonal-Crew-Lead.docx",
-        "label": "🔗 Southern Great Plains IMBCR Seasonal Crew Lead — Bird Conservancy of the Rockies, Fort Collins, CO"
-      }
-    ]
-  },
-  {
-    "type": "Career Position",
-    "cat": "Career Positions",
-    "src": "erin_jobs.html",
-    "src_label": "Career Positions",
-    "status": {
-      "kind": "s-new",
-      "label": "✨ New — December 29, 2026"
-    },
-    "cycle": "current",
-    "deadline_kind": "contact-first",
-    "region": "Mountain West",
-    "id": "item-4593",
-    "title": "Northern Great Plains IMBCR Seasonal Crew Lead — Bird Conservancy of the Rockies, Fort Collins, CO",
-    "org": "Bird Conservancy of the Rockies · Fort Collins, CO",
-    "location": "Fort Collins, CO",
-    "deadline": "Contact the lead first (no fixed deadline posted)",
-    "badge": "Reach",
-    "url": "https://www.birdconservancy.org/wp-content/uploads/2026/12/2027-Northern-Great-Plains-IMBCR-Seasonal-Crew-Lead.docx",
-    "metaLine": "Fort Collins, CO · career · contact the PI first",
-    "body": "Leads a bird monitoring crew across CO, NE, ND and SD; crew-lead experience requirements should be checked. Seasonal 2027 opening on the live employment page; the application document was not opened, so pay, deadline and housing are unconfirmed. Pay/stipend not published on the posting. Start: 2027. Deadline: Contact the lead first (no fixed deadline posted).",
-    "desc": "Avian monitoring field season with a respected conservation non-profit.",
-    "pills": [
-      "CO",
-      "career"
-    ],
-    "employer_type": "non-profit",
-    "start": "2027",
-    "url_label": "Northern Great Plains IMBCR Seasonal Crew Lead — Bird Conservancy of the Rockies, Fort Collins, CO",
-    "links": [
-      {
-        "href": "https://www.birdconservancy.org/wp-content/uploads/2026/12/2027-Northern-Great-Plains-IMBCR-Seasonal-Crew-Lead.docx",
-        "label": "🔗 Northern Great Plains IMBCR Seasonal Crew Lead — Bird Conservancy of the Rockies, Fort Collins, CO"
-      }
-    ]
+    "pay": "$18.93-$22.28 per hour, plus reimbursed project travel and camping/lodging"
   },
   {
     "type": "Career Position",
@@ -184627,6 +184627,154 @@
       {
         "href": "https://www.governmentjobs.com/careers/colorado/jobs/5589447",
         "label": "🔗 Seasonal Internship, James M. Robb Colorado River State Park — Colorado Parks and Wildlife, Mesa County, CO"
+      }
+    ]
+  },
+  {
+    "type": "Graduate Program",
+    "cat": "Funded Graduate Programs",
+    "src": "erin_programs.html",
+    "src_label": "Funded Graduate Programs",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Midwest & Great Plains",
+    "id": "item-4596",
+    "title": "Funded MS — gut microbiomes and physiological ecology of desert kangaroo rats (Warne Lab)",
+    "org": "University of Illinois Urbana-Champaign — Prairie Research Institute · Champaign, IL",
+    "location": "Champaign, IL",
+    "deadline": "Rolling / open until filled",
+    "badge": "Strong fit",
+    "url": "https://warnelab.weebly.com/",
+    "metaLine": "Champaign, IL · grad assistantship · Graduate assistant salary (11 mo · rolling",
+    "body": "NSF-funded graduate position (MS preferred) studying kangaroo rat gut microbiomes, physiology and fitness, with summer fieldwork at the Sevilleta LTER in New Mexico over three years. A BS in biology or a related field is required. Also announced Dec 1, 2026 on https://websites.nku.edu/~boycer/gradopps.html; contact Robin Warne (rwarne@illinois.edu). Published funding: Graduate assistant salary (11 months/year), tuition and field travel/lodging covered; amount not published. Start: May or August 2027 (negotiable). Deadline: Rolling / open until filled.",
+    "desc": "Her small-mammal trapping experience applies directly to kangaroo rat field research.",
+    "pills": [
+      "IL",
+      "grad assistantship"
+    ],
+    "employer_type": "university",
+    "stipend": "Graduate assistant salary (11 months/year), tuition and field travel/lodging covered; amount not published",
+    "start": "May or August 2027 (negotiable)",
+    "url_label": "Funded MS — gut microbiomes and physiological ecology of desert kangaroo rats (Warne Lab)",
+    "links": [
+      {
+        "href": "https://warnelab.weebly.com/",
+        "label": "🔗 Funded MS — gut microbiomes and physiological ecology of desert kangaroo rats (Warne Lab)"
+      }
+    ]
+  },
+  {
+    "type": "Graduate Program",
+    "cat": "Funded Graduate Programs",
+    "src": "erin_programs.html",
+    "src_label": "Funded Graduate Programs",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Mountain West",
+    "id": "item-4597",
+    "title": "MS — ecology and evolution of thermal and seasonal physiology in insects (Ragland Lab)",
+    "org": "University of Colorado Denver — Integrative Biology · Denver, CO",
+    "location": "Denver, CO",
+    "deadline": "January 1, 2027",
+    "deadline_date": "2027-01-01",
+    "badge": "Reach",
+    "url": "https://eeb.uconn.edu/2026/12/04/ms-student-position-in-the-ecology-and-evolution-of-thermal-seasonal-physiology/",
+    "metaLine": "Denver, CO · grad assistantship · TA academic-year salary $21,000– · by Jan 1",
+    "body": "MS thesis on how insects, including bark beetles driving tree mortality in the Rockies, adjust to variable temperatures; mostly lab work with possible fieldwork. Requires coursework in genetics or physiology plus ecology or evolution, and statistics or calculus. The TA is applied for rather than guaranteed; contact Greg Ragland first. Published funding: TA academic-year salary $21,000–$22,000 (eligible to apply) plus summer RA $7,000–$8,000; in-state tuition and fees covered, out-of-state may be arranged. Start: Fall 2027. Apply by January 1, 2027.",
+    "desc": "A partial fit: environmental-science ecology background, but the work is lab and genomics heavy.",
+    "pills": [
+      "CO",
+      "grad assistantship"
+    ],
+    "employer_type": "university",
+    "stipend": "TA academic-year salary $21,000–$22,000 (eligible to apply) plus summer RA $7,000–$8,000; in-state tuition and fees covered, out-of-state may be arranged",
+    "start": "Fall 2027",
+    "url_label": "MS — ecology and evolution of thermal and seasonal physiology in insects (Ragland Lab)",
+    "links": [
+      {
+        "href": "https://eeb.uconn.edu/2026/12/04/ms-student-position-in-the-ecology-and-evolution-of-thermal-seasonal-physiology/",
+        "label": "🔗 MS — ecology and evolution of thermal and seasonal physiology in insects (Ragland Lab)"
+      }
+    ]
+  },
+  {
+    "type": "Graduate Program",
+    "cat": "Funded Graduate Programs",
+    "src": "erin_programs.html",
+    "src_label": "Funded Graduate Programs",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Southwest",
+    "id": "item-4598",
+    "title": "NSF Research Traineeship (MS/PhD) — air and water resources solutions in coastal communities (TREAWS)",
+    "org": "Texas A&M University–Kingsville — NSF NRT program · Kingsville, TX",
+    "location": "Kingsville, TX",
+    "deadline": "Rolling / open until filled",
+    "badge": "Strong fit",
+    "url": "https://www.tamuk.edu/engineering/_assets_CoE/chev/newhome/NRT-Recruitment-Flyer-2027.pdf",
+    "metaLine": "Kingsville, TX · grad assistantship · \"Highly competitive fellowship a · rolling",
+    "body": "Funded graduate traineeships for Fall 2027 with projects on microplastics and PFAS, stormwater treatment, freshwater and flood management, and remote sensing or geospatial analysis. Open to full-time MS or PhD students in research-based STEM degrees (environmental, geoscience, plant and soil science and others) who are US citizens or permanent residents. Published funding: \"Highly competitive fellowship and tuition support\"; amount not published. Start: Fall 2027. Deadline: Rolling / open until filled.",
+    "desc": "Her trace-metal sediment work and GIS skills match the water-quality and geospatial projects.",
+    "pills": [
+      "TX",
+      "grad assistantship"
+    ],
+    "employer_type": "university",
+    "stipend": "\"Highly competitive fellowship and tuition support\"; amount not published",
+    "start": "Fall 2027",
+    "url_label": "NSF Research Traineeship (MS/PhD) — air and water resources solutions in coastal communities (TREAWS)",
+    "links": [
+      {
+        "href": "https://www.tamuk.edu/engineering/_assets_CoE/chev/newhome/NRT-Recruitment-Flyer-2027.pdf",
+        "label": "🔗 NSF Research Traineeship (MS/PhD) — air and water resources solutions in coastal communities (TREAWS)"
+      }
+    ]
+  },
+  {
+    "type": "Graduate Program",
+    "cat": "Funded Graduate Programs",
+    "src": "erin_programs.html",
+    "src_label": "Funded Graduate Programs",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "contact-first",
+    "region": "Northeast",
+    "id": "item-4599",
+    "title": "MS — salt marsh ecosystems and breeding bird ecology, Chesapeake Bay (Besterman Coastal Ecology Lab)",
+    "org": "Towson University · Towson, MD",
+    "location": "Towson, MD",
+    "deadline": "Contact the lead first (no fixed deadline posted)",
+    "badge": "Strong fit",
+    "url": "https://www.towson.edu/fcsm/departments/biology/facultystaff/alice-besterman.html",
+    "metaLine": "Towson, MD · grad assistantship · contact the PI first",
+    "body": "Dr. Alice Besterman's coastal ecology lab at Towson studies tidal salt marshes and the birds that breed in them. A third-party board listing advertised one or two funded master's places for Fall 2027, but it could not be opened to confirm, so she should email Dr. Besterman to ask about openings, funding and deadlines. Pay/stipend not published on the posting. Start: Summer 2027 field season; Fall 2027 enrollment. Deadline: Contact the lead first (no fixed deadline posted).",
+    "desc": "Wetland and wildlife research about three hours from Richmond, very close to her delineation and monitoring skills.",
+    "pills": [
+      "MD",
+      "grad assistantship"
+    ],
+    "employer_type": "university",
+    "start": "Summer 2027 field season; Fall 2027 enrollment",
+    "url_label": "MS — salt marsh ecosystems and breeding bird ecology, Chesapeake Bay (Besterman Coastal Ecology Lab)",
+    "links": [
+      {
+        "href": "https://www.towson.edu/fcsm/departments/biology/facultystaff/alice-besterman.html",
+        "label": "🔗 MS — salt marsh ecosystems and breeding bird ecology, Chesapeake Bay (Besterman Coastal Ecology Lab)"
       }
     ]
   }
