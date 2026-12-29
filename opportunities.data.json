@@ -185224,7 +185224,9 @@
         "href": "https://www.mltn.org/job/klt-summer-internship/",
         "label": "🔗 KLT Summer Internship (land stewardship, 2 positions) — Kennebec Land Trust, Winthrop, ME"
       }
-    ]
+    ],
+    "housing_provided": false,
+    "relocation": "local"
   },
   {
     "type": "Career Position",
@@ -185262,7 +185264,10 @@
         "href": "https://www.mltn.org/job/spring-schoodic-education-adventure-sea-environmental-educator/",
         "label": "🔗 Spring Schoodic Education Adventure Environmental Educator — Schoodic Institute at Acadia National Park, Winter Harbor, ME"
       }
-    ]
+    ],
+    "housing_provided": true,
+    "start_date": "2027-03-29",
+    "relocation": "local"
   },
   {
     "type": "Career Position",
@@ -185300,7 +185305,10 @@
         "href": "https://www.mltn.org/job/fall-schoodic-education-adventure-sea-environmental-educator/",
         "label": "🔗 Fall Schoodic Education Adventure Environmental Educator — Schoodic Institute at Acadia National Park, Winter Harbor, ME"
       }
-    ]
+    ],
+    "housing_provided": true,
+    "start_date": "2027-08-23",
+    "relocation": "local"
   },
   {
     "type": "Internship",
@@ -185337,7 +185345,9 @@
         "href": "https://www.mltn.org/job/environmental-education-steward-2/",
         "label": "🔗 Environmental Education Steward — Kennebec Estuary Land Trust, Bath, ME"
       }
-    ]
+    ],
+    "housing_provided": true,
+    "relocation": "local"
   },
   {
     "type": "Career Position",
@@ -185374,7 +185384,9 @@
         "href": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=231329",
         "label": "🔗 Fish and Wildlife Technician 1 (herpetological data) — New York State Department of Environmental Conservation, Albany, NY"
       }
-    ]
+    ],
+    "housing_provided": false,
+    "relocation": "local"
   },
   {
     "type": "Career Position",
@@ -185411,7 +185423,9 @@
         "href": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=231295",
         "label": "🔗 Environmental Specialist 1 / Trainee (NY HELPS), Region 9 — New York State Department of Transportation, Binghamton, NY"
       }
-    ]
+    ],
+    "housing_provided": false,
+    "relocation": "local"
   },
   {
     "type": "Career Position",
@@ -185449,7 +185463,10 @@
         "href": "https://njaudubon.org/careers/#springwatch-2027",
         "label": "🔗 Bird Migration Counter (Cape May Springwatch, 2 positions) — New Jersey Audubon, Cape May Point, NJ"
       }
-    ]
+    ],
+    "housing_provided": false,
+    "start_date": "2027-03-01",
+    "relocation": "local"
   },
   {
     "type": "Service / Corps",
@@ -185487,7 +185504,10 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120495",
         "label": "🔗 SCA Education Steward, Allegany Region — Student Conservation Association (New York State Parks Corps), Salamanca, NY"
       }
-    ]
+    ],
+    "housing_provided": false,
+    "start_date": "2027-01-25",
+    "relocation": "local"
   },
   {
     "type": "Service / Corps",
@@ -185525,7 +185545,10 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120497",
         "label": "🔗 SCA Education Steward, Mine Kill State Park — Student Conservation Association (New York State Parks Corps), North Blenheim, NY"
       }
-    ]
+    ],
+    "housing_provided": true,
+    "start_date": "2027-01-25",
+    "relocation": "local"
   },
   {
     "type": "Service / Corps",
@@ -185563,7 +185586,10 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120498",
         "label": "🔗 SCA Education Steward, Niagara Falls State Park Complex — Student Conservation Association (New York State Parks Corps), Niagara Falls, NY"
       }
-    ]
+    ],
+    "housing_provided": false,
+    "start_date": "2027-01-25",
+    "relocation": "local"
   },
   {
     "type": "Service / Corps",
@@ -185601,7 +185627,10 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120499",
         "label": "🔗 SCA Ladders to the Outdoors Program Steward, Niagara Region — Student Conservation Association (New York State Parks Corps), Niagara Falls, NY"
       }
-    ]
+    ],
+    "housing_provided": false,
+    "start_date": "2027-01-25",
+    "relocation": "local"
   },
   {
     "type": "Career Position",
@@ -185639,7 +185668,10 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120445",
         "label": "🔗 Onboard Programs Coordinator — Hudson River Sloop Clearwater, Beacon, NY"
       }
-    ]
+    ],
+    "housing_provided": false,
+    "start_date": "2027-03-15",
+    "relocation": "local"
   },
   {
     "type": "Service / Corps",
@@ -185677,7 +185709,9 @@
         "href": "https://ctconservation.org/job-opportunity/cwcc-americorps-trail-crew-member/",
         "label": "🔗 CWCC AmeriCorps Trail Crew Member — Connecticut Forest and Park Association (Connecticut Woodlands Conservation Corps), Middletown, CT"
       }
-    ]
+    ],
+    "housing_provided": false,
+    "relocation": "local"
   },
   {
     "type": "Service / Corps",
@@ -185715,7 +185749,9 @@
         "href": "https://ctconservation.org/job-opportunity/cwcc-americorps-assistant-trail-crew-leader/",
         "label": "🔗 CWCC AmeriCorps Assistant Trail Crew Leader — Connecticut Forest and Park Association (Connecticut Woodlands Conservation Corps), Middletown, CT"
       }
-    ]
+    ],
+    "housing_provided": false,
+    "relocation": "local"
   },
   {
     "type": "Service / Corps",
@@ -185753,7 +185789,9 @@
         "href": "https://ctconservation.org/job-opportunity/cwcc-americorps-trail-crew-leader/",
         "label": "🔗 CWCC AmeriCorps Trail Crew Leader — Connecticut Forest and Park Association (Connecticut Woodlands Conservation Corps), Middletown, CT"
       }
-    ]
+    ],
+    "housing_provided": false,
+    "relocation": "local"
   },
   {
     "type": "Career Position",
@@ -185789,7 +185827,9 @@
         "href": "https://massland.org/resources/job-board/woodlands-program-and-outreach-coordinator",
         "label": "🔗 Woodlands Program and Outreach Coordinator — Franklin Land Trust, Shelburne Falls, MA"
       }
-    ]
+    ],
+    "housing_provided": false,
+    "relocation": "local"
   },
   {
     "type": "Career Position",
@@ -185826,7 +185866,9 @@
         "href": "https://www.governmentjobs.com/careers/pabureau/jobs/5580842/environmental-education-specialist-buchanan-forest-district",
         "label": "🔗 Environmental Education Specialist, Buchanan Forest District — Pennsylvania Department of Conservation and Natural Resources, McConnellsburg, PA"
       }
-    ]
+    ],
+    "housing_provided": false,
+    "relocation": "local"
   },
   {
     "type": "Career Position",
@@ -185863,7 +185905,9 @@
         "href": "https://apply.workable.com/hudson-highlands-land-trust/j/E3BA8D41AE/",
         "label": "🔗 Conservation Easement Steward — Hudson Highlands Land Trust, Garrison, NY"
       }
-    ]
+    ],
+    "housing_provided": false,
+    "relocation": "local"
   },
   {
     "type": "Career Position",
@@ -185900,6 +185944,710 @@
         "href": "https://weconservepa.org/jobs/conservation-operations-coordinator/",
         "label": "🔗 Conservation & Operations Coordinator — Foundation for Sustainable Forests, Northwestern Pennsylvania, PA"
       }
-    ]
+    ],
+    "housing_provided": false,
+    "relocation": "local"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "West Coast / Pacific",
+    "id": "item-4621",
+    "title": "Environmental Scientist — Klamath salmonid monitoring",
+    "org": "California Department of Fish and Wildlife · Siskiyou County, CA",
+    "location": "Siskiyou County, CA",
+    "deadline": "January 7, 2027",
+    "deadline_date": "2027-01-07",
+    "badge": "Strong fit",
+    "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=544283",
+    "metaLine": "Siskiyou County, CA · career · $4,551 - $9,787 per month · by Jan 7",
+    "body": "California civil service; the class requires meeting its minimum qualifications (CalCareers exam/list eligibility may apply). No housing mentioned. Klamath Watershed Program role conducting juvenile salmonid monitoring and technical assistance. Published pay: $4,551 - $9,787 per month. Apply by January 7, 2027.",
+    "desc": "Field monitoring in a watershed restoration setting matches her ecology and water interests.",
+    "pills": [
+      "CA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$4,551 - $9,787 per month",
+    "url_label": "Environmental Scientist — Klamath salmonid monitoring",
+    "links": [
+      {
+        "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=544283",
+        "label": "🔗 Environmental Scientist — Klamath salmonid monitoring"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "unknown"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "West Coast / Pacific",
+    "id": "item-4622",
+    "title": "Environmental Scientist — spill prevention and contaminated site cleanup",
+    "org": "CDFW Office of Spill Prevention and Response · West Sacramento, CA",
+    "location": "West Sacramento, CA",
+    "deadline": "January 12, 2027",
+    "deadline_date": "2027-01-12",
+    "badge": "Strong fit",
+    "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=544287",
+    "metaLine": "West Sacramento, CA · career · $4,551 - $9,787 per month · by Jan 12",
+    "body": "California civil service; the class requires meeting its minimum qualifications (CalCareers exam/list eligibility may apply). No housing mentioned. Oversees contaminated site cleanup with state and federal partners to protect California wildlife. Published pay: $4,551 - $9,787 per month. Apply by January 12, 2027.",
+    "desc": "Her trace-metal sediment contamination capstone is directly relevant.",
+    "pills": [
+      "CA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$4,551 - $9,787 per month",
+    "url_label": "Environmental Scientist — spill prevention and contaminated site cleanup",
+    "links": [
+      {
+        "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=544287",
+        "label": "🔗 Environmental Scientist — spill prevention and contaminated site cleanup"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "unknown"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "West Coast / Pacific",
+    "id": "item-4623",
+    "title": "Fisheries Biologist (Environmental Scientist) — Eastern Sierra fish and amphibian management",
+    "org": "California Department of Fish and Wildlife · Bishop, CA",
+    "location": "Bishop, CA",
+    "deadline": "January 5, 2027",
+    "deadline_date": "2027-01-05",
+    "badge": "Strong fit",
+    "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=543978",
+    "metaLine": "Bishop, CA · career · $4,551 - $9,787 per month · by Jan 5",
+    "body": "California civil service; the class requires meeting its minimum qualifications (CalCareers exam/list eligibility may apply). No housing mentioned. Conducts fisheries and amphibian management in Inyo and Mono counties under a supervising Senior Environmental Scientist. Published pay: $4,551 - $9,787 per month. Apply by January 5, 2027.",
+    "desc": "Entry environmental scientist class with hands-on wildlife fieldwork.",
+    "pills": [
+      "CA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$4,551 - $9,787 per month",
+    "url_label": "Fisheries Biologist (Environmental Scientist) — Eastern Sierra fish and amphibian management",
+    "links": [
+      {
+        "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=543978",
+        "label": "🔗 Fisheries Biologist (Environmental Scientist) — Eastern Sierra fish and amphibian management"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "unknown"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "West Coast / Pacific",
+    "id": "item-4624",
+    "title": "GHG Emissions and Monitoring Specialist (Environmental Scientist) — California Department of Forestry and Fire Protection (CAL FIRE), Sacramento, CA",
+    "org": "California Department of Forestry and Fire Protection (CAL FIRE) · Sacramento, CA",
+    "location": "Sacramento, CA",
+    "deadline": "January 21, 2027",
+    "deadline_date": "2027-01-21",
+    "badge": "Good fit",
+    "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=543827",
+    "metaLine": "Sacramento, CA · career · $4,551 - $9,787 per month · by Jan 21",
+    "body": "California civil service; the class requires meeting its minimum qualifications (CalCareers exam/list eligibility may apply). No housing mentioned. Environmental Scientist classification position focused on greenhouse gas emissions and monitoring. Published pay: $4,551 - $9,787 per month. Apply by January 21, 2027.",
+    "desc": "Uses her environmental monitoring and GIS skills.",
+    "pills": [
+      "CA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$4,551 - $9,787 per month",
+    "url_label": "GHG Emissions and Monitoring Specialist (Environmental Scientist) — California Department of Forestry and Fire Protection (CAL FIRE), Sacramento, CA",
+    "links": [
+      {
+        "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=543827",
+        "label": "🔗 GHG Emissions and Monitoring Specialist (Environmental Scientist) — California Department of Forestry and Fire Protection (CAL FIRE), Sacramento, CA"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "unknown"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "West Coast / Pacific",
+    "id": "item-4625",
+    "title": "Forestry Technician — Seed Division Operations",
+    "org": "California Department of Forestry and Fire Protection (CAL FIRE) · Yolo County, CA",
+    "location": "Yolo County, CA",
+    "deadline": "January 5, 2027",
+    "deadline_date": "2027-01-05",
+    "badge": "Good fit",
+    "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=544083",
+    "metaLine": "Yolo County, CA · career · $4,148 - $5,879 per month · by Jan 5",
+    "body": "CAL FIRE seed operations position in the Forestry Technician class; check the class specification for minimum qualifications. No housing mentioned. Published pay: $4,148 - $5,879 per month. Apply by January 5, 2027.",
+    "desc": "Seed and reforestation work supports ecological restoration experience.",
+    "pills": [
+      "CA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$4,148 - $5,879 per month",
+    "url_label": "Forestry Technician — Seed Division Operations",
+    "links": [
+      {
+        "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=544083",
+        "label": "🔗 Forestry Technician — Seed Division Operations"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "unknown"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "West Coast / Pacific",
+    "id": "item-4626",
+    "title": "Forestry Aide — California Department of Forestry and Fire Protection (CAL FIRE), Sacramento County, CA",
+    "org": "California Department of Forestry and Fire Protection (CAL FIRE) · Sacramento County, CA",
+    "location": "Sacramento County, CA",
+    "deadline": "January 16, 2027",
+    "deadline_date": "2027-01-16",
+    "badge": "Good fit",
+    "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=543020",
+    "metaLine": "Sacramento County, CA · career · $3,744 - $4,630 per month · by Jan 16",
+    "body": "Non-testing classification: anyone meeting the minimum qualifications may apply. No housing mentioned. Published pay: $3,744 - $4,630 per month. Apply by January 16, 2027.",
+    "desc": "Low-barrier entry into state natural resource service.",
+    "pills": [
+      "CA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$3,744 - $4,630 per month",
+    "url_label": "Forestry Aide — California Department of Forestry and Fire Protection (CAL FIRE), Sacramento County, CA",
+    "links": [
+      {
+        "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=543020",
+        "label": "🔗 Forestry Aide — California Department of Forestry and Fire Protection (CAL FIRE), Sacramento County, CA"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "unknown"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "West Coast / Pacific",
+    "id": "item-4627",
+    "title": "Nutria Eradication Technician (Fish and Wildlife Technician) — California Department of Fish and Wildlife, Merced County, CA",
+    "org": "California Department of Fish and Wildlife · Merced County, CA",
+    "location": "Merced County, CA",
+    "deadline": "January 4, 2027",
+    "deadline_date": "2027-01-04",
+    "badge": "Strong fit",
+    "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=543765",
+    "metaLine": "Merced County, CA · career · $3,999 - $5,196 per month · by Jan 4",
+    "body": "Crew role surveying for, detecting and trapping invasive nutria in wetlands. No housing mentioned. Published pay: $3,999 - $5,196 per month. Apply by January 4, 2027.",
+    "desc": "Her trapping and camera monitoring experience maps closely onto this work.",
+    "pills": [
+      "CA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$3,999 - $5,196 per month",
+    "url_label": "Nutria Eradication Technician (Fish and Wildlife Technician) — California Department of Fish and Wildlife, Merced County, CA",
+    "links": [
+      {
+        "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=543765",
+        "label": "🔗 Nutria Eradication Technician (Fish and Wildlife Technician) — California Department of Fish and Wildlife, Merced County, CA"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "unknown"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "West Coast / Pacific",
+    "id": "item-4628",
+    "title": "Pest Prevention Assistant II — biological control program",
+    "org": "California Department of Food and Agriculture · Monterey County, CA",
+    "location": "Monterey County, CA",
+    "deadline": "January 10, 2027",
+    "deadline_date": "2027-01-10",
+    "badge": "Good fit",
+    "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=544017",
+    "metaLine": "Monterey County, CA · career · $3,552 - $4,292 per month · by Jan 10",
+    "body": "12-month limited-term position (may extend or become permanent) doing field and lab rearing, survey, detection and control work for the Biological Control Program. No housing mentioned. Published pay: $3,552 - $4,292 per month. Apply by January 10, 2027.",
+    "desc": "Entry-level field and lab science with survey methods.",
+    "pills": [
+      "CA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$3,552 - $4,292 per month",
+    "url_label": "Pest Prevention Assistant II — biological control program",
+    "links": [
+      {
+        "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=544017",
+        "label": "🔗 Pest Prevention Assistant II — biological control program"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "unknown"
+  },
+  {
+    "type": "Internship",
+    "cat": "Internships",
+    "src": "erin_internships.html",
+    "src_label": "Internships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "West Coast / Pacific",
+    "id": "item-4629",
+    "title": "Interpretive Naturalist Intern — Mount St. Helens Visitor Center",
+    "org": "Washington State Parks and Recreation Commission · Castle Rock, WA",
+    "location": "Castle Rock, WA",
+    "deadline": "January 31, 2027",
+    "deadline_date": "2027-01-31",
+    "badge": "Good fit",
+    "url": "https://www.governmentjobs.com/careers/washington/jobs/5573723/interpretive-naturalist-intern-mount-st-helens-visitor-center",
+    "metaLine": "Castle Rock, WA · internship · by Jan 31",
+    "body": "Open to recent graduates or current students in natural resources, geology, ecology or related fields; driver license and own transportation required. First review is Jan 31, 2027 and it stays open until filled; the posting mentions USFS housing at a nominal rate. Pay/stipend not published on the posting. Start: As early as June 2027. Apply by January 31, 2027.",
+    "desc": "A recent-graduate internship in a volcanic landscape recovery setting.",
+    "pills": [
+      "WA",
+      "internship"
+    ],
+    "employer_type": "government",
+    "start": "As early as June 2027",
+    "url_label": "Interpretive Naturalist Intern — Mount St. Helens Visitor Center",
+    "links": [
+      {
+        "href": "https://www.governmentjobs.com/careers/washington/jobs/5573723/interpretive-naturalist-intern-mount-st-helens-visitor-center",
+        "label": "🔗 Interpretive Naturalist Intern — Mount St. Helens Visitor Center"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "unknown"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Alaska, Hawaii & Territories",
+    "id": "item-4630",
+    "title": "Environmental Health Specialist II — Lihue, Kauai",
+    "org": "State of Hawaii (vacancies with Department of Agriculture and Biosecurity) · Lihue, HI",
+    "location": "Lihue, HI",
+    "deadline": "Rolling / open until filled",
+    "badge": "Strong fit",
+    "url": "https://www.governmentjobs.com/careers/hawaii/jobs/5545147/environmental-health-specialist-ii-lihue-kauai",
+    "metaLine": "Lihue, HI · career · $4,725.00 - $6,728.00 Monthly · rolling",
+    "body": "Continuous recruitment requiring a bachelor's in environmental science or another science with college algebra; some positions need a driver license. No housing mentioned. Published pay: $4,725.00 - $6,728.00 Monthly. Deadline: Rolling / open until filled.",
+    "desc": "Her environmental science BS matches the listed majors.",
+    "pills": [
+      "HI",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$4,725.00 - $6,728.00 Monthly",
+    "url_label": "Environmental Health Specialist II — Lihue, Kauai",
+    "links": [
+      {
+        "href": "https://www.governmentjobs.com/careers/hawaii/jobs/5545147/environmental-health-specialist-ii-lihue-kauai",
+        "label": "🔗 Environmental Health Specialist II — Lihue, Kauai"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "lead"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Alaska, Hawaii & Territories",
+    "id": "item-4631",
+    "title": "PCSU INRMP Restoration Assistant — RCUH / Pacific Cooperative Studies Unit, Oahu, HI",
+    "org": "RCUH / Pacific Cooperative Studies Unit · Oahu, HI",
+    "location": "Oahu, HI",
+    "deadline": "January 5, 2027",
+    "deadline_date": "2027-01-05",
+    "badge": "Good fit",
+    "url": "https://hr.rcuh.com/psc/hcmprd_exapp/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&SiteId=1&JobOpeningId=226802&PostingSeq=1",
+    "metaLine": "Oahu, HI · career · $3,902.00 per month · by Jan 5",
+    "body": "Restoration and natural resource management assistant requiring 1-3 years of natural resource experience (high school minimum). No housing mentioned. Published pay: $3,902.00 per month. Apply by January 5, 2027.",
+    "desc": "Restoration fieldwork that her AmeriCorps and field experience can support.",
+    "pills": [
+      "HI",
+      "career"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$3,902.00 per month",
+    "url_label": "PCSU INRMP Restoration Assistant — RCUH / Pacific Cooperative Studies Unit, Oahu, HI",
+    "links": [
+      {
+        "href": "https://hr.rcuh.com/psc/hcmprd_exapp/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&SiteId=1&JobOpeningId=226802&PostingSeq=1",
+        "label": "🔗 PCSU INRMP Restoration Assistant — RCUH / Pacific Cooperative Studies Unit, Oahu, HI"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "unknown"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Alaska, Hawaii & Territories",
+    "id": "item-4632",
+    "title": "MKWP Field Crew Leader (Fencing) — RCUH / Pacific Cooperative Studies Unit, Maui, HI",
+    "org": "RCUH / Pacific Cooperative Studies Unit · Maui, HI",
+    "location": "Maui, HI",
+    "deadline": "January 15, 2027",
+    "deadline_date": "2027-01-15",
+    "badge": "Reach",
+    "url": "https://hr.rcuh.com/psc/hcmprd_exapp/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&SiteId=1&JobOpeningId=226724&PostingSeq=1",
+    "metaLine": "Maui, HI · career · $3,788.00 - $4,414.00 per month · by Jan 15",
+    "body": "Leads watershed fencing and invasive species field work; requires 1-3 years of paid natural resource or construction experience. No housing mentioned. Published pay: $3,788.00 - $4,414.00 per month. Apply by January 15, 2027.",
+    "desc": "Watershed protection fieldwork, if her paid field experience meets the minimum.",
+    "pills": [
+      "HI",
+      "career"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$3,788.00 - $4,414.00 per month",
+    "url_label": "MKWP Field Crew Leader (Fencing) — RCUH / Pacific Cooperative Studies Unit, Maui, HI",
+    "links": [
+      {
+        "href": "https://hr.rcuh.com/psc/hcmprd_exapp/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&SiteId=1&JobOpeningId=226724&PostingSeq=1",
+        "label": "🔗 MKWP Field Crew Leader (Fencing) — RCUH / Pacific Cooperative Studies Unit, Maui, HI"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "unknown"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "West Coast / Pacific",
+    "id": "item-4634",
+    "title": "Conservation Research Technician, 2027 season — Institute for Applied Ecology, Corvallis, OR",
+    "org": "Institute for Applied Ecology · Corvallis, OR",
+    "location": "Corvallis, OR",
+    "deadline": "January 3, 2027",
+    "deadline_date": "2027-01-03",
+    "badge": "Strong fit",
+    "url": "https://appliedeco.org/wp-content/uploads/CR-Technician-2027-1.pdf",
+    "metaLine": "Corvallis, OR · career · $21.25/hr · by Jan 3",
+    "body": "Seasonal field crew technician for rare plant conservation research; minimum qualifications are general field abilities. No housing mentioned. Published pay: $21.25/hr. Start: 2027-04-21. Apply by January 3, 2027.",
+    "desc": "Entry-level restoration ecology fieldwork.",
+    "pills": [
+      "OR",
+      "career"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$21.25/hr",
+    "start": "2027-04-21",
+    "url_label": "Conservation Research Technician, 2027 season — Institute for Applied Ecology, Corvallis, OR",
+    "links": [
+      {
+        "href": "https://appliedeco.org/wp-content/uploads/CR-Technician-2027-1.pdf",
+        "label": "🔗 Conservation Research Technician, 2027 season — Institute for Applied Ecology, Corvallis, OR"
+      }
+    ],
+    "housing_provided": false,
+    "start_date": "2027-04-21",
+    "relocation": "lead"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "West Coast / Pacific",
+    "id": "item-4635",
+    "title": "Park Ranger (Visitor Services Specialist), GS-7 — U.S. Fish and Wildlife Service, Tulelake, CA",
+    "org": "U.S. Fish and Wildlife Service · Tulelake, CA",
+    "location": "Tulelake, CA",
+    "deadline": "January 5, 2027",
+    "deadline_date": "2027-01-05",
+    "badge": "Good fit",
+    "url": "https://www.usajobs.gov/job/896751700",
+    "metaLine": "Tulelake, CA · career · $50,460 - $65,599 per year · by Jan 5",
+    "body": "Term appointment (up to 13 months, extendable to four years) open to the public; Superior Academic Achievement can qualify a bachelor's holder. No housing mentioned in the search summary. Published pay: $50,460 - $65,599 per year. Apply by January 5, 2027.",
+    "desc": "Her 3.73 GPA may qualify her for GS-7 and gets her into USFWS.",
+    "pills": [
+      "CA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$50,460 - $65,599 per year",
+    "url_label": "Park Ranger (Visitor Services Specialist), GS-7 — U.S. Fish and Wildlife Service, Tulelake, CA",
+    "links": [
+      {
+        "href": "https://www.usajobs.gov/job/896751700",
+        "label": "🔗 Park Ranger (Visitor Services Specialist), GS-7 — U.S. Fish and Wildlife Service, Tulelake, CA"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "unknown"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southeast & Appalachia",
+    "id": "item-4636",
+    "title": "Interpretive Ranger - Wormsloe State Historic Site — Georgia Department of Natural Resources, Savannah, GA",
+    "org": "Georgia Department of Natural Resources · Savannah, GA",
+    "location": "Savannah, GA",
+    "deadline": "January 6, 2027",
+    "deadline_date": "2027-01-06",
+    "badge": "Good fit",
+    "url": "https://dnrintranet.org/sites/default/files/dnrnet/pdf/DNR_Vacancy_Announcement.pdf?jr=00185264",
+    "metaLine": "Savannah, GA · career · $41,895.00 entry salary · by Jan 6",
+    "body": "Conducts tours, workshops and school programs and maintains historical, scientific and nature displays and grounds. Accepts a bachelor's degree in natural resource management, environmental science, historical preservation or related field. Listed on page 13 of the DNR vacancy announcement; apply by emailing a DNR application. Published pay: $41,895.00 entry salary. Apply by January 6, 2027.",
+    "desc": "Her environmental science degree meets the minimum directly.",
+    "pills": [
+      "GA",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$41,895.00 entry salary",
+    "url_label": "Interpretive Ranger - Wormsloe State Historic Site — Georgia Department of Natural Resources, Savannah, GA",
+    "links": [
+      {
+        "href": "https://dnrintranet.org/sites/default/files/dnrnet/pdf/DNR_Vacancy_Announcement.pdf?jr=00185264",
+        "label": "🔗 Interpretive Ranger - Wormsloe State Historic Site — Georgia Department of Natural Resources, Savannah, GA"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "local"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southeast & Appalachia",
+    "id": "item-4637",
+    "title": "Environmental Educator — James River Association, Williamsburg, VA",
+    "org": "James River Association · Williamsburg, VA",
+    "location": "Williamsburg, VA",
+    "deadline": "January 4, 2027",
+    "deadline_date": "2027-01-04",
+    "badge": "Strong fit",
+    "url": "https://vcnva.org/wp-content/uploads/2026/12/JRA-Job-Description_Environmental-Educator.pdf",
+    "metaLine": "Williamsburg, VA · career · $45,000-55,000 · by Jan 4",
+    "body": "Entry-level, full-time position delivering river-based education programs from Williamsburg and Hampton, including gear and fleet upkeep. Paddling and boat skills and experience leading groups are sought. Published pay: $45,000-55,000. Apply by January 4, 2027.",
+    "desc": "A James River watershed non-profit close to Richmond, though the work is education rather than research.",
+    "pills": [
+      "VA",
+      "career"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$45,000-55,000",
+    "url_label": "Environmental Educator — James River Association, Williamsburg, VA",
+    "links": [
+      {
+        "href": "https://vcnva.org/wp-content/uploads/2026/12/JRA-Job-Description_Environmental-Educator.pdf",
+        "label": "🔗 Environmental Educator — James River Association, Williamsburg, VA"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "local"
+  },
+  {
+    "type": "Internship",
+    "cat": "Internships",
+    "src": "erin_internships.html",
+    "src_label": "Internships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southeast & Appalachia",
+    "id": "item-4638",
+    "title": "Randal Fellowship Program (Summer 2027) — Piedmont Environmental Council, Warrenton, VA",
+    "org": "Piedmont Environmental Council · Warrenton, VA",
+    "location": "Warrenton, VA",
+    "deadline": "February 11, 2027",
+    "deadline_date": "2027-02-11",
+    "badge": "Top recommendation",
+    "url": "https://www.pecva.org/about/fellowship/eligibility-and-application/",
+    "metaLine": "Warrenton, VA · internship · $325 weekly stipend plus housing · by Feb 11",
+    "body": "Eight-week hybrid fellowship (June 7 - July 30, 2027) covering land conservation, habitat restoration, GIS and fieldwork, with a research practicum. Open to juniors, seniors, graduate students and recent college graduates; no age limit stated; U.S. citizens 18+. Published pay: $325 weekly stipend plus housing during the in-person weeks and travel reimbursement. Start: June 7, 2027. Apply by February 11, 2027.",
+    "desc": "Land conservation and GIS experience with housing provided, open to recent graduates.",
+    "pills": [
+      "VA",
+      "internship"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$325 weekly stipend plus housing during the in-person weeks and travel reimbursement",
+    "start": "June 7, 2027",
+    "url_label": "Randal Fellowship Program (Summer 2027) — Piedmont Environmental Council, Warrenton, VA",
+    "links": [
+      {
+        "href": "https://www.pecva.org/about/fellowship/eligibility-and-application/",
+        "label": "🔗 Randal Fellowship Program (Summer 2027) — Piedmont Environmental Council, Warrenton, VA"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "local"
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Southeast & Appalachia",
+    "id": "item-4639",
+    "title": "Environmental Compliance Specialist (Air Protection Branch pool) — Georgia Environmental Protection Division, Atlanta, GA",
+    "org": "Georgia Environmental Protection Division · Atlanta, GA",
+    "location": "Atlanta, GA",
+    "deadline": "Rolling / open until filled",
+    "badge": "Reach",
+    "url": "https://dnrintranet.org/sites/default/files/dnrnet/pdf/DNR_Vacancy_Announcement.pdf?jr=JR0000008693",
+    "metaLine": "Atlanta, GA · career · rolling",
+    "body": "Georgia EPD continuous-recruitment pool for Environmental Compliance Specialists in the Air Protection Branch (JR0000008693). Listed under EPD Continuous Recruitment in the DNR vacancy announcement; grade, pay and minimum qualifications are on the linked state application rather than in the PDF. Pay/stipend not published on the posting. Deadline: Rolling / open until filled.",
+    "desc": "A standing pool that commonly suits environmental science graduates; confirm the minimum qualifications.",
+    "pills": [
+      "GA",
+      "career"
+    ],
+    "employer_type": "government",
+    "url_label": "Environmental Compliance Specialist (Air Protection Branch pool) — Georgia Environmental Protection Division, Atlanta, GA",
+    "links": [
+      {
+        "href": "https://dnrintranet.org/sites/default/files/dnrnet/pdf/DNR_Vacancy_Announcement.pdf?jr=JR0000008693",
+        "label": "🔗 Environmental Compliance Specialist (Air Protection Branch pool) — Georgia Environmental Protection Division, Atlanta, GA"
+      }
+    ],
+    "housing_provided": false,
+    "relocation": "local"
   }
 ]
