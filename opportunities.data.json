@@ -115764,7 +115764,8 @@
         "href": "https://ecoworks.eco.ca/jobs/794242139-junior-environmental-scientist-windsor-london",
         "label": "🔗 Junior Environmental Scientist (Windsor/London) — Dillon Consulting, London, ON"
       }
-    ]
+    ],
+    "pay": "CAD $50,000–$75,000 per year"
   },
   {
     "type": "Career Position",
@@ -122809,7 +122810,8 @@
         "href": "https://www.governmentjobs.com/careers/hawaii/jobs/5222237/noxious-weed-specialist-iii-and-iv-hawaii-island-ohhi",
         "label": "🔗 Noxious Weed Specialist III and IV — Hawaii Department of Agriculture and Biosecurity, Hawaii Island (Kona), HI"
       }
-    ]
+    ],
+    "pay": "$5,107–$6,221 per month (level III); $5,527–$6,728 per month (level IV)"
   },
   {
     "type": "Career Position",
@@ -125744,7 +125746,8 @@
         "href": "https://zintellect.com/Opportunity/Details/DOE-Scholars-2027-Gen",
         "label": "🔗 DOE Scholars Program 2027 — US Department of Energy (via ORISE), Multiple DOE sites"
       }
-    ]
+    ],
+    "pay": "From $750 per week for graduate students and postgraduates; relocation up to $1,000 for eligible participants"
   },
   {
     "type": "Career Position",
@@ -138153,7 +138156,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120632",
         "label": "🔗 USDA-FS Forestry Research Fellow — Oak Ridge Associated Universities (ORAU), Olympia, WA"
       }
-    ]
+    ],
+    "pay": "$4,300–$5,000 per month stipend"
   },
   {
     "type": "Career Position",
@@ -143579,7 +143583,8 @@
         "href": "https://ecoworks.eco.ca/jobs/832712771-junior-environmental-scientist-1-year-term",
         "label": "🔗 Junior Environmental Scientist (1 Year Term) — Orano Canada, Saskatoon, SK"
       }
-    ]
+    ],
+    "pay": "CAD $32.71–$36.07 per hour"
   },
   {
     "type": "Career Position",
@@ -170116,7 +170121,8 @@
       }
     ],
     "housing_provided": false,
-    "relocation": "local"
+    "relocation": "local",
+    "pay": "$12.00 per hour"
   },
   {
     "type": "Career Position",
@@ -172591,7 +172597,8 @@
     ],
     "housing_provided": true,
     "relocation": "local",
-    "benefits": "Housing provided (per the posting)"
+    "benefits": "Housing provided (per the posting)",
+    "pay": "$14.50 per hour, including lodging"
   },
   {
     "type": "Internship",
@@ -178502,7 +178509,8 @@
       }
     ],
     "housing_provided": false,
-    "relocation": "unknown"
+    "relocation": "unknown",
+    "pay": "$19.65 per hour, plus dormitory-style housing at no cost"
   },
   {
     "type": "Career Position",
@@ -185817,6 +185825,80 @@
       {
         "href": "https://www.governmentjobs.com/careers/pabureau/jobs/5580842/environmental-education-specialist-buchanan-forest-district",
         "label": "🔗 Environmental Education Specialist, Buchanan Forest District — Pennsylvania Department of Conservation and Natural Resources, McConnellsburg, PA"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Northeast",
+    "id": "item-4617",
+    "title": "Conservation Easement Steward — Hudson Highlands Land Trust, Garrison, NY",
+    "org": "Hudson Highlands Land Trust · Garrison, NY",
+    "location": "Garrison, NY",
+    "deadline": "March 1, 2027",
+    "deadline_date": "2027-03-01",
+    "badge": "Strong fit",
+    "url": "https://apply.workable.com/hudson-highlands-land-trust/j/E3BA8D41AE/",
+    "metaLine": "Garrison, NY · career · $62,500 - $66,000 (commensurate  · by Mar 1",
+    "body": "Full-time, on-site steward for the land trust's conservation easement portfolio (about 94 properties): monitoring visits, aerial imagery review, reports, violation response and ArcGIS mapping. Requirements are a high school diploma or college degree with interest in land management, ecology or environmental science, ArcGIS and GPS skills and a driver's license. The posting does not mention housing. Published Dec 21 2026; the deadline is the one shown on the Land Trust Alliance job board. Published pay: $62,500 - $66,000 (commensurate with experience), plus benefits. Apply by March 1, 2027.",
+    "desc": "Her environmental science degree and GIS mapping skills match the listed requirements, and no minimum years of experience are stated.",
+    "pills": [
+      "NY",
+      "career"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$62,500 - $66,000 (commensurate with experience), plus benefits",
+    "url_label": "Conservation Easement Steward — Hudson Highlands Land Trust, Garrison, NY",
+    "links": [
+      {
+        "href": "https://apply.workable.com/hudson-highlands-land-trust/j/E3BA8D41AE/",
+        "label": "🔗 Conservation Easement Steward — Hudson Highlands Land Trust, Garrison, NY"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Northeast",
+    "id": "item-4618",
+    "title": "Conservation & Operations Coordinator — Foundation for Sustainable Forests, Northwestern Pennsylvania, PA",
+    "org": "Foundation for Sustainable Forests · Northwestern Pennsylvania, PA",
+    "location": "Northwestern Pennsylvania, PA",
+    "deadline": "December 31, 2026",
+    "deadline_date": "2026-12-31",
+    "badge": "Good fit",
+    "url": "https://weconservepa.org/jobs/conservation-operations-coordinator/",
+    "metaLine": "Northwestern Pennsylvania, PA · career · $48,000-$56,000 anticipated rang · by Dec 31",
+    "body": "One of two full-time employees at a forest conservation non-profit; coordinates land conservation projects and stewardship of conserved lands, with a substantial share of grant, donor, communications and event work. Primarily remote with weekly in-person meetings and periodic fieldwork in northwestern Pennsylvania. Requires a bachelor's degree or equivalent experience and GIS experience; no housing mentioned. Published pay: $48,000-$56,000 anticipated range, plus health insurance and Simple IRA match. Apply by December 31, 2026.",
+    "desc": "Environmental science and GIS meet the stated requirements for an entry-accessible land conservation role, though much of the work is fundraising and outreach.",
+    "pills": [
+      "PA",
+      "career"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$48,000-$56,000 anticipated range, plus health insurance and Simple IRA match",
+    "url_label": "Conservation & Operations Coordinator — Foundation for Sustainable Forests, Northwestern Pennsylvania, PA",
+    "links": [
+      {
+        "href": "https://weconservepa.org/jobs/conservation-operations-coordinator/",
+        "label": "🔗 Conservation & Operations Coordinator — Foundation for Sustainable Forests, Northwestern Pennsylvania, PA"
       }
     ]
   }
