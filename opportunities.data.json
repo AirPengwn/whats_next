@@ -139249,14 +139249,13 @@
       "label": "✨ New — December 8, 2026"
     },
     "cycle": "current",
-    "deadline_kind": "fixed",
+    "deadline_kind": "rolling",
     "region": "Southeast & Appalachia",
     "id": "item-3367",
     "title": "Habitat Specialist II (Albany, GA) — Pheasants Forever and Quail Forever, Albany, GA",
     "org": "Pheasants Forever and Quail Forever · Albany, GA",
     "location": "Albany, GA",
-    "deadline": "December 23, 2026",
-    "deadline_date": "2026-12-23",
+    "deadline": "Rolling / open until filled",
     "badge": "Good fit",
     "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120381",
     "metaLine": "Albany, GA · career · $40,000 to $42,000 per year · by Dec 23",
@@ -139275,7 +139274,8 @@
         "href": "https://jobs.rwfm.tamu.edu/view-job/?id=120381",
         "label": "🔗 Habitat Specialist II (Albany, GA) — Pheasants Forever and Quail Forever, Albany, GA"
       }
-    ]
+    ],
+    "url2": "https://pheasantsforever.applytojob.com/apply/dyOKIK5cGQ/Habitat-Specialist-II"
   },
   {
     "type": "Career Position",
@@ -180096,43 +180096,6 @@
     ]
   },
   {
-    "type": "Internship",
-    "cat": "Internships",
-    "src": "erin_internships.html",
-    "src_label": "Internships",
-    "status": {
-      "kind": "s-new",
-      "label": "✨ New — December 29, 2026"
-    },
-    "cycle": "current",
-    "deadline_kind": "fixed",
-    "region": "Midwest & Great Plains",
-    "id": "item-4461",
-    "title": "Summer Ecological Restoration Internship (Empire-Sauk Chapter) — The Prairie Enthusiasts, Mt. Horeb, WI",
-    "org": "The Prairie Enthusiasts · Mt. Horeb, WI",
-    "location": "Mt. Horeb, WI",
-    "deadline": "February 8, 2027",
-    "deadline_date": "2027-02-08",
-    "badge": "Strong fit",
-    "url": "https://www.conservationjobboard.com/job-listing-summer-internship-mt-horeb-wisconsin/1250335068",
-    "metaLine": "Mt. Horeb, WI · internship · $17.5/hr · by Feb 8",
-    "body": "Do you seek field experience in natural area restoration and management? Several paid internships in ecological restoration are available through The Prairie Enthusiasts (Empire-Sauk Chapter). Work will be carried out at a few prairie and savanna preserves in southern Wisconsin. This is an… (Listing via Conservation Job Board, listed through 2027-02-08.). Published pay: $17.5/hr. Apply by February 8, 2027.",
-    "desc": "Paid prairie and savanna restoration internship in southern Wisconsin.",
-    "pills": [
-      "WI",
-      "internship"
-    ],
-    "employer_type": "non-profit",
-    "pay": "$17.5/hr",
-    "url_label": "Summer Ecological Restoration Internship (Empire-Sauk Chapter) — The Prairie Enthusiasts, Mt. Horeb, WI",
-    "links": [
-      {
-        "href": "https://www.conservationjobboard.com/job-listing-summer-internship-mt-horeb-wisconsin/1250335068",
-        "label": "🔗 Summer Ecological Restoration Internship (Empire-Sauk Chapter) — The Prairie Enthusiasts, Mt. Horeb, WI"
-      }
-    ]
-  },
-  {
     "type": "Career Position",
     "cat": "Career Positions",
     "src": "erin_jobs.html",
@@ -183927,6 +183890,743 @@
       {
         "href": "https://www.mycountyparks.com/Jobs/5849F454-2316-443E-8FB0-40B9FF13F106/Seasonal-Conservation-Aide-Summer-2027",
         "label": "🔗 Seasonal Conservation Aide Summer 2027 — Clay County Conservation Board, Clay County, IA"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southwest",
+    "id": "item-4575",
+    "title": "Research Assistant - marsh-bird surveys — Texas A&M University, Department of Biology, College Station, TX",
+    "org": "Texas A&M University, Department of Biology · College Station, TX",
+    "location": "College Station, TX",
+    "deadline": "January 29, 2027",
+    "deadline_date": "2027-01-29",
+    "badge": "Strong fit",
+    "url": "https://tamus.wd1.myworkdayjobs.com/TAMU_External/job/College-Station-TX/Research-Assistant_R-099747-2",
+    "metaLine": "College Station, TX · career · $25.00/hr · by Jan 29",
+    "body": "Seasonal full-time position (March 1 to August 15, 2027) conducting marsh-bird point counts and vegetation measurements at remote sites, with field coordination and data QA/QC. Requires a bachelor's degree or equivalent experience. Published pay: $25.00/hr. Start: March 1, 2027. Apply by January 29, 2027.",
+    "desc": "Wetland bird and vegetation surveys fit her delineation and monitoring skills.",
+    "pills": [
+      "TX",
+      "career"
+    ],
+    "employer_type": "university",
+    "pay": "$25.00/hr",
+    "start": "March 1, 2027",
+    "url_label": "Research Assistant - marsh-bird surveys — Texas A&M University, Department of Biology, College Station, TX",
+    "links": [
+      {
+        "href": "https://tamus.wd1.myworkdayjobs.com/TAMU_External/job/College-Station-TX/Research-Assistant_R-099747-2",
+        "label": "🔗 Research Assistant - marsh-bird surveys — Texas A&M University, Department of Biology, College Station, TX"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Southwest",
+    "id": "item-4576",
+    "title": "Research Assistant - wild pig damage mitigation field research — Texas A&M AgriLife Research, Institute of Renewable Natural Resources, College Station, TX",
+    "org": "Texas A&M AgriLife Research, Institute of Renewable Natural Resources · College Station, TX",
+    "location": "College Station, TX",
+    "deadline": "Rolling / open until filled",
+    "badge": "Strong fit",
+    "url": "https://tamus.wd1.myworkdayjobs.com/AgriLife_Research_External/job/College-Station-TX/Research-Assistant_R-099783-1",
+    "metaLine": "College Station, TX · career · rolling",
+    "body": "Wildlife field research on exclusion fencing for wild pig damage across eastern and southern Texas, including remote-camera monitoring, data entry and report writing. Requires a BS in rangeland, wildlife, natural resources, ecology or a related field. Pay/stipend not published on the posting. Deadline: Rolling / open until filled.",
+    "desc": "Her camera-trap and mammal fieldwork applies directly.",
+    "pills": [
+      "TX",
+      "career"
+    ],
+    "employer_type": "university",
+    "url_label": "Research Assistant - wild pig damage mitigation field research — Texas A&M AgriLife Research, Institute of Renewable Natural Resources, College Station, TX",
+    "links": [
+      {
+        "href": "https://tamus.wd1.myworkdayjobs.com/AgriLife_Research_External/job/College-Station-TX/Research-Assistant_R-099783-1",
+        "label": "🔗 Research Assistant - wild pig damage mitigation field research — Texas A&M AgriLife Research, Institute of Renewable Natural Resources, College Station, TX"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Southwest",
+    "id": "item-4577",
+    "title": "Park Ranger - Red Rock State Park — Arizona State Parks and Trails, Sedona, AZ",
+    "org": "Arizona State Parks and Trails · Sedona, AZ",
+    "location": "Sedona, AZ",
+    "deadline": "January 4, 2027",
+    "deadline_date": "2027-01-04",
+    "badge": "Good fit",
+    "url": "https://www.azstatejobs.gov/jobs/park-ranger-sedona-arizona-united-states-04f5399c-3df7-4a09-9d44-e14424eaf4b2",
+    "metaLine": "Sedona, AZ · career · $17.50 - $19.00 per hour · by Jan 4",
+    "body": "Full-time ranger position at Red Rock State Park; a bachelor's degree in natural resources or park management is listed among preferred qualifications. No housing is included. The posting text misprints the closing year as 2026; the portal header shows January 4, 2027. Published pay: $17.50 - $19.00 per hour. Apply by January 4, 2027.",
+    "desc": "Entry-level state land-management job where her degree is an advantage.",
+    "pills": [
+      "AZ",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$17.50 - $19.00 per hour",
+    "url_label": "Park Ranger - Red Rock State Park — Arizona State Parks and Trails, Sedona, AZ",
+    "links": [
+      {
+        "href": "https://www.azstatejobs.gov/jobs/park-ranger-sedona-arizona-united-states-04f5399c-3df7-4a09-9d44-e14424eaf4b2",
+        "label": "🔗 Park Ranger - Red Rock State Park — Arizona State Parks and Trails, Sedona, AZ"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Midwest & Great Plains",
+    "id": "item-4578",
+    "title": "Dove Banding Technicians (Seasonal) — North Dakota Game and Fish Department, Multiple Locations, ND",
+    "org": "North Dakota Game and Fish Department · Multiple Locations, ND",
+    "location": "Multiple Locations, ND",
+    "deadline": "January 31, 2027",
+    "deadline_date": "2027-01-31",
+    "badge": "Good fit",
+    "url": "https://gf.nd.gov/jobs/8831",
+    "metaLine": "Multiple Locations, ND · career · $13.50 - $18.75 per hour · by Jan 31",
+    "body": "Mourning dove trapping and banding, mid-June to mid-August. Applicants must be enrolled or a recent college graduate in a wildlife or natural resources program. Free housing at all locations (security deposit). Published pay: $13.50 - $18.75 per hour. Start: Mid-June 2027. Apply by January 31, 2027.",
+    "desc": "Wildlife trapping experience with free housing.",
+    "pills": [
+      "ND",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$13.50 - $18.75 per hour",
+    "start": "Mid-June 2027",
+    "url_label": "Dove Banding Technicians (Seasonal) — North Dakota Game and Fish Department, Multiple Locations, ND",
+    "links": [
+      {
+        "href": "https://gf.nd.gov/jobs/8831",
+        "label": "🔗 Dove Banding Technicians (Seasonal) — North Dakota Game and Fish Department, Multiple Locations, ND"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Midwest & Great Plains",
+    "id": "item-4580",
+    "title": "Fisheries Seasonal Technicians — North Dakota Game and Fish Department, Multiple Locations, ND",
+    "org": "North Dakota Game and Fish Department · Multiple Locations, ND",
+    "location": "Multiple Locations, ND",
+    "deadline": "January 31, 2027",
+    "deadline_date": "2027-01-31",
+    "badge": "Strong fit",
+    "url": "https://gf.nd.gov/jobs/8829",
+    "metaLine": "Multiple Locations, ND · career · $13.50 - $18.75 per hour · by Jan 31",
+    "body": "Seasonal fisheries field work from district offices; open to students or recent graduates in an aquatic biology related field. Free housing at all locations (security deposit). Published pay: $13.50 - $18.75 per hour. Apply by January 31, 2027.",
+    "desc": "Aquatic field work with housing, if her degree is accepted as related.",
+    "pills": [
+      "ND",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$13.50 - $18.75 per hour",
+    "url_label": "Fisheries Seasonal Technicians — North Dakota Game and Fish Department, Multiple Locations, ND",
+    "links": [
+      {
+        "href": "https://gf.nd.gov/jobs/8829",
+        "label": "🔗 Fisheries Seasonal Technicians — North Dakota Game and Fish Department, Multiple Locations, ND"
+      }
+    ]
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Mountain West",
+    "id": "item-4581",
+    "title": "Watershed Outreach and Restoration Coordinator (River Corps AmeriCorps) — Fountain Creek Watershed District / River Science, Colorado Springs, CO",
+    "org": "Fountain Creek Watershed District / River Science · Colorado Springs, CO",
+    "location": "Colorado Springs, CO",
+    "deadline": "January 8, 2027",
+    "deadline_date": "2027-01-08",
+    "badge": "Strong fit",
+    "url": "https://www.river.science/fcwd",
+    "metaLine": "Colorado Springs, CO · service · $19,000 living allowance; $5,176 · by Jan 8",
+    "body": "AmeriCorps term Mar 8 to Nov 19, 2027 supporting restoration, monitoring, water-quality sampling, outreach and volunteers in the Fountain Creek watershed. Minimum age 18, no upper limit found. No housing noted. Published pay: $19,000 living allowance; $5,176.50 education award. Start: 2027-03-08. Apply by January 8, 2027.",
+    "desc": "Direct match for water quality, ecological restoration and watershed work.",
+    "pills": [
+      "CO",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$19,000 living allowance; $5,176.50 education award",
+    "start": "2027-03-08",
+    "url_label": "Watershed Outreach and Restoration Coordinator (River Corps AmeriCorps) — Fountain Creek Watershed District / River Science, Colorado Springs, CO",
+    "links": [
+      {
+        "href": "https://www.river.science/fcwd",
+        "label": "🔗 Watershed Outreach and Restoration Coordinator (River Corps AmeriCorps) — Fountain Creek Watershed District / River Science, Colorado Springs, CO"
+      }
+    ]
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "fixed",
+    "region": "Mountain West",
+    "id": "item-4582",
+    "title": "Half-Time River Restoration Technician (River Corps AmeriCorps) — River Science / River Science, Cañon City, CO",
+    "org": "River Science / River Science · Cañon City, CO",
+    "location": "Cañon City, CO",
+    "deadline": "January 4, 2027",
+    "deadline_date": "2027-01-04",
+    "badge": "Strong fit",
+    "url": "https://www.river.science/rs_rest-ht",
+    "metaLine": "Cañon City, CO · service · $14,250 living allowance; $3,697 · by Jan 4",
+    "body": "900-hour AmeriCorps term Apr 5 to Oct 15, 2027 doing river restoration field work. Minimum age 18, no upper limit found; own vehicle and license required. No housing noted. Published pay: $14,250 living allowance; $3,697.50 education award. Start: 2027-04-05. Apply by January 4, 2027.",
+    "desc": "Hands-on process-based river restoration matches her restoration interest.",
+    "pills": [
+      "CO",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$14,250 living allowance; $3,697.50 education award",
+    "start": "2027-04-05",
+    "url_label": "Half-Time River Restoration Technician (River Corps AmeriCorps) — River Science / River Science, Cañon City, CO",
+    "links": [
+      {
+        "href": "https://www.river.science/rs_rest-ht",
+        "label": "🔗 Half-Time River Restoration Technician (River Corps AmeriCorps) — River Science / River Science, Cañon City, CO"
+      }
+    ]
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Mountain West",
+    "id": "item-4583",
+    "title": "Grand Teton Social Science Steward (AmeriCorps) — Stewards Individual Placements (Conservation Legacy) with Grand Teton National Park, Moose, WY",
+    "org": "Stewards Individual Placements (Conservation Legacy) with Grand Teton National Park · Moose, WY",
+    "location": "Moose, WY",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://secure8.entertimeonline.com/ta/conservationlegacy.careers?ShowJob=755511685",
+    "metaLine": "Moose, WY · service · $700 per week living allowance · rolling",
+    "body": "20-week, 675-hour placement Jun 7 to Oct 22, 2027 supporting social science work at Grand Teton National Park. Ages 18-30 (35 for veterans) under the Public Land Corps Act, so she is eligible at 29. NPS housing provided at no cost. Published pay: $700 per week living allowance. Start: 2027-06-07. Deadline: Rolling / open until filled.",
+    "desc": "Data collection in a national park, a step toward federal work.",
+    "pills": [
+      "WY",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$700 per week living allowance",
+    "start": "2027-06-07",
+    "url_label": "Grand Teton Social Science Steward (AmeriCorps) — Stewards Individual Placements (Conservation Legacy) with Grand Teton National Park, Moose, WY",
+    "links": [
+      {
+        "href": "https://secure8.entertimeonline.com/ta/conservationlegacy.careers?ShowJob=755511685",
+        "label": "🔗 Grand Teton Social Science Steward (AmeriCorps) — Stewards Individual Placements (Conservation Legacy) with Grand Teton National Park, Moose, WY"
+      }
+    ]
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Mountain West",
+    "id": "item-4584",
+    "title": "Grand Teton Trails Steward (AmeriCorps) — Stewards Individual Placements (Conservation Legacy) with Grand Teton National Park, Moose, WY",
+    "org": "Stewards Individual Placements (Conservation Legacy) with Grand Teton National Park · Moose, WY",
+    "location": "Moose, WY",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://secure8.entertimeonline.com/ta/conservationlegacy.careers?ShowJob=755511686",
+    "metaLine": "Moose, WY · service · $700 per week living allowance · rolling",
+    "body": "16-week, 450-hour placement May 17 to Sep 3, 2027 on the Grand Teton trails program. Ages 18-30 (35 for veterans) under the Public Land Corps Act, so she is eligible at 29. NPS housing provided at no cost. Published pay: $700 per week living allowance. Start: 2027-05-17. Deadline: Rolling / open until filled.",
+    "desc": "Paid, housed park service experience for an NCCC alumna.",
+    "pills": [
+      "WY",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$700 per week living allowance",
+    "start": "2027-05-17",
+    "url_label": "Grand Teton Trails Steward (AmeriCorps) — Stewards Individual Placements (Conservation Legacy) with Grand Teton National Park, Moose, WY",
+    "links": [
+      {
+        "href": "https://secure8.entertimeonline.com/ta/conservationlegacy.careers?ShowJob=755511686",
+        "label": "🔗 Grand Teton Trails Steward (AmeriCorps) — Stewards Individual Placements (Conservation Legacy) with Grand Teton National Park, Moose, WY"
+      }
+    ]
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Mountain West",
+    "id": "item-4585",
+    "title": "Grand Teton Interpretive Steward, Laurance S. Rockefeller Preserve (AmeriCorps) — Stewards Individual Placements (Conservation Legacy) with Grand Teton National Park, Moose, WY",
+    "org": "Stewards Individual Placements (Conservation Legacy) with Grand Teton National Park · Moose, WY",
+    "location": "Moose, WY",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://secure8.entertimeonline.com/ta/conservationlegacy.careers?ShowJob=755511684",
+    "metaLine": "Moose, WY · service · $700 per week living allowance · rolling",
+    "body": "18-week, 450-hour placement May 10 to Sep 10, 2027 doing visitor interpretation and environmental education. Ages 18-30 (35 for veterans) under the Public Land Corps Act, so she is eligible at 29. NPS housing provided at no cost. Published pay: $700 per week living allowance. Start: 2027-05-10. Deadline: Rolling / open until filled.",
+    "desc": "Environmental education inside a national park with housing.",
+    "pills": [
+      "WY",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$700 per week living allowance",
+    "start": "2027-05-10",
+    "url_label": "Grand Teton Interpretive Steward, Laurance S. Rockefeller Preserve (AmeriCorps) — Stewards Individual Placements (Conservation Legacy) with Grand Teton National Park, Moose, WY",
+    "links": [
+      {
+        "href": "https://secure8.entertimeonline.com/ta/conservationlegacy.careers?ShowJob=755511684",
+        "label": "🔗 Grand Teton Interpretive Steward, Laurance S. Rockefeller Preserve (AmeriCorps) — Stewards Individual Placements (Conservation Legacy) with Grand Teton National Park, Moose, WY"
+      }
+    ]
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Mountain West",
+    "id": "item-4586",
+    "title": "Grand Teton Interpretive Steward, Jenny Lake (AmeriCorps) — Stewards Individual Placements (Conservation Legacy) with Grand Teton National Park, Moose, WY",
+    "org": "Stewards Individual Placements (Conservation Legacy) with Grand Teton National Park · Moose, WY",
+    "location": "Moose, WY",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://secure8.entertimeonline.com/ta/conservationlegacy.careers?ShowJob=755511683",
+    "metaLine": "Moose, WY · service · $700 per week living allowance · rolling",
+    "body": "18-week, 450-hour placement May 10 to Sep 10, 2027 doing visitor interpretation and environmental education. Ages 18-30 (35 for veterans) under the Public Land Corps Act, so she is eligible at 29. NPS housing provided at no cost. Published pay: $700 per week living allowance. Start: 2027-05-10. Deadline: Rolling / open until filled.",
+    "desc": "Environmental education inside a national park with housing.",
+    "pills": [
+      "WY",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$700 per week living allowance",
+    "start": "2027-05-10",
+    "url_label": "Grand Teton Interpretive Steward, Jenny Lake (AmeriCorps) — Stewards Individual Placements (Conservation Legacy) with Grand Teton National Park, Moose, WY",
+    "links": [
+      {
+        "href": "https://secure8.entertimeonline.com/ta/conservationlegacy.careers?ShowJob=755511683",
+        "label": "🔗 Grand Teton Interpretive Steward, Jenny Lake (AmeriCorps) — Stewards Individual Placements (Conservation Legacy) with Grand Teton National Park, Moose, WY"
+      }
+    ]
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Mountain West",
+    "id": "item-4587",
+    "title": "Grand Teton Interpretive Steward, Colter Bay (AmeriCorps) — Stewards Individual Placements (Conservation Legacy) with Grand Teton National Park, Moose, WY",
+    "org": "Stewards Individual Placements (Conservation Legacy) with Grand Teton National Park · Moose, WY",
+    "location": "Moose, WY",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://secure8.entertimeonline.com/ta/conservationlegacy.careers?ShowJob=755511682",
+    "metaLine": "Moose, WY · service · $700 per week living allowance · rolling",
+    "body": "18-week, 450-hour placement May 10 to Sep 10, 2027 doing visitor interpretation and environmental education. Ages 18-30 (35 for veterans) under the Public Land Corps Act, so she is eligible at 29. NPS housing provided at no cost. Published pay: $700 per week living allowance. Start: 2027-05-10. Deadline: Rolling / open until filled.",
+    "desc": "Environmental education inside a national park with housing.",
+    "pills": [
+      "WY",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$700 per week living allowance",
+    "start": "2027-05-10",
+    "url_label": "Grand Teton Interpretive Steward, Colter Bay (AmeriCorps) — Stewards Individual Placements (Conservation Legacy) with Grand Teton National Park, Moose, WY",
+    "links": [
+      {
+        "href": "https://secure8.entertimeonline.com/ta/conservationlegacy.careers?ShowJob=755511682",
+        "label": "🔗 Grand Teton Interpretive Steward, Colter Bay (AmeriCorps) — Stewards Individual Placements (Conservation Legacy) with Grand Teton National Park, Moose, WY"
+      }
+    ]
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Mountain West",
+    "id": "item-4588",
+    "title": "2027 Short-Term Conservation Crew Member, SCC Los Valles (AmeriCorps) — Southwest Conservation Corps (Conservation Legacy), Salida, CO",
+    "org": "Southwest Conservation Corps (Conservation Legacy) · Salida, CO",
+    "location": "Salida, CO",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://secure8.entertimeonline.com/ta/conservationlegacy.careers?ShowJob=755508097",
+    "metaLine": "Salida, CO · service · $480 per week living allowance p · rolling",
+    "body": "AmeriCorps conservation crew with Southwest Conservation Corps; application review begins January 2027. No upper age limit found in the posting; no member housing noted. Published pay: $480 per week living allowance plus $120 per week additional benefit. Start: 2027. Deadline: Rolling / open until filled.",
+    "desc": "Field restoration crew experience that builds on NCCC service.",
+    "pills": [
+      "CO",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$480 per week living allowance plus $120 per week additional benefit",
+    "start": "2027",
+    "url_label": "2027 Short-Term Conservation Crew Member, SCC Los Valles (AmeriCorps) — Southwest Conservation Corps (Conservation Legacy), Salida, CO",
+    "links": [
+      {
+        "href": "https://secure8.entertimeonline.com/ta/conservationlegacy.careers?ShowJob=755508097",
+        "label": "🔗 2027 Short-Term Conservation Crew Member, SCC Los Valles (AmeriCorps) — Southwest Conservation Corps (Conservation Legacy), Salida, CO"
+      }
+    ]
+  },
+  {
+    "type": "Service / Corps",
+    "cat": "Service & Fellowships",
+    "src": "erin_service.html",
+    "src_label": "Service & Fellowships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Mountain West",
+    "id": "item-4589",
+    "title": "Naturalist and Environmental Educator (AmeriCorps), Galena Creek Visitor Center — Great Basin Institute, Reno, NV",
+    "org": "Great Basin Institute · Reno, NV",
+    "location": "Reno, NV",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://www.paycomonline.net/v4/ats/web.php/portal/A1ADEF5691B02D64E998539442696918/jobs/440545",
+    "metaLine": "Reno, NV · service · $575 bi-weekly living allowance  · rolling",
+    "body": "Teaches environmental science programs, camps and field trips and helps run the visitor center. Housing is fully provided; GBI-paid health, dental and vision. Posted Dec 4, 2026; no upper age limit seen. Published pay: $575 bi-weekly living allowance with housing provided; $5,176.50 education award. Deadline: Rolling / open until filled.",
+    "desc": "Environmental science teaching with free housing at a non-profit institute.",
+    "pills": [
+      "NV",
+      "service"
+    ],
+    "employer_type": "non-profit",
+    "pay": "$575 bi-weekly living allowance with housing provided; $5,176.50 education award",
+    "url_label": "Naturalist and Environmental Educator (AmeriCorps), Galena Creek Visitor Center — Great Basin Institute, Reno, NV",
+    "links": [
+      {
+        "href": "https://www.paycomonline.net/v4/ats/web.php/portal/A1ADEF5691B02D64E998539442696918/jobs/440545",
+        "label": "🔗 Naturalist and Environmental Educator (AmeriCorps), Galena Creek Visitor Center — Great Basin Institute, Reno, NV"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "contact-first",
+    "region": "Mountain West",
+    "id": "item-4590",
+    "title": "Avian Field Technician, Wyoming (6 positions) — Bird Conservancy of the Rockies, Fort Collins, CO",
+    "org": "Bird Conservancy of the Rockies · Fort Collins, CO",
+    "location": "Fort Collins, CO",
+    "deadline": "Contact the lead first (no fixed deadline posted)",
+    "badge": "Strong fit",
+    "url": "https://www.birdconservancy.org/wp-content/uploads/2026/12/2027-Avian-Field-Technician-Wyoming.docx",
+    "metaLine": "Fort Collins, CO · career · contact the PI first",
+    "body": "Point-count bird monitoring based in Wyoming. Seasonal 2027 opening on the live employment page; the application document was not opened, so pay, deadline and housing are unconfirmed. Pay/stipend not published on the posting. Start: 2027. Deadline: Contact the lead first (no fixed deadline posted).",
+    "desc": "Avian monitoring field season with a respected conservation non-profit.",
+    "pills": [
+      "CO",
+      "career"
+    ],
+    "employer_type": "non-profit",
+    "start": "2027",
+    "url_label": "Avian Field Technician, Wyoming (6 positions) — Bird Conservancy of the Rockies, Fort Collins, CO",
+    "links": [
+      {
+        "href": "https://www.birdconservancy.org/wp-content/uploads/2026/12/2027-Avian-Field-Technician-Wyoming.docx",
+        "label": "🔗 Avian Field Technician, Wyoming (6 positions) — Bird Conservancy of the Rockies, Fort Collins, CO"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "contact-first",
+    "region": "Mountain West",
+    "id": "item-4591",
+    "title": "Avian Field Technician, Colorado (9 positions) — Bird Conservancy of the Rockies, Fort Collins, CO",
+    "org": "Bird Conservancy of the Rockies · Fort Collins, CO",
+    "location": "Fort Collins, CO",
+    "deadline": "Contact the lead first (no fixed deadline posted)",
+    "badge": "Strong fit",
+    "url": "https://www.birdconservancy.org/wp-content/uploads/2026/12/2027-Avian-Field-Technician-Colorado.docx",
+    "metaLine": "Fort Collins, CO · career · contact the PI first",
+    "body": "Bird monitoring field work in Colorado. Seasonal 2027 opening on the live employment page; the application document was not opened, so pay, deadline and housing are unconfirmed. Pay/stipend not published on the posting. Start: 2027. Deadline: Contact the lead first (no fixed deadline posted).",
+    "desc": "Avian monitoring field season with a respected conservation non-profit.",
+    "pills": [
+      "CO",
+      "career"
+    ],
+    "employer_type": "non-profit",
+    "start": "2027",
+    "url_label": "Avian Field Technician, Colorado (9 positions) — Bird Conservancy of the Rockies, Fort Collins, CO",
+    "links": [
+      {
+        "href": "https://www.birdconservancy.org/wp-content/uploads/2026/12/2027-Avian-Field-Technician-Colorado.docx",
+        "label": "🔗 Avian Field Technician, Colorado (9 positions) — Bird Conservancy of the Rockies, Fort Collins, CO"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "contact-first",
+    "region": "Mountain West",
+    "id": "item-4592",
+    "title": "Southern Great Plains IMBCR Seasonal Crew Lead — Bird Conservancy of the Rockies, Fort Collins, CO",
+    "org": "Bird Conservancy of the Rockies · Fort Collins, CO",
+    "location": "Fort Collins, CO",
+    "deadline": "Contact the lead first (no fixed deadline posted)",
+    "badge": "Reach",
+    "url": "https://www.birdconservancy.org/wp-content/uploads/2026/12/2027-Southern-Plains-IMBCR-Seasonal-Crew-Lead.docx",
+    "metaLine": "Fort Collins, CO · career · contact the PI first",
+    "body": "Leads a bird monitoring crew across CO, KS, NE and OK; crew-lead experience requirements should be checked. Seasonal 2027 opening on the live employment page; the application document was not opened, so pay, deadline and housing are unconfirmed. Pay/stipend not published on the posting. Start: 2027. Deadline: Contact the lead first (no fixed deadline posted).",
+    "desc": "Avian monitoring field season with a respected conservation non-profit.",
+    "pills": [
+      "CO",
+      "career"
+    ],
+    "employer_type": "non-profit",
+    "start": "2027",
+    "url_label": "Southern Great Plains IMBCR Seasonal Crew Lead — Bird Conservancy of the Rockies, Fort Collins, CO",
+    "links": [
+      {
+        "href": "https://www.birdconservancy.org/wp-content/uploads/2026/12/2027-Southern-Plains-IMBCR-Seasonal-Crew-Lead.docx",
+        "label": "🔗 Southern Great Plains IMBCR Seasonal Crew Lead — Bird Conservancy of the Rockies, Fort Collins, CO"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "contact-first",
+    "region": "Mountain West",
+    "id": "item-4593",
+    "title": "Northern Great Plains IMBCR Seasonal Crew Lead — Bird Conservancy of the Rockies, Fort Collins, CO",
+    "org": "Bird Conservancy of the Rockies · Fort Collins, CO",
+    "location": "Fort Collins, CO",
+    "deadline": "Contact the lead first (no fixed deadline posted)",
+    "badge": "Reach",
+    "url": "https://www.birdconservancy.org/wp-content/uploads/2026/12/2027-Northern-Great-Plains-IMBCR-Seasonal-Crew-Lead.docx",
+    "metaLine": "Fort Collins, CO · career · contact the PI first",
+    "body": "Leads a bird monitoring crew across CO, NE, ND and SD; crew-lead experience requirements should be checked. Seasonal 2027 opening on the live employment page; the application document was not opened, so pay, deadline and housing are unconfirmed. Pay/stipend not published on the posting. Start: 2027. Deadline: Contact the lead first (no fixed deadline posted).",
+    "desc": "Avian monitoring field season with a respected conservation non-profit.",
+    "pills": [
+      "CO",
+      "career"
+    ],
+    "employer_type": "non-profit",
+    "start": "2027",
+    "url_label": "Northern Great Plains IMBCR Seasonal Crew Lead — Bird Conservancy of the Rockies, Fort Collins, CO",
+    "links": [
+      {
+        "href": "https://www.birdconservancy.org/wp-content/uploads/2026/12/2027-Northern-Great-Plains-IMBCR-Seasonal-Crew-Lead.docx",
+        "label": "🔗 Northern Great Plains IMBCR Seasonal Crew Lead — Bird Conservancy of the Rockies, Fort Collins, CO"
+      }
+    ]
+  },
+  {
+    "type": "Career Position",
+    "cat": "Career Positions",
+    "src": "erin_jobs.html",
+    "src_label": "Career Positions",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Mountain West",
+    "id": "item-4594",
+    "title": "Seasonal Conservation Educator, Whiskey Mountain Conservation Camp (4 positions) — Wyoming Game and Fish Department, Dubois, WY",
+    "org": "Wyoming Game and Fish Department · Dubois, WY",
+    "location": "Dubois, WY",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://www.governmentjobs.com/careers/wyoming/jobs/5558565",
+    "metaLine": "Dubois, WY · career · $19.67 hourly · rolling",
+    "body": "Temporary educators teach wildlife, habitat and ecology at youth, family and outdoor-skills camps; open until filled. Individual-room housing provided, with meals during program sessions. Published pay: $19.67 hourly. Start: 2027. Deadline: Rolling / open until filled.",
+    "desc": "Conservation outreach with a state wildlife agency, housed.",
+    "pills": [
+      "WY",
+      "career"
+    ],
+    "employer_type": "government",
+    "pay": "$19.67 hourly",
+    "start": "2027",
+    "url_label": "Seasonal Conservation Educator, Whiskey Mountain Conservation Camp (4 positions) — Wyoming Game and Fish Department, Dubois, WY",
+    "links": [
+      {
+        "href": "https://www.governmentjobs.com/careers/wyoming/jobs/5558565",
+        "label": "🔗 Seasonal Conservation Educator, Whiskey Mountain Conservation Camp (4 positions) — Wyoming Game and Fish Department, Dubois, WY"
+      }
+    ]
+  },
+  {
+    "type": "Internship",
+    "cat": "Internships",
+    "src": "erin_internships.html",
+    "src_label": "Internships",
+    "status": {
+      "kind": "s-new",
+      "label": "✨ New — December 29, 2026"
+    },
+    "cycle": "current",
+    "deadline_kind": "rolling",
+    "region": "Mountain West",
+    "id": "item-4595",
+    "title": "Seasonal Internship, James M. Robb Colorado River State Park — Colorado Parks and Wildlife, Mesa County, CO",
+    "org": "Colorado Parks and Wildlife · Mesa County, CO",
+    "location": "Mesa County, CO",
+    "deadline": "Rolling / open until filled",
+    "badge": "Good fit",
+    "url": "https://www.governmentjobs.com/careers/colorado/jobs/5589447",
+    "metaLine": "Mesa County, CO · internship · $19.92 per hour (posting body; l · rolling",
+    "body": "Temporary April/May to Sep/Oct 2027 internship; open until filled and open to non-residents. An application question asks about student status or graduation within the past 3 years (she graduated May 2025). Housing is not provided. Published pay: $19.92 per hour (posting body; listing header shows $19.29). Start: April-May 2027. Deadline: Rolling / open until filled.",
+    "desc": "Paid state-park resource experience within her recent-graduate window.",
+    "pills": [
+      "CO",
+      "internship"
+    ],
+    "employer_type": "government",
+    "pay": "$19.92 per hour (posting body; listing header shows $19.29)",
+    "start": "April-May 2027",
+    "url_label": "Seasonal Internship, James M. Robb Colorado River State Park — Colorado Parks and Wildlife, Mesa County, CO",
+    "links": [
+      {
+        "href": "https://www.governmentjobs.com/careers/colorado/jobs/5589447",
+        "label": "🔗 Seasonal Internship, James M. Robb Colorado River State Park — Colorado Parks and Wildlife, Mesa County, CO"
       }
     ]
   }
